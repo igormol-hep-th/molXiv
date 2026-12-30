@@ -4,7 +4,7 @@
 
 ## Papers
 
-**[hep-th/2026.0001 · Comments on the Celestial Stress Tensor and the Angular Momentum of Gravitational Radiation](https://igormol-hep-th.github.io/molXiv/hep-th/2026.0001/)**  
+**[hep-th/2026.0001 · Can the Celestial Stress Tensor Fail to Generate Rotations?](https://igormol-hep-th.github.io/molXiv/hep-th/2026.0001/)**  
 Igor Mol · 28 December 2026  
 [PDF](0001.pdf) · [LaTeX](0001.tex) · [BibTeX](0001.bib)
 

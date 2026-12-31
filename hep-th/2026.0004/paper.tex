@@ -1,0 +1,802 @@
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype}
+\usepackage[a4paper,textwidth=148mm,textheight=235mm,headheight=14pt,headsep=7mm,centering]{geometry}
+\usepackage{xcolor,enumitem}
+\definecolor{draftred}{RGB}{190,14,22}
+\definecolor{linkblue}{RGB}{22,59,100}
+\usepackage[unicode,colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue]{hyperref}
+\hypersetup{pdftitle={The Googly Problem for Kerr Spacetime from a Single Twistor Space},pdfauthor={Igor Mol},
+ pdfsubject={Twistor geometry of the one-centre Taub--NUT instanton and the Kerr exterior}}
+\setlength{\emergencystretch}{2em}
+\setlist[enumerate]{label=\textup{(\roman*)},leftmargin=2.2em,topsep=4pt,itemsep=3pt}
+\raggedbottom
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\M}{\mathcal M}
+\newcommand{\U}{\mathcal U}
+\newcommand{\SsP}{\mathcal S}
+\newcommand{\F}{\mathcal F}
+\newcommand{\gs}{g_{\rm s}}
+\newcommand{\wt}{\widetilde W}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\e}{\mathrm e}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\paperdoi}[2]{\href{https://doi.org/#1}{#2}}
+\DeclareMathOperator{\Ric}{Ric}
+\DeclareMathOperator{\Div}{div}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\res}{res}
+\title[Kerr spacetime from a single twistor space]{The Googly Problem for Kerr Spacetime\\from a Single Twistor Space}
+\author{Igor Mol}
+\date{}
+\dedicatory{\normalfont\small 31 December 2026\qquad\textcolor{draftred}{\bfseries Working draft.}}
+\begin{document}
+
+\begin{abstract}
+We give a local solution of the gravitational googly problem for the Kerr family in the sense proposed by Adamo, Araneda, Seet and Sharma for Schwarzschild. The construction realises Kim's nonlinear superposition of gravitational instantons through two reflected evaluations of the metric on the family of holomorphic lines in a single self-dual Taub--NUT twistor space. A holomorphic section of $\OO(2)$ on the projective base specifies half the separation of the centres and, once the mass and real structure are fixed, the angular momentum. For separated centres the translated quadric admits no common simple branch of flat and curved incidence on an open set of lines. We instead pair two distinct lines by a holomorphic relation between their moment sections. The resulting complex metric is Ricci-flat before the imposition of Lorentzian reality conditions. Its restriction to the physical real section gives the Kerr metric.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+In 1967 Penrose associated a projective line with each point of complexified Minkowski space \cite{Penrose67}. In the nonlinear graviton construction of 1976 the lines become rational curves in a deformed complex threefold \cite{Penrose76}. The way neighbouring curves meet determines the null cones. With a projection onto a projective line and an appropriate symplectic form along its fibres, one obtains a vacuum metric. Of the two spinors representing the chiral halves of the Weyl curvature, one vanishes. This last property, which makes the construction possible, presents a difficulty for Lorentzian gravity. On a Lorentzian real section the two Weyl spinors are complex conjugates. If one vanishes, a vacuum metric is flat.
+
+How is one to describe the interactions of the opposite helicity using the same twistor space? This is Penrose's \emph{googly problem} \cite{Penrose15}. A more limited question arises even if we ask for a single gravitational field, known in advance. Adamo, Araneda, Seet and Sharma \cite[\S1]{AASS} proposed three requirements for such a construction and applied them to Schwarzschild. All the data should reside on one twistor space. The restrictions on them should be holomorphic. The resulting metric should satisfy Einstein's equations by construction, without a field equation having to be solved on twistor space. The identification with a known vacuum metric would suffice for the last test, as observed in \cite[\S3.4]{AASS}. We shall give an independent proof of Ricci flatness and require that no space-time field equation be used to select a free function in the metric.
+
+We ask this question for the exterior of a rotating black hole. Consider two clocks following the stationary Killing field outside the stationary limit. Normalise time at infinity and compare their rates. In a second experiment determine the circulation of the metric dual of the same Killing field around a small closed path. Reversing the spin leaves the rates unchanged but reverses the circulation around an azimuthal circle. A reference direction used to describe one of the two chiralities should affect neither experiment. The difficulty is to say which points of the curved family we are to compare when we change this direction.
+
+\subsection{Two evaluations of one family}
+Twistor descriptions of stationary axisymmetric fields have long been available through the reduction of the self-dual Yang--Mills equations to the Ernst equation \cite{Ward,FW}. Araneda \cite{Araneda} obtained Kerr by deforming a quadric, with the radial function entering the deformation. Goodenbour and Mason \cite{GM} describe vacuum metrics with one Weyl spinor of type D by a symmetry reduction of twistor geometry. Here we start with the gravitational instanton used in the Schwarzschild construction of \cite{AASS}.
+
+Kim has already derived Kerr by the nonlinear superposition of a self-dual and an anti-self-dual Taub--NUT field with distinct complex centres \cite{Kim}. His formula combines the two principal spinors and adds the two optical expansions. Our question is whether a \emph{single curved twistor space} supplies both inputs to this formula.
+
+At coincident centres a distinguished point of a curved twistor line lies on the relevant branch of the flat quadric. Translating the quadric while retaining the same curved line destroys this coincidence \cite[Appendix A.3.4]{Incidence}. We give a precise version of this obstruction for simple branches. The way round it is to pair two different curves of the same threefold. The distinguished point of either curve supplies the reference direction for evaluating the metric of the other. The two evaluations then have a common null direction. We shall see that their invariant part under exchange is precisely Kim's metric.
+
+\subsection{Data and hypotheses}
+We work holomorphically until the choice of real section. Products in a line element are symmetric, scalar products are complex bilinear and physical units are chosen so that $G=c=1$. Let $B=\PP^1$ be the projective line. Its holomorphic tangent bundle is the line bundle $\OO(2)$ of degree two. Write $V=H^0(B,TB)$ for the vector space of its holomorphic sections. In an affine coordinate $\lambda$ we suppress $\partial_\lambda$ and write a section $Y$ and its quadratic norm as
+\begin{equation}\label{eq:V}
+ Y(\lambda)=W\lambda^2-2Z\lambda-\wt,\qquad
+ Y\cdot Y=Z^2+W\wt .
+\end{equation}
+The norm is one quarter of the discriminant. In Cartesian components $W=Y^1+\ii Y^2$, $\wt=Y^1-\ii Y^2$ and $Z=Y^3$. At a zero $b$ the derivative $Y'(b)$ of a vector field is an endomorphism of $T_bB$, hence a scalar independent of the coordinate. Given distinct $b,P\in B$, let $n(b,P)$ be the unique field vanishing at both points with derivative $2$ at $b$. It has unit norm.
+
+\begin{definition}[Marked twistor data]\label{def:data}
+Fix $a\in\C^\times$. Over the two standard affine charts of $B$ glue a threefold $\pi\colon\Z_a\to B$ with fibre coordinates $\alpha,\beta$. Put $Q=\alpha\beta$. At $\lambda'=1/\lambda$ the transition is
+\begin{equation}\label{eq:glue}
+ \alpha'=\lambda^{-1}\alpha\exp\!\left(\frac{Q}{2a\lambda}\right),
+ \qquad
+ \beta'=\lambda^{-1}\beta\exp\!\left(-\frac{Q}{2a\lambda}\right).
+\end{equation}
+Retain the divisor $\alpha=0$, the relative area $2a\,\dd_v\alpha\wedge\dd_v\beta$, where $\dd_v$ differentiates along the fibres, and the time action generated by
+\begin{equation}\label{eq:T0}
+ T_0=(\alpha\partial_\alpha-\beta\partial_\beta)/(2a).
+\end{equation}
+The area takes values in $\pi^*\OO(2)$. Contraction with $T_0$ gives $\dd_v Q$. The moment $Q$ is fixed by requiring it to vanish on the marked divisor. We identify $\OO(2)$ with $TB$ using \eqref{eq:V} on the first chart. The vector-field coefficient in the reciprocal chart is $-Q/\lambda^2$.
+
+Take the sections of $\pi$ for which the factors have one simple zero each at distinct points. The zero of $\alpha$ is the distinguished point. The restriction of $Q$ to a section is its \emph{moment section}. We call these curves twistor lines. The additional datum is one field $D\in V$, regarded by pullback as a section of $\pi^*TB$.
+\end{definition}
+
+Two curves related by the time action have the same moment section. Pair two such time orbits by requiring their moment sections $Q_1,Q_2$ to satisfy
+\begin{equation}\label{eq:pair}
+                       Q_1+Q_2=-2D .
+\end{equation}
+Denote their distinguished points by $u,v$, respectively, and suppose $u\ne v$. Write $2R_1=Q_1'(u)$, $2R_2=Q_2'(v)$ and $z_i=R_i+a$. We require $R_i z_i\ne0$. All assertions about time are local on a logarithmic lift. We take the real clock unwrapped.
+
+To describe the rule for evaluating the metric, first take a single curve with distinguished point $b$ and a fixed reference point $P\ne b$ on $B$. The corresponding affine coordinate has pole $P$. The comparison section is
+\begin{equation}\label{eq:flat-intro}
+                 Y=Q+a\,n(b,P).
+\end{equation}
+Its derivative at $b$ is $2z$, where $z=a+Q'(b)/2$. Thus $Y^2=z^2$, with the square denoting the norm in \eqref{eq:V}. A variation of a twistor line is a section of its normal bundle. In the splitting $\OO(1)\oplus\OO(1)$ it is a pair of linear polynomials. Applying the relative area to their linear and constant columns, in that order, gives the quadratic form on variations. We prove the splitting and calculate this form in Lemma~\ref{lem:normal}. On the ordered cover use \eqref{eq:flat-intro} in reverse to pull this form back to $(t,Y,z)$. Denote the resulting tensor by $\SsP_P$. Its time coordinate $t$ is the negative of the affine time $t_0$ along $T_0$ specified in \eqref{eq:split}. This sign selects outgoing rays. Section~\ref{sec:normal} derives the flat comparison and shows that the remaining choice of time origin drops out.
+
+\begin{definition}[Reconstruction]\label{def:rule}
+Put $n=n(u,v)$ and $x=(Q_1-Q_2)/2+a n$. The two comparison sections with poles $v,u$ are
+\begin{equation}\label{eq:Y12}
+       Y_1=x-D,\qquad Y_2=-x-D.
+\end{equation}
+Write $\U_D$ for the open part of the branched cover of $(t,x)\in\C\times V$ with selected square roots $z_i^2=Y_i^2$ satisfying $z_i(z_i-a)\ne0$ and $u\ne v$. Here $u,v$ are the zeros of $Y_1,Y_2$ with derivatives $2z_1,2z_2$. Let $F_i$ send $(t,x,z_1,z_2)$ to $(t,Y_i,z_i)$, and let $\tau$ exchange the two evaluations by sending $(x,z_1,z_2)$ to $(-x,z_2,z_1)$ at fixed $t$. Define
+\begin{equation}\label{eq:rule}
+ \mathcal B=\left.F_1^*\SsP_P\right|_{P=v},\qquad
+ g=\tfrac12\left(\mathcal B+\tau^*\mathcal B\right).
+\end{equation}
+In the first expression one pulls back the tensor with $P$ held fixed and then evaluates its coefficients at $P=v$. The second term uses $F_2$ and $P=u$.
+\end{definition}
+
+For the statement of the result let $\eta=-\dd t^2+\dd x\cdot\dd x$ and $T=\partial_t$. The \emph{Killing two-form} of $T$ is $\F=\dd[g(T,\cdot)]$. In a common affine chart with a constant pole $o$ avoiding $u,v$, put
+\begin{equation}\label{eq:raw}
+          \Theta_i=(F_i^*\SsP_o-\eta)(T,\cdot),\qquad
+          \F_i=\dd\Theta_i .
+\end{equation}
+We use the orientation $\dd t\wedge\dd x^1\wedge\dd x^2\wedge\dd x^3$ for the flat metric and continue its volume form to $g$ as specified below. Write $*_g$ for the associated Hodge operator.
+
+\begin{theorem}\label{thm:main}
+On $\U_D$, the prescription of Definitions~\ref{def:data} and~\ref{def:rule} gives a stationary holomorphic Ricci-flat metric, independent of the auxiliary affine frames. More precisely, with $\kappa=\dd t-n\cdot\dd x$,
+\begin{align}
+ g&=\eta+\frac a2\left(\frac1{z_1}+\frac1{z_2}\right)\kappa^2,
+       \label{eq:main}\\
+ \F_1&=\F-\ii *_g\F,\qquad
+ \F_2=\F+\ii *_g\F .\label{eq:mainchiral}
+\end{align}
+In particular the $\F_i$ are independent of $o$.
+
+Take the positive real form $V_{\R}$ of \eqref{eq:V} given by real Cartesian components. Choose $a=2M>0$, $D=\ii\boldsymbol A$ with $\boldsymbol A\in V_{\R}$, and $t,x$ real. On the end where both square roots have positive real part, $g$ is the outgoing Kerr metric of mass $M$ and angular momentum $\boldsymbol J=M\boldsymbol A$. Its Killing two-form is the real part of $\F_1$ there. For $|\boldsymbol A|\le M$ the metric so obtained continues analytically over the Kerr exterior. At $D=0$ the real metric is Schwarzschild.
+\end{theorem}
+
+The contribution of the theorem is the realisation of the two chiral inputs and their superposition on the marked line family. The reflection and the projection in \eqref{eq:rule} specify how to combine the data. The theorem asserts existence. Holomorphicity alone does not single out this operation.
+
+In \S\ref{sec:normal} we calculate the metric of the curved line family. Section~\ref{sec:alignment} first proves the obstruction to translating the coincidence branch and then identifies the space of paired lines with $\U_D$ to derive \eqref{eq:main}. In \S\ref{sec:curvature} we show that the change in the two potentials upon alignment is, in the sum, an exact differential. Their curvatures give \eqref{eq:mainchiral}. Section~\ref{sec:vacuum} uses this splitting to prove the vacuum equations. Section~\ref{sec:real} identifies the real section and completes the proof. In \S\ref{sec:scope} we compare the construction with Kim's superposition and examine its limitations.
+
+\section{Normal evaluation on the Taub--NUT family}\label{sec:normal}
+
+The construction uses two properties of the instanton. Its stationary orbits are described by quadratic sections. In addition, a choice of one point on the projective line exhibits its metric as a null square added to a flat metric. We derive both statements from \eqref{eq:glue}. The twistor description of the instanton goes back to Sparling and Hitchin \cite{Sparling,Hitchin}. For the factorised presentation see Adamo, Bogna, Mason and Sharma \cite[\S3 and Appendix A]{ABMS}, in particular their (3.17)--(3.19). For the single Kerr--Schild form and its incidence relations see \cite{KimTN,AASS,Incidence}. The scale and the sign of time will be important.
+
+\subsection{Curves and variations}
+Use a coordinate in which the distinguished point $b$ is finite. Put $l=\lambda-b$. Let $2R$ be the derivative of the moment at $b$ and $w$ its leading quadratic coefficient. Write $z=R+a$.
+
+\begin{lemma}\label{lem:normal}
+On $Rz\ne0$, the marked curves have a local parametrisation by $(t_0,z,b,w)$ given by
+\begin{align}
+ Q&=l(2R+wl),& L&=(-t_0+z+wl)/(2a),\nonumber\\
+ \alpha&=l\e^{-L},&\beta&=(2R+wl)\e^L .\label{eq:split}
+\end{align}
+Their normal bundles are $\OO(1)\oplus\OO(1)$. Let $e=\dd z-w\,\dd b$ and $\ell=\dd t_0+e$. In the calibration of Definition~\ref{def:data} their metric is
+\begin{equation}\label{eq:seed}
+ \gs=-\dd t_0^2+e^2+2z\,\dd b\,\dd w+\frac az\ell^2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The only positive power of $\lambda$ in $Q/(2a\lambda)$ is $w\lambda/(2a)$. This accounts for the $\lambda$-dependence of $L$ in \eqref{eq:split} and makes the reciprocal expressions in \eqref{eq:glue} regular at infinity. The ratio of two splittings with the same moment and ordered zeros is holomorphic and nowhere zero on $B$. It is constant, giving the time freedom in \eqref{eq:split}. Differentiation in $t_0$ induces \eqref{eq:T0}.
+
+The normal bundle of a section identifies with the vertical tangent bundle along it. At fixed $\lambda$, vary the four parameters of \eqref{eq:split}. Introduce the two linear polynomials in $l$ with one-form coefficients
+\begin{equation}\label{eq:rows}
+ \theta_0=\dd b-\frac{l}{2z}\ell,\qquad
+ \theta_1=e-\dd t_0+\frac az\ell+l\,\dd w .
+\end{equation}
+To see how they describe evaluation put $B_1=2a\,\dd b+l(e-\dd t_0+l\,\dd w)$. Then
+\begin{align*}
+ B_1&=2a\theta_0+l\theta_1,\\
+ \dd Q&=2l e-2R\,\dd b+l^2\dd w=l B_1-2z\theta_0,\\
+ 2a\,\dd\alpha\wedge\dd\beta
+       &=-l^{-1}B_1\wedge\dd Q=-2z\,\theta_0\wedge\theta_1 .
+\end{align*}
+The last expression is regular at $l=0$. For finite $l$ the forms are independent, as is seen by using the coframe $\dd b,\ell,e-\dd t_0,\dd w$. Their leading coefficients are independent at infinity. The two evaluation maps given by the vertical variations and by \eqref{eq:rows} therefore have rank two with the same kernel at every point. They identify the normal bundle holomorphically with two copies of $\OO(1)$. The four coefficients in \eqref{eq:rows} form a coframe. Thus the four variations supply all normal sections.
+
+For a tangent vector, the normal section vanishes somewhere precisely when its linear and constant coefficients are dependent. Taking these coefficients as the first and second columns, respectively, the quadratic form with the specified normal area is
+\begin{equation*}
+ -2z\det
+ \begin{pmatrix}
+ -\ell/(2z)&\dd b\\
+ \dd w&e-\dd t_0+(a/z)\ell
+ \end{pmatrix}
+ =\ell\big(e-\dd t_0+(a/z)\ell\big)+2z\,\dd b\,\dd w .
+\end{equation*}
+The entries are evaluated on the same vector. This is \eqref{eq:seed}. Translation from $\lambda$ to $l$ does not change the determinant. The order of the columns gives $\gs(T_0,T_0)\to-1$ as $z\to\infty$.
+\end{proof}
+
+\subsection{The instanton and its affine comparison}
+For two distinct finite points $b,c$ the Cartesian notation of \eqref{eq:V} gives
+\begin{equation}\label{eq:n}
+ n(b,c)=\frac{(2,-2bc,b+c)}{b-c}
+ \quad\text{in the order }(W,\wt,Z).
+\end{equation}
+This is the polynomial $2(\lambda-b)(\lambda-c)/(b-c)$. Thus $n(c,b)=-n(b,c)$ and
+\begin{equation}\label{eq:quadric}
+ n^2=1,\qquad \dd n\cdot\dd n=\frac{4\,\dd b\,\dd c}{(b-c)^2}.
+\end{equation}
+These formulae have regular limits in reciprocal coordinates when just one point is infinite. Projective changes of coordinate act as proper complex rotations. In fact the polynomial transforms as a vector field, its discriminant is invariant and the projective group is connected.
+
+We check the identification of the instanton. Let $s_0=b-2R/w$ denote the second zero of $Q$, interpreted projectively, and put $\rho=\dd b/(b-s_0)$. Choose a reference length $R_0\ne0$ and introduce the incidence coordinate $X$ by the value $C$ of $\beta$ at the marked point,
+\begin{equation}\label{eq:clock}
+ C=2R\e^{(z-t_0)/(2a)}=2R_0\e^{-X/(2a)},\qquad
+ t_0=X+z+2a\log(R/R_0).
+\end{equation}
+As $Q=R\,n(b,s_0)$, its spatial metric is $\dd Q^2=e^2+2R\,\dd b\,\dd w$. With $V_0=1+a/R$, completion of the square gives
+\begin{equation}\label{eq:GH}
+ \gs=-V_0^{-1}\big(\dd X+2a\rho+V_0\dd R\big)^2+V_0\,\dd Q^2 .
+\end{equation}
+On the real unit sphere $s_0=-1/\bar b$, write $b=\e^{-\ii\psi}\cot(\theta/2)$ and take the outward area $\sigma=\sin\theta\,\dd\theta\wedge\dd\psi$. Then $2a\,\dd\rho=\ii a\sigma$ and $*_3\dd V_0=-a\sigma$, where $*_3$ uses $\dd Q^2$. The fibre one-form in parentheses multiplied by $\ii$ has curvature $*_3\dd V_0$. After a local change of fibre coordinate this is the complexification of the one-centre Gibbons--Hawking metric \cite{GH}. Its Euclidean time circle plays no part in the Lorentzian reality condition.
+
+\begin{lemma}[Evaluation at a fixed pole]\label{lem:affine}
+Fix $P\ne b$ and form $Y=Q+a n(b,P)$, with $z$ the selected square root of $Y^2$. In the coordinate with pole $P$, set $t_0=-t$. The pullback of \eqref{eq:seed} to $(t,Y,z)$ is
+\begin{equation}\label{eq:S}
+ \SsP_P=-\dd t^2+\dd Y^2+\frac az L_P^2,\qquad
+ L_P=\dd t-n(b,P)\cdot\dd Y .
+\end{equation}
+It depends holomorphically on the parameter $P$ off $P=b$ and is independent of the affine coordinate with that pole.
+\end{lemma}
+
+\begin{proof}
+Set $P=\infty$. Then $n(b,\infty)$ is the polynomial $2(\lambda-b)$, so
+\begin{align}
+ Y&=l(2z+wl),&
+ (W,\wt,Z)&=(w,2zb-wb^2,wb-z).\label{eq:cart}
+\end{align}
+Consequently $\dd Y^2=e^2+2z\,\dd b\,\dd w$ and $n(b,\infty)\cdot\dd Y=b\,\dd w-\dd Z=e$. Equation \eqref{eq:seed} gives \eqref{eq:S}. Conversely the selected root of $Y$ and its leading coefficient recover $b,w$. The Jacobian is regular for $z\ne0$, even at $w=0$. Formula \eqref{eq:n} now proves the asserted covariance and holomorphicity. A change $t_0=-t+f(Y)$ preserving the identified flat metrics would introduce the mixed term $2\,\dd t\,\dd f$, hence $\dd f=0$.
+\end{proof}
+
+The comparison in this lemma moves the curved line as $P$ varies at fixed $Y$. It is useful to see why this qualification matters. In a reference chart with pole $\infty$, denote the second zero of $Y$ by $c=b-2z/w$. Then
+\begin{equation}\label{eq:L}
+ L_\infty=\dd(t-z)+2z\frac{\dd b}{b-c},\qquad
+ L_P=L_\infty-2z\frac{\dd b}{b-P}.
+\end{equation}
+The second equality follows from \eqref{eq:n} and the differential of $Y(b)=0$. For a constant change of frame $m(\lambda)=(p_0\lambda+q_0)/(c_0\lambda+d_0)$ of determinant one, put $j(\lambda)=c_0\lambda+d_0$. Simultaneous transformation of $b,c$ subtracts $\dd\log j(b)$ from $\dd b/(b-c)$. The potential $(a/z)L_\infty$ consequently changes by $-2a\,\dd\log j(b)$. The periods of this change lie in $4\pi\ii a\mathbb Z$. The coefficient $a/z$ is also the residue at $b$ of $2a\,\dd\lambda/Y(\lambda)$.
+
+\begin{proposition}[Comparison on a fixed curved line]\label{prop:fixed}
+Put $\mu=w\,\dd b/(2z)$ in an adapted chart. On the original curved lines the curvature of the one-form $\Theta=(a/z)\dd X+2a\mu$ changes under a change of adapted pole by
+\begin{equation}\label{eq:defect}
+ \dd\Theta'-\dd\Theta=4a^2z^{-2}\dd\log j(b)\wedge\dd z .
+\end{equation}
+In particular these expressions do not give a common curvature on the original lines when the omitted point changes.
+\end{proposition}
+
+\begin{proof}
+The projective lift on a common finite chart is
+\begin{equation}\label{eq:lift}
+ \alpha'=\frac{\alpha}{j(\lambda)}
+     \exp\!\left(\frac{c_0Q}{2a j(\lambda)}\right),\qquad
+ \beta'=\frac{\beta}{j(\lambda)}
+     \exp\!\left(-\frac{c_0Q}{2a j(\lambda)}\right).
+\end{equation}
+It preserves the relative area with weight two. To check the new pole, put $N=p_0\lambda+q_0$. In the reciprocal frame the two exponents combine using $c_0N+1=p_0j$ to give $\pm p_0 Q/(2aN)$. At the old infinity use the reciprocal coordinates of \eqref{eq:glue}. If $c_0\ne0$ the first fibre multiplier is $(\lambda/j)\exp[-d_0Q/(2a\lambda j)]$. If $c_0=0$ use reciprocal coordinates in both charts, giving $(\lambda/N)\exp[-q_0Q/(2a\lambda N)]$. Both are regular, and the second multiplier has the opposite exponent. On the same line $Q'=Q/j^2$, $b'=m(b)$, $R'=R$ and $C'=C/j(b)$. Expanding $Q'$ at $b'$ and using \eqref{eq:clock} gives
+\begin{equation*}
+ w'=w j(b)^2-2R c_0 j(b),\quad
+ \mu'=\mu-(R/z)\dd\log j(b),\quad
+ \dd X'=\dd X+2a\,\dd\log j(b).
+\end{equation*}
+Thus $\Theta'-\Theta=(4a^2/z-2a)\dd\log j(b)$, proving \eqref{eq:defect}. For $c_0\ne0$ the differentials of $b$ and $z$ are independent.
+\end{proof}
+
+In \eqref{eq:L} it is $\dd(t-z)$ which occurs. The incidence coordinate of the auxiliary curved line is $X=-t-z-2a\log(R/R_0)$. The two time differentials cannot be interchanged. Proposition~\ref{prop:fixed} concerns the indicated prescription only.
+
+One can describe the space carrying \eqref{eq:L} without choosing an affine frame. Adjoin a nonzero cotangent vector $\xi\,\dd b$ at the marked point, with $\xi$ in fixed dimensionless units. Under \eqref{eq:lift} its component becomes $\xi j(b)^2$. The combination $X_\sharp=X-a\log\xi$ is invariant up to periods. The quotient by the local flow of $\partial_X+(\xi/a)\partial_\xi$ has coordinates $X_\sharp,z,b,s_0$. Identifying these with $t-z,z,b,c$ gives the comparison space. In particular its potential is
+\begin{equation}\label{eq:sharp}
+ \Theta_\sharp=\frac a z\,\dd X_\sharp+2a\,\frac{\dd b}{b-s_0}.
+\end{equation}
+Its pullback to the enlarged space annihilates the flow and is invariant along it. The angular transition changes it by a logarithmic differential. To recover the curved evaluation of Lemma~\ref{lem:affine} one takes $w=2z/(b-c)$ in the chosen affine frame. Simply setting $\xi=1$ on the original line would retain the old $w=2R/(b-s_0)$ and would give a different identification.
+
+\section{The two curves and their common null direction}\label{sec:alignment}
+
+\subsection{Why translating the coincidence quadric fails}\label{sec:obstruction}
+
+In the Schwarzschild construction of Adamo, Araneda, Seet and Sharma \cite[(3.5)--(3.9)]{AASS}, one branch of a flat quadric is also a surface for the curved incidence relation. Kim \cite[(A.37)--(A.45)]{Incidence} identifies the coincidence of principal spinors which makes this possible. The translation in his (A.52) spoils this identification. We give the local calculation in the normal coordinates of Lemma~\ref{lem:normal}. It will specify exactly which requirement we dispense with.
+
+Fix the pole at infinity. Work on the correspondence space of pairs consisting of a marked curve and a point $\lambda$ of its parameter sphere. Curved evaluation $\mathrm{ev}$ sends this pair to $(\lambda,\alpha(\lambda),\beta(\lambda))$. On the affine comparison use $t_0$ and the components of $Y$ in \eqref{eq:cart}. The two flat incidence coordinates at fixed $\lambda$ may be taken to be
+\begin{equation}\label{eq:mu12}
+ m_1=t_0+Z-\lambda W,\qquad m_2=\wt+\lambda(Z-t_0).
+\end{equation}
+Their differentials span a null plane for the inverse flat metric, and $m_2+\lambda m_1=-Y(\lambda)$. Thus any fixed quadratic section $E\in V$ gives a flat incidence equation
+\begin{equation}\label{eq:translated}
+                 f_E(\lambda)=Y(\lambda)+E(\lambda)=0 .
+\end{equation}
+In the comparison of the two centres in \eqref{eq:Y12} one has $E=2D$, since $Y_2=-(Y_1+2D)$. This is the relative displacement, irrespective of the choice of spatial origin.
+
+\begin{definition}[Descent of a branch]
+A simple branch of \eqref{eq:translated} over an open set of curves descends through curved evaluation if its graph is locally the inverse image of a hypersurface of $\Z_a$ under that evaluation.
+\end{definition}
+
+\begin{proposition}[Obstruction on a single curve]\label{prop:obstruction}
+In the fixed comparison of Lemma~\ref{lem:affine}, with $a\ne0$ and $Rz\ne0$, a simple branch of \eqref{eq:translated} over a nonempty open set of curves descends through curved evaluation if and only if $E=0$ and the branch is $\lambda=b$.
+\end{proposition}
+
+\begin{proof}
+At a simple zero the graph has conormal $\dd f_E$. For descent it must annihilate the kernel of curved evaluation. On this kernel $\lambda$ is fixed and $\dd Q=0$. The identity $Y=Q+2a(\lambda-b)$ therefore gives
+\begin{equation}\label{eq:obstruction}
+       \left.\dd f_E\right|_{\ker\dd\mathrm{ev}}
+                  =-2a\left.\dd b\right|_{\ker\dd\mathrm{ev}} .
+\end{equation}
+By \eqref{eq:rows}, in the finite chart the kernel consists of the common zeros of $\theta_0,\theta_1$. There $\dd b=(\lambda-b)\ell/(2z)$, and $\ell$ can take an arbitrary value. To see the latter assertion choose $\dd w=0$, prescribe $\ell$, and solve the two equations for $\dd b$ and $e-\dd t_0$ in the coframe of Lemma~\ref{lem:normal}. Hence \eqref{eq:obstruction} vanishes on the kernel precisely when $\lambda=b$.
+
+But $Y(b)=0$, so $E(b)=0$ throughout this open set. The marked point $b$ is a free coordinate of the family. A nonzero global quadratic section cannot vanish on an open set of $B$. A branch identically at infinity would require $w$ plus the leading coefficient of $E$ to vanish on an open set, which is impossible. If the branch merely meets infinity, the finite-chart argument applies on its finite part and the conclusion extends by continuity. Conversely, when $E=0$ the branch $b$ is simple since $Y'(b)=2z$ and its graph is precisely $\alpha=0$ under curved evaluation.
+\end{proof}
+
+For a nonzero $E$ its two zeros, counted with multiplicity, may still give exceptional directions. They cannot supply an open family of curves. The proposition makes no assertion about nonreduced hypersurfaces or deformations of the incidence map. In particular it does not forbid imposing a relation on \emph{two} curves of the original twistor space.
+
+
+\subsection{The equation on the space of curves}
+The distinction is most transparent at the second marked point $v$. In the translated construction one asks that $Y_1(v)+2D(v)=0$ define a surface under evaluation on the first curve. In \eqref{eq:pair} the same zero is required to be the distinguished point of a second curve. Its incidence is then taken on that curve. Both evaluation maps take values in $\Z_a$.
+
+\begin{lemma}\label{lem:pair}
+Modulo the two time translations, ordered pairs of marked curves satisfying \eqref{eq:pair} and the stated open conditions correspond biholomorphically to the spatial part of $\U_D$. The exchange of curves acts by the reflection $\tau$.
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:split} the orbit of a curve is specified by its moment and the choice of its distinguished zero. For a pair put $n=n(u,v)$. At the other curve's distinguished pole the two comparison sections are
+\begin{equation}\label{eq:cancel}
+              Y_1=Q_1+a n,\qquad Y_2=Q_2-a n .
+\end{equation}
+The two terms proportional to $n$ cancel in the sum. Thus $Y_1+Y_2=-2D$ and $x=(Y_1-Y_2)/2$ gives \eqref{eq:Y12}. The derivatives at $u,v$ are $2z_1,2z_2$ since $n'(u)=2$ and $n'(v)=-2$.
+
+Conversely, from $x,z_1,z_2$ recover $Y_i$ by \eqref{eq:Y12}. A quadratic field of nonzero norm has two simple zeros whose derivatives are the opposite square roots of four times that norm. The selected derivatives therefore recover $u,v$ holomorphically, including zeros in the reciprocal chart. Subtract the corrections in \eqref{eq:cancel}. The resulting $Q_i$ have derivatives $2(z_i-a)$ at the selected points. These are nonzero, so \eqref{eq:split} recovers the required orbits. The maps are inverse. Exchanging the curves reverses $n$ and hence $x$.
+\end{proof}
+
+The count is useful. The two moment sections have six complex coefficients. Equation~\eqref{eq:pair} removes three. A common time supplies the fourth coordinate of space-time. On the second curve the equation $\alpha=0$ is a genuine marked divisor. The relation $Q_2=-2D-Q_1$ selects its time orbit and the choice of root selects its ordering. This is why Proposition~\ref{prop:obstruction} does not apply to Lemma~\ref{lem:pair}.
+
+\subsection{The common clock}
+The time used in Definition~\ref{def:rule} can also be recovered on the pair. We spell this out since an unrestricted position-dependent synchronisation would constitute additional data.
+
+\begin{lemma}\label{lem:clock}
+On pairs of marked curves the quotient by opposite time translations has a local time differential invariant under the simultaneous projective lift and exchange. Its normalisation agrees with $t_0=-t$ in the two fixed-pole evaluations.
+\end{lemma}
+
+\begin{proof}
+In a common affine frame let $b_1=u$, $b_2=v$, and let $C_i$ be the marked values from \eqref{eq:clock}. Form the two columns
+\begin{equation}\label{eq:spin}
+ E_i=\frac{2R_i}{C_i}\exp\!\left(\frac{z_i}{2a}\right)
+          \binom{b_i}{1}
+     =\exp\!\left(\frac{t_{0i}}{2a}\right)\binom{b_i}{1}.
+\end{equation}
+Since $C_i'=C_i/j(b_i)$, each column transforms by the same determinant-one matrix. Opposite translations rescale the columns inversely. Their determinant $d_{12}=\det(E_1,E_2)$ is nonzero and provides a coordinate on the remaining time orbit, up to the periods of the original action. Locally set
+\begin{equation}\label{eq:timepair}
+                     \dd t=-a\,\dd\log d_{12}.
+\end{equation}
+Exchange changes the sign of $d_{12}$, leaving \eqref{eq:timepair} invariant. Translating both original times by $\epsilon$ changes $t$ by $-\epsilon$.
+
+For a pointwise check choose $\lambda_0^2=d_{12}$. A determinant-one frame sends $E_1$ to $\lambda_0(0,1)^{\mathsf t}$ and $E_2$ to $\lambda_0(-1,0)^{\mathsf t}$. For the second evaluation compose it with the matrix sending $(x_1,x_2)$ to $(x_2,-x_1)$. In each respective frame the partner is at infinity and the finite column gives $t_{0i}=2a\log\lambda_0$. This is $-t$ up to the choice of logarithmic origin. On a local lift invariant under exchange one may use $t=-(a/2)\log(d_{12}^2)$ with compatible choices of origin.
+\end{proof}
+
+In a common chart, \eqref{eq:timepair} says explicitly that $\dd t=-(\dd t_{01}+\dd t_{02})/2-a\,\dd\log(u-v)$. The adapted-frame check in the proof concerns values at a point. The differential in \eqref{eq:timepair} defines the common clock on the quotient. The evaluation of a quadratic form in \eqref{eq:rule} takes place on the comparison with that clock. It is \emph{not} the pullback of the product metric by a moving choice of frames on the pair. For example, with $m(\lambda)=-1/(\lambda-P)$ a moving frame would replace $\dd b/(b-P)^2$ by $(\dd b-\dd P)/(b-P)^2$. There is no such derivative in the evaluation of a family of tensors at a specified parameter. Once the tensor has been evaluated, all its derivatives include the variation of that parameter.
+
+\subsection{Alignment of the two planes}
+We now explain why the pole on each curve ought to be the distinguished point of the other, if the two contributions are to have a common null direction. Let $X_i=t-z_i$. For brevity, write $L_i(P)$ for the pullback of $L_P$ by $F_i$ with $P$ constant. In a common chart put $L_i=L_i(\infty)$.
+
+\begin{lemma}\label{lem:alignment}
+The cotangent planes spanned respectively by $\dd X_1,\dd u$ and by $\dd X_2,\dd v$ are totally null for $\eta^{-1}$. Their intersection is the line spanned by $\kappa$. Among the covectors $L_i(P)$ the only pair which coincide is
+\begin{equation}\label{eq:align}
+ L_1(v)=L_2(u)=\kappa,\qquad \kappa(T)=1.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In this paragraph let $(W,\wt,Z)$ denote the components of $x$. Differentiate the two zero equations $Y_1(u)=Y_2(v)=0$ at fixed $D$ to find
+\begin{align}
+ 2z_1\,\dd u&=\dd\wt+2u\,\dd Z-u^2\dd W,\notag\\
+ 2z_2\,\dd v&=-\dd\wt-2v\,\dd Z+v^2\dd W .\label{eq:zeros}
+\end{align}
+Equation~\eqref{eq:S} gives $L_1=\dd t+\dd Z-u\,\dd W$ and $L_2=\dd t-\dd Z+v\,\dd W$. By \eqref{eq:L} each $L_i$ belongs to its indicated plane and completes $\dd b_i$ to a basis. Contracting this pair with the inverse of $-\dd t^2+\dd W\,\dd\wt+\dd Z^2$ gives zero for all three products. Moreover $\dd u,\dd v$ are independent by \eqref{eq:zeros}. Since both vanish on $T$, the planes are distinct.
+
+Equation~\eqref{eq:S} gives \eqref{eq:align} at once since $\dd Y_1=\dd x$, $\dd Y_2=-\dd x$ and $n(v,u)=-n(u,v)$. Thus the intersection has dimension one. Each covector has value one on $T$, and $P\mapsto L_i(P)$ is injective by \eqref{eq:L}. This proves uniqueness. In particular
+\begin{equation}\label{eq:corrections}
+ L_1-\kappa=2z_1\frac{\dd u}{u-v},\qquad
+ L_2-\kappa=2z_2\frac{\dd v}{v-u}.
+\end{equation}
+\end{proof}
+
+These are planes of the flat comparison. For example the differential of the marked incidence time in the first curved evaluation is $-\dd t-(1+2a/R_1)\dd z_1$, whereas $\dd X_1=\dd t-\dd z_1$. Conflating the planes would defeat the purpose of pairing different lines.
+
+It follows from Lemmas~\ref{lem:affine} and~\ref{lem:alignment} that the two tensors in \eqref{eq:rule} are $\eta+(a/z_i)\kappa^2$. Their invariant part gives \eqref{eq:main}. Since $\kappa$ is null, the determinant of $g$ equals the determinant of $\eta$. We use the same volume form for both. The coefficients are independent of $t$, so $T$ is Killing. No condition on its metric dual has been used.
+
+\section{Circulation and the two chiralities}\label{sec:curvature}
+
+\subsection{The logarithmic differential}
+Each constant-pole evaluation gives a time potential before the poles are aligned. We shall compare their mean with the time potential of the metric just constructed. In a common chart with $o=\infty$ let $c_i$ be the other zero of $Y_i$, and as before put $b_1=u$, $b_2=v$. Equations~\eqref{eq:raw} and~\eqref{eq:L} give
+\begin{align}
+ \Theta_i&=\frac a{z_i}\,\dd X_i+2a\,\frac{\dd b_i}{b_i-c_i},\notag\\
+ \F_i&=\frac a{z_i^2}\,\dd X_i\wedge\dd z_i
+             -2a\,\frac{\dd b_i\wedge\dd c_i}{(b_i-c_i)^2}.
+ \label{eq:theta}
+\end{align}
+In particular $\Theta_i=F_i^*\Theta_\sharp$ in the identification of \eqref{eq:sharp}. The second-root pole $c_i=\infty$ is regular, since $\dd b_i/(b_i-c_i)=W_i\,\dd b_i/(2z_i)$ for the leading coefficient $W_i$ of $Y_i$. The first-root pole requires a change of chart.
+
+\begin{lemma}\label{lem:log}
+The two potentials obey
+\begin{equation}\label{eq:trans}
+ \tfrac12(\Theta_1+\Theta_2)
+       =(g-\eta)(T,\cdot)+a\,\dd\log(u-v).
+\end{equation}
+Consequently $\F=(\F_1+\F_2)/2$ on the whole regular cover.
+\end{lemma}
+
+\begin{proof}
+Multiply the two equations of \eqref{eq:corrections} by $a/(2z_1)$ and $a/(2z_2)$, respectively, and add. The correction is $a(\dd u-\dd v)/(u-v)$. Under a common change of frame $u-v$ acquires the factor $1/[j(u)j(v)]$. Its logarithmic differential supplies exactly the two changes of potential in \eqref{eq:L}. The identity for curvatures follows since $\eta(T,\cdot)=-\dd t$. No choice of a global logarithm is required.
+\end{proof}
+
+There is a distinction between the two terms in this calculation. The individual corrections in \eqref{eq:corrections}, even after multiplication by their respective coefficients, need not be closed. It is the use of the same calibrated family twice that gives the two logarithmic residues equal magnitude.
+
+\subsection{The direction of the rays}
+We use the cross product on $V$ defined by its Cartesian metric and orientation. Put
+\begin{equation}\label{eq:r}
+ r=n\cdot x,\qquad \delta=n\cdot D,\qquad \Sigma=z_1z_2 .
+\end{equation}
+
+\begin{lemma}\label{lem:rays}
+The equations of the marked zeros imply
+\begin{equation}\label{eq:offset}
+ x=r n+\ii D\times n,\qquad
+ z_1=r-\delta,\qquad z_2=r+\delta,\qquad
+ \Sigma=r^2-\delta^2 .
+\end{equation}
+If $P_\perp=1-n\otimes n$ denotes orthogonal projection onto the plane normal to $n$, then
+\begin{equation}\label{eq:optical}
+ \dd n=\frac{rP_\perp-\ii\delta\,n\times}{\Sigma}\,\dd x .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+A proper complex rotation sends the ordered pair $(u,v)$ to $(\infty,0)$ and hence $n$ to the third axis. In this frame $W_1=0$, $Z_1=z_1$, $\wt_2=0$ and $Z_2=-z_2$, where the subscripts refer to the components in \eqref{eq:V}. Thus the two transverse components of $x$ in \eqref{eq:V} are $D^1+\ii D^2$ and $-(D^1-\ii D^2)$. This proves \eqref{eq:offset} with its sign. For the derivative, at fixed $D$,
+\begin{equation*}
+ P_\perp\dd x=(r\,1+\ii\delta\,n\times)\dd n .
+\end{equation*}
+On the transverse plane $(n\times)^2=-1$. The inverse exists since $\Sigma\ne0$, and gives \eqref{eq:optical}.
+\end{proof}
+
+\subsection{The two Hodge projections}
+The time field of the superposed metric has a useful property. Each one of the two reference curvatures can be recovered from it, even though the choice of an individual potential was arbitrary. For the connection between the single copy and the Killing form in vacuum see \cite[\S4]{EHMP}. Here we need the splitting \emph{before} the vacuum property is known.
+
+\begin{proposition}\label{prop:chiral}
+Let $*_\eta$ denote the flat space-time Hodge operator. On $\U_D$ one has
+\begin{equation}\label{eq:stars}
+ *_g\F_1=*_\eta\F_1=\ii\F_1,\qquad
+ *_g\F_2=*_\eta\F_2=-\ii\F_2 .
+\end{equation}
+In particular \eqref{eq:mainchiral} holds, and $\dd *_\eta\F=\dd *_g\F=0$.
+\end{proposition}
+
+\begin{proof}
+Use $*_3$ for the Hodge operator of the spatial metric $\dd x^2$. In the oriented $Y$-space the angular area of the unit quadric is
+\begin{equation*}
+ \sigma=2\ii\,\frac{\dd b\wedge\dd c}{(b-c)^2},\qquad
+ \dd\left(\frac{\dd b}{b-c}\right)=\frac{\ii}{2}\sigma .
+\end{equation*}
+The sign follows by restriction to $c=-1/\bar b$ as in \eqref{eq:GH}. Equivalently the pullback of the spatial volume is $z^2\dd z\wedge\sigma$ under $Y=z\,n(b,c)$. Since $\dd Y_1=\dd x$ and $\dd Y_2=-\dd x$, their orientations are opposite. Put $\epsilon_1=1$, $\epsilon_2=-1$. Equation~\eqref{eq:theta} becomes
+\begin{equation}\label{eq:fields}
+ \F_i=\frac{a}{z_i^2}
+   \big(\dd t\wedge\dd z_i+\epsilon_i\ii *_3\dd z_i\big).
+\end{equation}
+For a spatial one-form $\xi$, $*_\eta(\dd t\wedge\xi)=-*_3\xi$ and $*_\eta(*_3\xi)=\dd t\wedge\xi$. This proves the flat statements.
+
+To compare with the curved metric, let $k=\partial_t+n\cdot\nabla$ where $\nabla$ is the Cartesian spatial gradient. Its flat dual is $-\kappa$. Put $D_\perp=P_\perp D$ and write $\nabla z_i=n+e_i$. Differentiating $z_i^2=Y_i^2$ and using \eqref{eq:offset} gives
+\begin{equation*}
+ e_i=\frac{-\ii n\times D-\epsilon_iD_\perp}{z_i},
+ \qquad n\times e_i=-\epsilon_i\ii e_i .
+\end{equation*}
+In particular $k(z_i)=1$. The spatial one-form obtained by contracting $*_3\dd z_i$ with $n$ is dual to $\nabla z_i\times n$. Hence
+\begin{equation}\label{eq:alignedField}
+                   \iota_k\F_i=-\frac{a}{z_i^2}\kappa .
+\end{equation}
+Write $g=\eta+H\kappa^2$. In raising both indices of $\F_i$ with $g^{-1}=\eta^{-1}-H k\otimes k$ the correction is proportional to the wedge of $k$ with itself, by \eqref{eq:alignedField}. The volume forms agree, so the two Hodge operators agree on $\F_i$. Now apply \eqref{eq:stars} to Lemma~\ref{lem:log}. It gives \eqref{eq:mainchiral} and the asserted closedness since each $\F_i$ is closed.
+\end{proof}
+
+\section{The vacuum equations}\label{sec:vacuum}
+The preceding result has a consequence for the field equations. On the flat comparison the sum of the two curvatures obeys the source-free Maxwell equations. No Maxwell field has been prescribed. We use this consequence to account for the time components of the Ricci tensor. The remaining cancellation depends on the expansion and shear of the rays.
+
+\begin{lemma}\label{lem:optics}
+In this section write $b$ for the optical expansion per transverse dimension. Put $b=r/\Sigma$, $\omega=-\ii\delta/\Sigma$. In Cartesian spatial indices, with $\varepsilon_{123}=1$, one has
+\begin{equation}\label{eq:jet}
+ \partial_i n_j=b(\delta_{ij}-n_i n_j)+\omega\varepsilon_{ijl}n_l ,
+ \qquad H=a b=\frac a2\Div n .
+\end{equation}
+Here $\delta_{ij}$ is the Euclidean metric. The rays are geodesic and shear-free. Moreover, putting $B_0=\Div(bn)$, one has
+\begin{equation}\label{eq:B}
+ B_0=b^2+\omega^2=\frac1{\Sigma},\qquad
+ \partial_l n_i\,\partial_l n_j=B_0(\delta_{ij}-n_i n_j).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The first identity is \eqref{eq:optical} in components. Its trace is $2b$. The coefficient in \eqref{eq:main} is $a r/\Sigma$, proving the second identity in \eqref{eq:jet}. Contraction with $n_i$ gives zero and the symmetric transverse derivative is pure trace. In particular $k^\mu\partial_\mu k^\nu=0$, $k(r)=1$ and $k(\delta)=0$. Thus
+\begin{equation*}
+ \Div(bn)=\partial_r(r/\Sigma)+2r^2/\Sigma^2=1/\Sigma .
+\end{equation*}
+The last identity of \eqref{eq:B} follows on multiplying the transverse matrix in \eqref{eq:jet} by its transpose.
+\end{proof}
+
+\begin{proposition}\label{prop:vacuum}
+The metric of Definition~\ref{def:rule} has zero Ricci tensor on the complex domain $\U_D$.
+\end{proposition}
+
+\begin{proof}
+Use Cartesian coordinates, and raise indices of $h=g-\eta$ with $\eta$. For a geodesic null Kerr--Schild field the mixed Ricci tensor is the flat raising of the linearised Ricci tensor
+\begin{equation}\label{eq:linear}
+ 2R^{\rm L}_{\mu\nu}=
+ \partial_\mu\partial_\rho h^\rho{}_\nu+
+ \partial_\nu\partial_\rho h^\rho{}_\mu-
+ \Box_\eta h_{\mu\nu} .
+\end{equation}
+On the left of the mixed identity it is the full inverse metric that raises the index. We give the calculation in Appendix~\ref{app:linear}.
+
+Let $n^\flat=n_i\dd x^i$ and use $\Delta$ for the spatial Laplacian. By Lemma~\ref{lem:log} and \eqref{eq:jet},
+\begin{equation*}
+ \F=a\,\dd\big[b(\dd t-n^\flat)\big].
+\end{equation*}
+Expanding $\partial^\mu\F_{\mu\nu}=0$ from Proposition~\ref{prop:chiral} gives respectively
+\begin{equation}\label{eq:Max}
+          \Delta b=0,\qquad \Delta(b n)=\nabla B_0 .
+\end{equation}
+Since $h_{00}=ab$, $h_{0i}=-ab n_i$ and $h_{ij}=ab n_i n_j$, these identities imply $R^{\rm L}_{00}=R^{\rm L}_{0i}=0$. For the spatial components use $\partial_l(b n_l n_j)=B_0 n_j$ and expand the Laplacian of the product. Equation~\eqref{eq:Max} cancels the derivatives of $B_0$, leaving
+\begin{align*}
+ \frac{2}{a}R^{\rm L}_{ij}
+ &=\partial_i(B_0n_j)+\partial_j(B_0n_i)-\Delta(b n_i n_j)\\
+ &=B_0(\partial_i n_j+\partial_j n_i)-2b\,\partial_l n_i\,\partial_l n_j=0 .
+\end{align*}
+The last equality follows from \eqref{eq:jet} and \eqref{eq:B}. Nondegeneracy of $g$ now gives $\Ric(g)=0$.
+\end{proof}
+
+The coefficient of the null square has entered this argument twice. It was first fixed by normal evaluation. Its equality to the mass times the expansion, which is the property needed for the last cancellation, followed from the equations of the two zeros. The optical formula itself is familiar from the Kerr--Schild construction \cite{Kim,EF}.
+
+\section{The Lorentzian exterior}\label{sec:real}
+
+\subsection{Reality and the displacement}
+On $B$ use the antipodal map $\lambda\mapsto-1/\bar\lambda$. Its induced antilinear action on vector fields has coefficient $\lambda^2\overline{Y(-1/\bar\lambda)}$. With the sign of the discriminant in \eqref{eq:V} it is the \emph{negative} of this action that fixes $V_{\R}$. We denote this last involution by a bar. Thus $\wt=\overline W$ and $Z$ is real on $V_{\R}$.
+
+\begin{lemma}\label{lem:real}
+Let $a=2M>0$, $D=\ii\boldsymbol A$ with $\boldsymbol A\in V_{\R}$, and $t,x$ real. Choose the branches with positive real parts near infinity. Then $n$ is real, $g$ is Lorentzian and the pullbacks of $\F_1$ and $\F_2$ are conjugate.
+\end{lemma}
+
+\begin{proof}
+We have $Y_2=-\overline{Y_1}$ and $z_2=\bar z_1$. The minus sign in the first relation cancels the sign in the real structure on vector fields. Hence $v=-1/\bar u$ and $c_2=-1/\bar c_1$. Equation~\eqref{eq:n} makes $n$ real. The coefficient in \eqref{eq:main} is real, and multiplication of that coefficient by a parameter between zero and one preserves the determinant. The signature is therefore $-+++$.
+
+Put $\mu_i=\dd b_i/(b_i-c_i)$. Then $\mu_2=\bar\mu_1-\dd\log\bar u$ on the overlap. As $X_2=\overline{X_1}$, \eqref{eq:theta} proves the assertion about the curvatures. The real part of the change of potential under a change of pole is $-2a\,\dd\log|j(b_i)|$, which has zero period on every loop in the overlap.
+\end{proof}
+
+Choose an oriented axis and write $\boldsymbol A=A\boldsymbol e_3$ with $A$ signed. Let $p=\cos\theta=n^3$, $s=1-p^2$ and $n^1+\ii n^2=\sqrt{s}\,\e^{\ii\psi}$, with $\psi$ of period $2\pi$. Introduce retarded time $U=t-r$. Lemma~\ref{lem:rays} now gives
+\begin{align}
+ x^1+\ii x^2&=(r-\ii A)\sqrt{s}\,\e^{\ii\psi},&
+ x^3&=rp,\notag\\
+ z_1&=r-\ii Ap,& z_2&=r+\ii Ap,\qquad
+ \Sigma=r^2+A^2p^2 .\label{eq:realmap}
+\end{align}
+In particular $X_1=U+\ii Ap$. If we define the height $h$ by the imaginary part of $X_1$ up to the constant origin of the complex clock, and $q$ by the imaginary part of $z_1$, we obtain
+\begin{equation}\label{eq:height}
+ h=h_0+\boldsymbol A\cdot n,\qquad
+ q=-\boldsymbol A\cdot n=\tfrac12\Delta_{S^2}h .
+\end{equation}
+The unit sphere Laplacian has nonpositive spectrum. The dipole in \eqref{eq:height} follows from displacement by a global section of $\OO(2)$.
+
+\subsection{The metric and its physical parameters}
+Differentiating \eqref{eq:realmap} yields $n\cdot\dd x=\dd r+As\,\dd\psi$. Hence
+\begin{align}
+ \kappa&=\dd U-As\,\dd\psi,\qquad H=\frac{2Mr}{\Sigma},\notag\\
+ g&=-\dd U^2-2\dd U\,\dd r+2As\,\dd r\,\dd\psi
+   +\frac{\Sigma}{s}\dd p^2+(r^2+A^2)s\,\dd\psi^2
+   +H\kappa^2 .\label{eq:outgoing}
+\end{align}
+The coordinate singularities at $p=\pm1$ disappear in regular coordinates on the sphere. There is no division by $z_1-z_2$ at the equator.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:main}]
+The complex metric is given by \eqref{eq:main}. Propositions~\ref{prop:chiral} and~\ref{prop:vacuum} establish the curvature assertions. Lemma~\ref{lem:real} and \eqref{eq:mainchiral} give $\F=\operatorname{Re}\F_1$ on the real section. In particular, writing $\iota$ for the first comparison restricted to this section, we have proved
+\begin{equation}\label{eq:realcurv}
+           \dd[g(T,\cdot)]=\operatorname{Re}\big(\iota^*\dd\Theta_\sharp\big).
+\end{equation}
+
+To identify the metric let $\Delta_r=r^2-2Mr+A^2$. Where $\Delta_r\ne0$ introduce $t_{\rm B},\phi$ by
+\begin{equation*}
+ \dd U=\dd t_{\rm B}-\frac{r^2+A^2}{\Delta_r}\dd r,\qquad
+ \dd\psi=\dd\phi-\frac{A}{\Delta_r}\dd r .
+\end{equation*}
+In \eqref{eq:outgoing} both cross terms with $\dd r$ cancel and we find
+\begin{equation}\label{eq:BL}
+\begin{split}
+ g={}&-\frac{\Delta_r}{\Sigma}
+       \big(\dd t_{\rm B}-As\,\dd\phi\big)^2
+   +\frac{s}{\Sigma}\big((r^2+A^2)\dd\phi-A\,\dd t_{\rm B}\big)^2\\
+   &+\frac{\Sigma}{\Delta_r}\dd r^2+\frac{\Sigma}{s}\dd p^2 .
+\end{split}
+\end{equation}
+This is the Kerr metric \cite{Kerr,BL}. For the signs and normalisation of its charges use the asymptotically nonrotating frame of \eqref{eq:BL}. On a slice of $t_{\rm B}$ the leading correction to the Cartesian spatial metric is $2M\hat x_i\hat x_j/r$, with $\hat x$ the asymptotic radial unit vector. The mass integrand $(\partial_jg_{ij}-\partial_i g_{jj})\hat x_i$ is $4M/r^2+O(r^{-3})$, giving mass $M$ with the factor $1/(16\pi)$.
+
+The angular shift in these coordinates is $-2MA/r^3+O(r^{-4})$. Use the sign of extrinsic curvature for which the stationary spatial metric has $K$ equal to its Lie derivative along the shift divided by twice the lapse. This gives $K_{r\phi}=3MA s/r^2+O(r^{-3})$. The trace term drops out of the angular momentum surface integral by orthogonality of the axial and radial vectors. The charge is therefore $(3MA/8\pi)\int_{S^2}s\,\dd\Omega=MA$. In an arbitrary frame $\boldsymbol J=M\boldsymbol A$.
+
+For $r>2M$ the seed condition $z_i\ne a$ holds. The positive solution for $r$ of
+\begin{equation*}
+ \frac{(x^1)^2+(x^2)^2}{r^2+A^2}+\frac{(x^3)^2}{r^2}=1
+\end{equation*}
+is locally unique there by strict radial decrease. When $|A|\le M$, \eqref{eq:outgoing} continues analytically throughout $r>M+\sqrt{M^2-A^2}$. This extends the output tensor. It does not assert regularity of the chosen twistor chart where $z_i=a$. No extension across a horizon is needed. At $D=0$ the outgoing sheet has $z_1=z_2=r$. The partner is then the other zero of the same quadratic, an allowed reference point in \eqref{eq:L}. The metric reduces to
+\begin{equation*}
+ g=-(1-2M/r)\dd U^2-2\dd U\,\dd r+
+ r^2\big(\dd\theta^2+\sin^2\theta\,\dd\psi^2\big).
+\end{equation*}
+This completes the proof.
+\end{proof}
+
+The holomorphic construction places no inequality on the displacement. The bound on $|A|$ characterises the black-hole interpretation of its real section.
+
+\subsection{The clocks and the circulation}
+For a clock following $T$ where $H<1$, proper time per unit time at infinity is $\sqrt{1-H}$. The ratio of two such rates is even in $A$. Since $g(T,\cdot)=-\dd t+H\kappa$, a circle at fixed $t,r,p$, traversed in the direction of increasing $\psi$, has
+\begin{equation}\label{eq:obs}
+                 \oint g(T,\cdot)=-2\pi A(1-p^2)H .
+\end{equation}
+This is the circulation of the Killing one-form, distinct from a light travel time difference. Its flux density on small spanning surfaces is exactly $\operatorname{Re}\F_1$. A change of the auxiliary chart leaves both measurements invariant. Inclining $\boldsymbol A$ at fixed apparatus changes the section $D$ relative to the physical axes.
+
+\section{The role of the reconstruction rule}\label{sec:scope}
+
+\subsection{Kim's superposition on the curved family}
+Kim's nonlinear superposition theorem \cite[Supplement, Lemma 3.2 and Theorem 3.3]{Kim} is the metric result underlying our construction. His formula \cite[(14)--(16)]{Kim} gives the inverse metric in terms of two principal spinors at centres $D$ and $-D$. The stationary time direction identifies their projective spinor spheres. In our notation their distinguished directions are $u,v$. The reflection in \eqref{eq:Y12} reverses the spatial orientation in the second evaluation. This supplies the relative change of chirality seen in \eqref{eq:fields}.
+
+For a direct comparison, raise $-L_1$ and $-L_2$ with $\eta$. In $(W,\wt,Z)$ coordinates their spatial parts are $(0,2u,-1)$ and $(0,-2v,1)$. By \eqref{eq:zeros} their divergences are respectively $1/z_1,1/z_2$. The inverse metric of \eqref{eq:main} is therefore
+\begin{equation*}
+             g^{-1}=\eta^{-1}-M(z_1^{-1}+z_2^{-1})\,k\otimes k .
+\end{equation*}
+This is precisely the superposed inverse metric. The factor $1/2$ in \eqref{eq:rule} is essential for the mass normalisation.
+
+There is a subtlety concerning the reference spinors. Choose distinct constant poles $P,Q'$ avoiding the respective marked zeros. The two covectors are $\dd t-n(u,P)\cdot\dd x$ and $\dd t+n(v,Q')\cdot\dd x$. By \eqref{eq:n} the factor in \cite[Supplement, (A.3)]{Kim} is
+\begin{equation}\label{eq:ratio}
+ \mathcal C=1+\tfrac12\eta^{-1}\big(L_1(P),L_2(Q')\big)
+        =\frac{(u-v)(P-Q')}{(u-P)(v-Q')} .
+\end{equation}
+By \eqref{eq:L} the exact term in \eqref{eq:trans} becomes $a\,\dd\log\mathcal C$. This is the gauge relation of \cite[Supplement, (A.4)]{Kim} with gauge function $\log(\mathcal C^2)$, multiplier $M$ and $k^\flat=-\kappa$. For a common pole the unsimplified denominator vanishes. The differential has a limit after removal of the constant factor $P-Q'$. Lemma~\ref{lem:log} gives the result directly in that gauge.
+
+The potential on the physical angular chart is also familiar. With $u=\e^{-\ii\psi}\cot(\theta/2)$, \eqref{eq:corrections} gives
+\begin{equation}\label{eq:NP}
+ \Theta_1=\frac a{z_1}\kappa+\frac{a\,\dd p}{1-p}
+                         -\ii a(1+p)\dd\psi .
+\end{equation}
+This is the complex potential of Elor, Farnsworth, Graesser and Herczeg \cite[(4.29)]{EFGH}. In their notation put $\cos\theta_{\rm N}=-p$, $\phi_{\rm N}=-\psi$, $t_{\rm N}=-(U+r)$, take rotation parameter $A$ and replace the electric multiplier by $-a$. This compares the normalisations of the two forms, without identifying an electric charge with a mass.
+
+The profile, the spinor combination and the gauge identity thus have precedents. The additional step is to obtain them by evaluating the curved normal metric twice. In the notation of \cite[Appendix A.3]{Incidence}, (A.44) identifies the principal spinor selected by the curved distribution with one root of the flat quadric. The shift in (A.52) changes the root while leaving the curved distribution fixed. In Proposition~\ref{prop:obstruction} this mismatch is the condition $E(b)=0$. Lemma~\ref{lem:pair} replaces that pointwise requirement by \eqref{eq:pair}, an identity of sections on the projective base. The translated root is the marked point of the second curve.
+
+\subsection{What the data do not determine}
+An involution has a canonical linear projection onto its invariant tensors. In \eqref{eq:rule} this is the only constant linear combination which is symmetric and returns the common tensor when the arguments coincide. It would be a stronger assertion to say that the original data, together with these symmetries, require the use of this projection.
+
+\begin{proposition}\label{prop:control}
+There are holomorphic assignments on the same marked family which preserve the reflection, reality, the outgoing null direction, the leading mass and spin, and the Schwarzschild limit, but whose metrics are not vacuum. Even agreement of the assignment with the common input whenever the aligned tensors coincide does not suffice.
+\end{proposition}
+
+\begin{proof}
+Keep $\kappa$ fixed and replace $H$ by a stationary coefficient $N/\Sigma$. With $b=r/\Sigma$ as in \eqref{eq:jet}, the direction $k$ differentiates stationary functions in $r$ at fixed $n$ and has divergence $2r/\Sigma$. Tracing \eqref{eq:linear} and contracting its spatial part with a transverse unit vector $e$ gives
+\begin{equation}\label{eq:controls}
+ R[g]=\frac{\partial_r^2 N}{\Sigma},\qquad
+ \Ric(g)(e,e)=\frac{r\partial_r N-N}{\Sigma^2}.
+\end{equation}
+For the first identity apply $(\partial_r+2r/\Sigma)^2$ to $N/\Sigma$. For the second let $f=N/\Sigma$. The two divergence terms in \eqref{eq:linear} give $b(\partial_r f+2bf)$ after division by two. The Laplacian contributes $-f/\Sigma$ by \eqref{eq:B}. Terms proportional to $k^\flat$ vanish on $e$.
+
+For $N=ar-b_{\rm e}$ with constant $b_{\rm e}>0$ one obtains the Kerr--Newman correction. The scalar curvature vanishes but the second component in \eqref{eq:controls} is $b_{\rm e}/\Sigma^2$. One can take $b_{\rm e}=-D\cdot D$, introducing no extra parameter. This is the familiar product of the two expansions in \cite[Supplement, Theorem 4.2]{Kim}. More generally, any twice differentiable change of the radial numerator with nonzero second derivative is detected by the scalar curvature.
+
+For the last assertion add to $H$ the square of the difference of the aligned norm defects,
+\begin{equation*}
+ \delta H=(a/z_1-a/z_2)^2=\frac{4a^2\delta^2}{\Sigma^2}.
+\end{equation*}
+It vanishes on equal inputs and is real on the physical section. Its decay is $O(r^{-4})$. From \eqref{eq:controls} the resulting scalar curvature is $8a^2\delta^2(3r^2+\delta^2)/\Sigma^4$, generically nonzero for nonzero real spin.
+\end{proof}
+
+\clearpage
+\section{Conclusion}\label{sec:conclusion}
+Kim's nonlinear superposition admits a realisation on the twistor space of a single self-dual Taub--NUT instanton. In the sense of the three criteria of Adamo, Araneda, Seet and Sharma \cite[\S1]{AASS}, this gives a local solution of the gravitational googly problem for Kerr spacetime. The data consist of the stationary marked geometry of Definition~\ref{def:data} and a degree-two section $D$ on its base. The relation between the two moment sections is holomorphic. No independent dual twistor space is required, and the vacuum equations follow from the construction before imposing reality. For $a=2M>0$ and $D=\ii\boldsymbol A$ the real metric has angular momentum $M\boldsymbol A$. It agrees with Kerr on an asymptotic end and continues to the exterior for $|\boldsymbol A|\le M$.
+
+The obstruction at separated centres remains valid. A translated quadratic cannot supply the required common simple branch on an open set of the original curves. What survives translation is the possibility of pairing two lines. Their distinguished points determine the two reference directions, and the two time curvatures give twice the respective Hodge projections of the derivative of the Killing one-form. The logarithmic correction cancels in the circulation. The equality of the coefficient of the null square to the mass times the expansion supplies the remaining optical identity in the vacuum proof.
+
+The prescription includes the projection onto the part invariant under exchange. Proposition~\ref{prop:control} shows that the same marked data admit other holomorphic operations with nonvacuum outputs. Thus the existence of this construction implies no uniqueness of the prescription.
+
+Two features of the argument limit its generality. Stationarity identifies the two projective spinor spaces and gives a common clock. The flat comparison makes the exact mixed Ricci tensor linear in the null square. A first question beyond Kerr is whether a different curved line family admits a holomorphic relation between pairs of curves for which the two curvature projections are closed and the transverse Ricci tensor cancels. Closedness of the two projections alone cannot suffice in general. For instance, on a product of time with a curved Riemannian three-manifold the time one-form is parallel, while the spatial Ricci tensor need not vanish. Without stationarity even the choice of the two planes to be compared would have to be recovered from incidence. The theorem here concerns a prescribed family and supplies no correspondence for freely specifiable gravitational radiation.
+
+\clearpage
+\appendix
+\section{The mixed Ricci tensor}\label{app:linear}
+
+The linearity used in \eqref{eq:linear} is a standard property of geodesic Kerr--Schild metrics \cite{DKS,EFGH,Kim}. We include the calculation to specify which index is raised and where the geodesic hypothesis enters.
+
+\begin{lemma}
+In flat Cartesian coordinates let $k$ be a null vector field with $k^\mu\partial_\mu k^\nu=0$. Set $h_{\mu\nu}=f k_\mu k_\nu$ using the flat dual, and $g=\eta+h$. For twice differentiable fields one has
+\begin{equation}\label{eq:exactR}
+         g^{\mu\rho}R_{\rho\nu}[g]=\eta^{\mu\rho}R^{\rm L}_{\rho\nu}[h],
+\end{equation}
+where $R^{\rm L}$ is given by \eqref{eq:linear}.
+\end{lemma}
+
+\begin{proof}
+Denote differentiation along $k$ by a dot. In this calculation all index movements except the one on the left of \eqref{eq:exactR} use $\eta$. Let $C^\rho_{\mu\nu}$ be the Christoffel expression formed with derivatives of $h$ and inverse $\eta$. Since $g^{-1}=\eta^{-1}-f k\otimes k$ and $\det g=\det\eta$,
+\begin{equation*}
+ \Gamma^\rho_{\mu\nu}=C^\rho_{\mu\nu}
+       +\tfrac12 f\dot f\, k^\rho k_\mu k_\nu,\qquad
+ \Gamma^\rho_{\mu\rho}=0 .
+\end{equation*}
+Put $B_{\mu\nu}=\partial_\mu k_\nu-\partial_\nu k_\mu$. To evaluate the contracted product write
+\begin{align*}
+ 2C^\rho_{\mu\lambda}
+ &=k^\rho A_{\mu\lambda}-(\partial^\rho f)k_\mu k_\lambda
+   +f(k_\lambda B_\mu{}^\rho+k_\mu B_\lambda{}^\rho),\\
+ A_{\mu\lambda}
+ &=k_\lambda\partial_\mu f+k_\mu\partial_\lambda f
+      +f(\partial_\mu k_\lambda+\partial_\lambda k_\mu).
+\end{align*}
+Nullity and $\dot k=0$ give $A_{\mu\lambda}k^\lambda=\dot f k_\mu$ and $B_{\mu\lambda}k^\lambda=0$. Thus terms containing the additional cubic product of $k$ drop out of the contracted product. The two squares involving $\dot f$ and the square of $B$ give
+\begin{equation*}
+ 4\Gamma^\rho_{\mu\lambda}\Gamma^\lambda_{\nu\rho}
+   =\{2\dot f^2+f^2\tr(B^2)\} k_\mu k_\nu .
+\end{equation*}
+Here $B$ in the trace is a mixed matrix. Let $\theta=\partial_\mu k^\mu$ and $E=\partial_\alpha k_\beta\partial^\alpha k^\beta$. Differentiating $\dot k=0$ gives $\dot\theta=-\partial_\mu k^\nu\partial_\nu k^\mu$, whence $\tr(B^2)=-2(\dot\theta+E)$. Also $k^\mu\Box_\eta k_\mu=-E$. Contract \eqref{eq:linear} to obtain
+\begin{equation*}
+ 2 k^\mu R^{\rm L}_{\mu\nu}
+   =\{\ddot f+\theta\dot f+f(\dot\theta+E)\} k_\nu .
+\end{equation*}
+The divergence of $C$ is $R^{\rm L}$. Taking the divergence of the extra connection term and subtracting the contracted product therefore yields
+\begin{equation*}
+ R_{\mu\nu}[g]=R^{\rm L}_{\mu\nu}+f k_\mu k^\rho R^{\rm L}_{\rho\nu}.
+\end{equation*}
+Raising the first index with $g^{-1}$ proves \eqref{eq:exactR}.
+\end{proof}
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{Penrose67}
+R.~Penrose, \emph{Twistor algebra}, \paperdoi{10.1063/1.1705200}{J. Math. Phys. \textbf{8} (1967), 345--366}.
+
+\bibitem{Penrose76}
+R.~Penrose, \emph{Nonlinear gravitons and curved twistor theory},
+\paperdoi{10.1007/BF00762011}{Gen. Relativity Gravitation \textbf{7} (1976), 31--52}.
+
+\bibitem{Penrose15}
+R.~Penrose, \emph{Palatial twistor theory and the twistor googly problem},
+\paperdoi{10.1098/rsta.2014.0237}{Philos. Trans. Roy. Soc. A \textbf{373} (2015), 20140237}.
+
+\bibitem{AASS}
+T.~Adamo, B.~Araneda, S.~Seet and A.~Sharma, \emph{Schwarzschild black holes from twistor space}, \arx{2607.06236v2}.
+
+\bibitem{Ward}
+R.~S. Ward, \emph{Stationary axisymmetric space-times: A new approach},
+Gen. Relativity Gravitation \textbf{15} (1983), 105--109.
+
+\bibitem{FW}
+J.~Fletcher and N.~M.~J. Woodhouse, \emph{Twistor characterization of stationary axisymmetric solutions of Einstein's equations}, in \emph{Twistors in Mathematics and Physics} (T.~N. Bailey and R.~J. Baston, eds.), \paperdoi{10.1017/CBO9781107325821.015}{Cambridge University Press, 1990, pp.~260--282}.
+
+\bibitem{Araneda}
+B.~Araneda, \emph{Twistor quadrics and black holes},
+\paperdoi{10.1103/PhysRevD.108.044040}{Phys. Rev. D \textbf{108} (2023), 044040}, \arx{2212.10491}.
+
+\bibitem{GM}
+A.~Goodenbour and L.~J. Mason, \emph{Minitwistors, black holes \& perturbations}, \arx{2612.00228}.
+
+\bibitem{Kim}
+J.-H. Kim, \emph{Newman--Janis algorithm from Taub--Newman--Unti--Tamburino instantons},
+\paperdoi{10.1103/g6nl-1fbn}{Phys. Rev. Lett. \textbf{136} (2026), 231401}.
+Equation and supplement references are to \arx{2412.19611v2}.
+
+\bibitem{Incidence}
+J.-H. Kim, \emph{Incidence relations for self-dual black holes}, \arx{2608.07774v1}.
+
+\bibitem{Sparling}
+G.~A.~J. Sparling, \emph{The non-linear graviton representing the analogue of the Schwarzschild or Kerr black hole}, Twistor Newsletter \textbf{1} (1976), 14--17.
+
+\bibitem{Hitchin}
+N.~J. Hitchin, \emph{Polygons and gravitons}, Math. Proc. Cambridge Philos. Soc. \textbf{85} (1979), 465--476.
+
+\bibitem{ABMS}
+T.~Adamo, G.~Bogna, L.~Mason and A.~Sharma, \emph{Graviton scattering on self-dual black holes}, \paperdoi{10.1088/1361-6382/ae4a7a}{Class. Quantum Grav. \textbf{43} (2026), 055005}, \arx{2507.18605v2}.
+
+\bibitem{KimTN}
+J.-H. Kim, \emph{Single Kerr--Schild metric for Taub--NUT instanton},
+\paperdoi{10.1103/PhysRevD.111.L021703}{Phys. Rev. D \textbf{111} (2025), L021703}, \arx{2405.09518}.
+
+\bibitem{GH}
+G.~W. Gibbons and S.~W. Hawking, \emph{Gravitational multi-instantons},
+\paperdoi{10.1016/0370-2693(78)90478-1}{Phys. Lett. B \textbf{78} (1978), 430--432}.
+
+\bibitem{EHMP}
+D.~A. Easson, G.~Herczeg, T.~Manton and M.~Pezzelle, \emph{Isometries and the double copy},
+\paperdoi{10.1007/JHEP09(2023)162}{J. High Energy Phys. \textbf{09} (2023), 162}, \arx{2306.13687v4}.
+
+\bibitem{EF}
+D.~A. Easson and M.~J. Falato, \emph{Untwisting the double copy: the zeroth copy as an optical seed}, \paperdoi{10.1007/JHEP05(2026)249}{J. High Energy Phys. \textbf{05} (2026), 249}, \arx{2604.05103}.
+
+\bibitem{Kerr}
+R.~P. Kerr, \emph{Gravitational field of a spinning mass as an example of algebraically special metrics},
+\paperdoi{10.1103/PhysRevLett.11.237}{Phys. Rev. Lett. \textbf{11} (1963), 237--238}.
+
+\bibitem{BL}
+R.~H. Boyer and R.~W. Lindquist, \emph{Maximal analytic extension of the Kerr metric},
+J. Math. Phys. \textbf{8} (1967), 265--281.
+
+\bibitem{EFGH}
+G.~Elor, K.~Farnsworth, M.~L. Graesser and G.~Herczeg, \emph{The Newman--Penrose map and the classical double copy},
+\paperdoi{10.1007/JHEP12(2020)121}{J. High Energy Phys. \textbf{12} (2020), 121}, \arx{2006.08630}.
+
+\bibitem{DKS}
+G.~C. Debney, R.~P. Kerr and A.~Schild, \emph{Solutions of the Einstein and Einstein--Maxwell equations}, \paperdoi{10.1063/1.1664769}{J. Math. Phys. \textbf{10} (1969), 1842--1854}.
+\end{thebibliography}
+\end{document}

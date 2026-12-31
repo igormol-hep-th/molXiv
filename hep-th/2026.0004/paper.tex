@@ -56,98 +56,102 @@ We give a local solution of the gravitational googly problem for the Kerr family
 
 \section{Introduction}\label{sec:intro}
 
-In 1967 Penrose associated a projective line with each point of complexified Minkowski space \cite{Penrose67}. In the nonlinear graviton construction of 1976 the lines become rational curves in a deformed complex threefold \cite{Penrose76}. The way neighbouring curves meet determines the null cones. With a projection onto a projective line and an appropriate symplectic form along its fibres, one obtains a vacuum metric. Of the two spinors representing the chiral halves of the Weyl curvature, one vanishes. This last property, which makes the construction possible, presents a difficulty for Lorentzian gravity. On a Lorentzian real section the two Weyl spinors are complex conjugates. If one vanishes, a vacuum metric is flat.
+In 1967 Penrose associated a projective line with each point of complexified Minkowski space \cite{Penrose67}. In the nonlinear graviton construction of 1976 the lines become rational curves in a deformed complex threefold \cite{Penrose76}. In the regular four-parameter family the way neighbouring curves meet determines the null cones. A projection onto a projective line and a holomorphic symplectic form along the fibres with values in the degree-two bundle on the base fix a Ricci-flat representative. Of the two spinors representing the chiral halves of the Weyl curvature, one vanishes. On a Lorentzian real section the spinors are complex conjugates. Both must then vanish, so that the vacuum space-time is locally flat.
 
-How is one to describe the interactions of the opposite helicity using the same twistor space? This is Penrose's \emph{googly problem} \cite{Penrose15}. A more limited question arises even if we ask for a single gravitational field, known in advance. Adamo, Araneda, Seet and Sharma \cite[\S1]{AASS} proposed three requirements for such a construction and applied them to Schwarzschild. All the data should reside on one twistor space. The restrictions on them should be holomorphic. The resulting metric should satisfy Einstein's equations by construction, without a field equation having to be solved on twistor space. The identification with a known vacuum metric would suffice for the last test, as observed in \cite[\S3.4]{AASS}. We shall give an independent proof of Ricci flatness and require that no space-time field equation be used to select a free function in the metric.
+How is one to describe interacting fields of the opposite helicity using the same twistor conventions? This is Penrose's \emph{googly problem} \cite{Penrose15}. A more limited question arises even if we ask for a single gravitational field, known in advance. Adamo, Araneda, Seet and Sharma \cite[\S1]{AASS} proposed three requirements for such a construction and applied them to Schwarzschild. All the data should reside on one twistor space. The restrictions on them should be holomorphic. The resulting metric should satisfy Einstein's equations by construction, without a field equation having to be solved on twistor space. The identification with a known vacuum metric would suffice for the last test, as observed in \cite[\S3.4]{AASS}. We shall give an independent proof of Ricci flatness and require that no space-time field equation be used to select a free function in the metric.
 
-We ask this question for the exterior of a rotating black hole. Consider two clocks following the stationary Killing field outside the stationary limit. Normalise time at infinity and compare their rates. In a second experiment determine the circulation of the metric dual of the same Killing field around a small closed path. Reversing the spin leaves the rates unchanged but reverses the circulation around an azimuthal circle. A reference direction used to describe one of the two chiralities should affect neither experiment. The difficulty is to say which points of the curved family we are to compare when we change this direction.
+Consider two stationary clocks in the Kerr exterior, both where the time translation normalised at infinity is timelike. Compare their rates with a clock at infinity. At a fixed time integrate the metric dual of the time translation round an oriented orbit of the axial symmetry. If we reverse the spin at fixed mass, keeping the apparatus fixed, the azimuthal reflection relating the two metrics preserves the rates and reverses this circulation. A mere change of coordinates must leave both measurements unchanged. How is the twistor space of the self-dual Taub--NUT instanton to distinguish the two senses of rotation?
 
-\subsection{Two evaluations of one family}
-Twistor descriptions of stationary axisymmetric fields have long been available through the reduction of the self-dual Yang--Mills equations to the Ernst equation \cite{Ward,FW}. Araneda \cite{Araneda} obtained Kerr by deforming a quadric, with the radial function entering the deformation. Goodenbour and Mason \cite{GM} describe vacuum metrics with one Weyl spinor of type D by a symmetry reduction of twistor geometry. Here we start with the gravitational instanton used in the Schwarzschild construction of \cite{AASS}.
+\subsection{Two evaluations of the Taub--NUT metric}
+The Ernst equation for the complex gravitational potential of a stationary axisymmetric vacuum field arises by reduction of the self-dual Yang--Mills equations \cite{Ward,FW}. Araneda \cite{Araneda} recovered Kerr by deforming a quadric, the zero set of a homogeneous quadratic in flat twistor space, with the radial function entering the deformation. Goodenbour and Mason \cite{GM} use the symmetry associated with a Weyl spinor having two repeated principal spinors, that is, with one spinor of type D. We start with the self-dual Taub--NUT instanton used for Schwarzschild in \cite{AASS}.
 
-Kim has already derived Kerr by the nonlinear superposition of a self-dual and an anti-self-dual Taub--NUT field with distinct complex centres \cite{Kim}. His formula combines the two principal spinors and adds the two optical expansions. Our question is whether a \emph{single curved twistor space} supplies both inputs to this formula.
+Kim \cite{Kim} has already derived Kerr by the nonlinear superposition of a self-dual and an anti-self-dual Taub--NUT field with distinct complex centres. His formula combines the principal spinors to give a common null direction. The sum of the divergences of the two ray fields determines the coefficient of the square of the corresponding null one-form in the metric. Our question is whether a \emph{single curved twistor space} supplies both inputs to this formula.
 
-At coincident centres a distinguished point of a curved twistor line lies on the relevant branch of the flat quadric. Translating the quadric while retaining the same curved line destroys this coincidence \cite[Appendix A.3.4]{Incidence}. We give a precise version of this obstruction for simple branches. The way round it is to pair two different curves of the same threefold. The distinguished point of either curve supplies the reference direction for evaluating the metric of the other. The two evaluations then have a common null direction. We shall see that their invariant part under exchange is precisely Kim's metric.
+Flat and curved incidence assign to a space-time point and a projective direction a point of the respective twistor space. At coincident centres a distinguished point of a curved line also satisfies the flat quadric equation. As Kim observed \cite[Appendix A.3.4]{Incidence}, translating the quadric spoils this identification. We prove that for nonzero relative displacement no simple branch, one on which the derivative of the quadratic is nonzero, is common to both incidence relations on an open set of lines in the fixed comparison.
 
-\subsection{Data and hypotheses}
-We work holomorphically until the choice of real section. Products in a line element are symmetric, scalar products are complex bilinear and physical units are chosen so that $G=c=1$. Let $B=\PP^1$ be the projective line. Its holomorphic tangent bundle is the line bundle $\OO(2)$ of degree two. Write $V=H^0(B,TB)$ for the vector space of its holomorphic sections. In an affine coordinate $\lambda$ we suppress $\partial_\lambda$ and write a section $Y$ and its quadratic norm as
+The way round the difficulty is to pair two different curves of the same threefold. The distinguished point of either curve supplies the reference direction for evaluating the metric of the other. The two evaluations have a common null direction and their mean gives Kim's metric.
+
+\subsection{The marked twistor space and the reconstruction rule}
+We work holomorphically until the choice of real section. Products in a line element are symmetric, scalar products are complex bilinear and physical units are chosen so that $G=c=1$. Let $B=\PP^1$ be the projective line. Its holomorphic tangent bundle $TB$ is the line bundle $\OO(2)$ of degree two. Write $V=H^0(B,TB)$ for the three-dimensional space of its holomorphic vector fields. Choose an affine coordinate $\lambda$. For $Y\in V$ use Cartesian components $Y^1,Y^2,Y^3$ and set $W=Y^1+\ii Y^2$, $\wt=Y^1-\ii Y^2$, $Z=Y^3$, where $\ii^2=-1$. The two combinations $W,\wt$ are independent over $\C$. Suppressing $\partial_\lambda$, we write the field and its quadratic form as
 \begin{equation}\label{eq:V}
  Y(\lambda)=W\lambda^2-2Z\lambda-\wt,\qquad
  Y\cdot Y=Z^2+W\wt .
 \end{equation}
-The norm is one quarter of the discriminant. In Cartesian components $W=Y^1+\ii Y^2$, $\wt=Y^1-\ii Y^2$ and $Z=Y^3$. At a zero $b$ the derivative $Y'(b)$ of a vector field is an endomorphism of $T_bB$, hence a scalar independent of the coordinate. Given distinct $b,P\in B$, let $n(b,P)$ be the unique field vanishing at both points with derivative $2$ at $b$. It has unit norm.
+This form, one quarter of the discriminant, gives the scalar product by polarisation. At a zero $b$ the derivative $Y'(b)$ of a vector field is an endomorphism of $T_bB$, hence a scalar independent of the coordinate. At such a zero $Y'(b)^2=4Y\cdot Y$. Given distinct $b,P\in B$, let $n(b,P)$ be the unique field vanishing at both points with derivative $2$ at $b$. Its norm is one and $n(P,b)=-n(b,P)$.
 
 \begin{definition}[Marked twistor data]\label{def:data}
-Fix $a\in\C^\times$. Over the two standard affine charts of $B$ glue a threefold $\pi\colon\Z_a\to B$ with fibre coordinates $\alpha,\beta$. Put $Q=\alpha\beta$. At $\lambda'=1/\lambda$ the transition is
+Fix $a\in\C^\times$. Over the two standard affine charts of $B$ glue a threefold $\pi\colon\Z_a\to B$ with fibre coordinates $\alpha,\beta$. Put $Q=\alpha\beta$. Denote the coordinates in the reciprocal chart by $\lambda'=1/\lambda,\alpha',\beta'$. The transition is
 \begin{equation}\label{eq:glue}
  \alpha'=\lambda^{-1}\alpha\exp\!\left(\frac{Q}{2a\lambda}\right),
  \qquad
  \beta'=\lambda^{-1}\beta\exp\!\left(-\frac{Q}{2a\lambda}\right).
 \end{equation}
-Retain the divisor $\alpha=0$, the relative area $2a\,\dd_v\alpha\wedge\dd_v\beta$, where $\dd_v$ differentiates along the fibres, and the time action generated by
+Mark the divisor $\alpha=0$. Denote differentiation along a fibre by $\dd_v$ and retain the area form $2a\,\dd_v\alpha\wedge\dd_v\beta$ and the time action with generator
 \begin{equation}\label{eq:T0}
  T_0=(\alpha\partial_\alpha-\beta\partial_\beta)/(2a).
 \end{equation}
-The area takes values in $\pi^*\OO(2)$. Contraction with $T_0$ gives $\dd_v Q$. The moment $Q$ is fixed by requiring it to vanish on the marked divisor. We identify $\OO(2)$ with $TB$ using \eqref{eq:V} on the first chart. The vector-field coefficient in the reciprocal chart is $-Q/\lambda^2$.
+The area takes values in $\pi^*\OO(2)$. Its contraction with $T_0$ is $\dd_v Q$, so $Q$ is the moment of the time action. Requiring it to vanish on the marked divisor fixes the additive section on $B$. We identify $\OO(2)$ with $TB$ in the first chart by \eqref{eq:V}. The product in the second chart is $Q/\lambda^2$, whereas the coefficient of the vector field there is $-Q/\lambda^2$.
 
-Take the sections of $\pi$ for which the factors have one simple zero each at distinct points. The zero of $\alpha$ is the distinguished point. The restriction of $Q$ to a section is its \emph{moment section}. We call these curves twistor lines. The additional datum is one field $D\in V$, regarded by pullback as a section of $\pi^*TB$.
+Consider the sections of $\pi$ on which $\alpha,\beta$ each have one simple zero, the two zeros being distinct. We call the sections twistor lines and the zero of $\alpha$ the distinguished point. The restriction of $Q$ to a line is its \emph{moment section}. For the displacement of the centres we supply a single additional field $D\in V$, pulled back to $\Z_a$ by $\pi$.
 \end{definition}
 
-Two curves related by the time action have the same moment section. Pair two such time orbits by requiring their moment sections $Q_1,Q_2$ to satisfy
+The time action rescales the two factors inversely. The moment section and the choice of distinguished zero specify the time orbit, as we prove in Lemma~\ref{lem:normal}. Denote the two moments by $Q_1,Q_2$ and their distinguished zeros by $u,v$, respectively. Pair the orbits by the condition
 \begin{equation}\label{eq:pair}
                        Q_1+Q_2=-2D .
 \end{equation}
-Denote their distinguished points by $u,v$, respectively, and suppose $u\ne v$. Write $2R_1=Q_1'(u)$, $2R_2=Q_2'(v)$ and $z_i=R_i+a$. We require $R_i z_i\ne0$. All assertions about time are local on a logarithmic lift. We take the real clock unwrapped.
+Require $u\ne v$ and define $R_1,R_2$ by $2R_1=Q_1'(u)$ and $2R_2=Q_2'(v)$. For $i=1,2$ put $z_i=R_i+a$ and require $R_i z_i\ne0$. On pairs of lines we quotient by opposite time translations. The remaining time coordinate $t$ has the differential determined in Lemma~\ref{lem:clock}. All time coordinates are local on logarithmic lifts. The physical clock is unwrapped.
 
-To describe the rule for evaluating the metric, first take a single curve with distinguished point $b$ and a fixed reference point $P\ne b$ on $B$. The corresponding affine coordinate has pole $P$. The comparison section is
+To describe the rule for evaluating the metric, first take a single curve with distinguished point $b$ and a fixed reference point $P\ne b$ on $B$. In an affine coordinate with pole $P$ form the comparison section
 \begin{equation}\label{eq:flat-intro}
                  Y=Q+a\,n(b,P).
 \end{equation}
-Its derivative at $b$ is $2z$, where $z=a+Q'(b)/2$. Thus $Y^2=z^2$, with the square denoting the norm in \eqref{eq:V}. A variation of a twistor line is a section of its normal bundle. In the splitting $\OO(1)\oplus\OO(1)$ it is a pair of linear polynomials. Applying the relative area to their linear and constant columns, in that order, gives the quadratic form on variations. We prove the splitting and calculate this form in Lemma~\ref{lem:normal}. On the ordered cover use \eqref{eq:flat-intro} in reverse to pull this form back to $(t,Y,z)$. Denote the resulting tensor by $\SsP_P$. Its time coordinate $t$ is the negative of the affine time $t_0$ along $T_0$ specified in \eqref{eq:split}. This sign selects outgoing rays. Section~\ref{sec:normal} derives the flat comparison and shows that the remaining choice of time origin drops out.
+Write $z=a+Q'(b)/2$. The derivative of $Y$ at $b$ is $2z$, so $Y^2=z^2$, where the square denotes \eqref{eq:V}. Choosing the square root $z$ specifies $b$ by its derivative, and \eqref{eq:flat-intro} then recovers $Q$.
+
+An infinitesimal displacement transverse to a line is a section of its normal bundle. Denote the line bundle of degree one on $B$ by $\OO(1)$. On the regular set just specified the normal bundle splits as $\OO(1)\oplus\OO(1)$, so the displacement is represented by a pair of linear polynomials. The linear coefficients form one column, the constants another. Applying the relative area to the columns in this order gives the quadratic form on displacements. Lemma~\ref{lem:normal} proves the splitting and calculates the form. We pull it back by the inverse of \eqref{eq:flat-intro} to the variables $(t,Y,z)$ and denote the resulting tensor by $\SsP_P$. In the affine frame with pole $P$, we identify $t$ with the negative of the affine coordinate $t_0$ along $T_0$ in \eqref{eq:split}. This sign selects outgoing rays. Lemma~\ref{lem:affine} shows that the choice of affine coordinate with this pole and a constant change of time origin leave the tensor unchanged.
 
 \begin{definition}[Reconstruction]\label{def:rule}
-Put $n=n(u,v)$ and $x=(Q_1-Q_2)/2+a n$. The two comparison sections with poles $v,u$ are
+Put $n=n(u,v)$ and $x=(Q_1-Q_2)/2+a n$. The opposite corrections $\pm a n$ cancel in the sum. Hence by \eqref{eq:pair} the comparison sections $Y_1,Y_2$ with poles $v,u$ are
 \begin{equation}\label{eq:Y12}
        Y_1=x-D,\qquad Y_2=-x-D.
 \end{equation}
-Write $\U_D$ for the open part of the branched cover of $(t,x)\in\C\times V$ with selected square roots $z_i^2=Y_i^2$ satisfying $z_i(z_i-a)\ne0$ and $u\ne v$. Here $u,v$ are the zeros of $Y_1,Y_2$ with derivatives $2z_1,2z_2$. Let $F_i$ send $(t,x,z_1,z_2)$ to $(t,Y_i,z_i)$, and let $\tau$ exchange the two evaluations by sending $(x,z_1,z_2)$ to $(-x,z_2,z_1)$ at fixed $t$. Define
+Write $\U_D$ for the open part of the branched cover of $(t,x)\in\C\times V$ with selected square roots $z_i^2=Y_i^2$ satisfying $z_i(z_i-a)\ne0$ and $u\ne v$. Here $u,v$ are the zeros of $Y_1,Y_2$ with derivatives $2z_1,2z_2$. Let $F_i$ send $(t,x,z_1,z_2)$ to $(t,Y_i,z_i)$, and let $\tau$ exchange the two evaluations by sending $(x,z_1,z_2)$ to $(-x,z_2,z_1)$ at fixed $t$. Call the first evaluation $\mathcal B$. Take for $g$ its part invariant under exchange, namely
 \begin{equation}\label{eq:rule}
  \mathcal B=\left.F_1^*\SsP_P\right|_{P=v},\qquad
  g=\tfrac12\left(\mathcal B+\tau^*\mathcal B\right).
 \end{equation}
-In the first expression one pulls back the tensor with $P$ held fixed and then evaluates its coefficients at $P=v$. The second term uses $F_2$ and $P=u$.
+Hold $P$ fixed in forming the pullback and only then set $P=v$. The second term uses $F_2$ and $P=u$. Subsequent differentiation includes the variation of the partner points.
 \end{definition}
 
-For the statement of the result let $\eta=-\dd t^2+\dd x\cdot\dd x$ and $T=\partial_t$. The \emph{Killing two-form} of $T$ is $\F=\dd[g(T,\cdot)]$. In a common affine chart with a constant pole $o$ avoiding $u,v$, put
+Denote the flat comparison metric by $\eta=-\dd t^2+\dd x\cdot\dd x$ and the time translation by $T=\partial_t$. The \emph{Killing two-form} of $T$ is $\F=\dd[g(T,\cdot)]$. Choose a common affine chart whose constant pole $o$ avoids $u,v$. Denote the two corrections to the flat time one-form by $\Theta_i$ and their exterior derivatives by $\F_i$. Thus
 \begin{equation}\label{eq:raw}
           \Theta_i=(F_i^*\SsP_o-\eta)(T,\cdot),\qquad
           \F_i=\dd\Theta_i .
 \end{equation}
-We use the orientation $\dd t\wedge\dd x^1\wedge\dd x^2\wedge\dd x^3$ for the flat metric and continue its volume form to $g$ as specified below. Write $*_g$ for the associated Hodge operator.
+Use the Cartesian components $x^1,x^2,x^3$ of $x$. For both metrics we take $\dd t\wedge\dd x^1\wedge\dd x^2\wedge\dd x^3$ as volume form. We verify in \S\ref{sec:alignment} that the determinants agree. Write $*_g$ for the Hodge operator of $g$ with this choice.
 
 \begin{theorem}\label{thm:main}
-On $\U_D$, the prescription of Definitions~\ref{def:data} and~\ref{def:rule} gives a stationary holomorphic Ricci-flat metric, independent of the auxiliary affine frames. More precisely, with $\kappa=\dd t-n\cdot\dd x$,
+On $\U_D$, the prescription of Definitions~\ref{def:data} and~\ref{def:rule} gives a stationary holomorphic Ricci-flat metric, independent of the auxiliary affine frames. The common null covector, normalised to take the value one on $T$, is $\kappa=\dd t-n\cdot\dd x$. The metric and the two curvature forms satisfy
 \begin{align}
  g&=\eta+\frac a2\left(\frac1{z_1}+\frac1{z_2}\right)\kappa^2,
        \label{eq:main}\\
  \F_1&=\F-\ii *_g\F,\qquad
  \F_2=\F+\ii *_g\F .\label{eq:mainchiral}
 \end{align}
-In particular the $\F_i$ are independent of $o$.
+Thus $\F_i$ are twice the respective chiral projections of $\F$ and are independent of $o$.
 
-Take the positive real form $V_{\R}$ of \eqref{eq:V} given by real Cartesian components. Choose $a=2M>0$, $D=\ii\boldsymbol A$ with $\boldsymbol A\in V_{\R}$, and $t,x$ real. On the end where both square roots have positive real part, $g$ is the outgoing Kerr metric of mass $M$ and angular momentum $\boldsymbol J=M\boldsymbol A$. Its Killing two-form is the real part of $\F_1$ there. For $|\boldsymbol A|\le M$ the metric so obtained continues analytically over the Kerr exterior. At $D=0$ the real metric is Schwarzschild.
+Take the positive real form $V_{\R}$ of \eqref{eq:V} given by real Cartesian components. For a positive real number $M$ and a vector $\boldsymbol A\in V_{\R}$ set $a=2M$, $D=\ii\boldsymbol A$ and take $t,x$ real. On the end where both square roots have positive real part, $g$ is the outgoing Kerr metric of mass $M$ and angular momentum $\boldsymbol J=M\boldsymbol A$. Its Killing two-form is the real part of $\F_1$ there. For $|\boldsymbol A|\le M$ the metric so obtained continues analytically over the Kerr exterior. At $D=0$ the real metric is Schwarzschild.
 \end{theorem}
 
-The contribution of the theorem is the realisation of the two chiral inputs and their superposition on the marked line family. The reflection and the projection in \eqref{eq:rule} specify how to combine the data. The theorem asserts existence. Holomorphicity alone does not single out this operation.
+On the real end the stationary clock rates follow from $g(T,T)$, and the circulation on a contractible loop from the flux of the real part of $\F_1$ through a spanning surface. Neither depends on the auxiliary chart. The theorem asserts the existence of a realisation of Kim's superposition on the marked family. Holomorphicity alone does not single out the projection in \eqref{eq:rule}.
 
-In \S\ref{sec:normal} we calculate the metric of the curved line family. Section~\ref{sec:alignment} first proves the obstruction to translating the coincidence branch and then identifies the space of paired lines with $\U_D$ to derive \eqref{eq:main}. In \S\ref{sec:curvature} we show that the change in the two potentials upon alignment is, in the sum, an exact differential. Their curvatures give \eqref{eq:mainchiral}. Section~\ref{sec:vacuum} uses this splitting to prove the vacuum equations. Section~\ref{sec:real} identifies the real section and completes the proof. In \S\ref{sec:scope} we compare the construction with Kim's superposition and examine its limitations.
+In \S\ref{sec:normal} we calculate the metric of the curved line family. Section~\ref{sec:alignment} first proves the obstruction to translating the coincidence branch and then identifies the space of paired lines with $\U_D$ to derive \eqref{eq:main}. In \S\ref{sec:curvature} we show that the change in the two potentials upon alignment is, in the sum, a locally exact differential. Their curvatures give \eqref{eq:mainchiral}. Section~\ref{sec:vacuum} uses this splitting to prove the vacuum equations. Section~\ref{sec:real} identifies the real section and completes the proof. In \S\ref{sec:scope} we compare the construction with Kim's superposition and examine its limitations.
 
 \section{Normal evaluation on the Taub--NUT family}\label{sec:normal}
 
-The construction uses two properties of the instanton. Its stationary orbits are described by quadratic sections. In addition, a choice of one point on the projective line exhibits its metric as a null square added to a flat metric. We derive both statements from \eqref{eq:glue}. The twistor description of the instanton goes back to Sparling and Hitchin \cite{Sparling,Hitchin}. For the factorised presentation see Adamo, Bogna, Mason and Sharma \cite[\S3 and Appendix A]{ABMS}, in particular their (3.17)--(3.19). For the single Kerr--Schild form and its incidence relations see \cite{KimTN,AASS,Incidence}. The scale and the sign of time will be important.
+A quadratic section with a distinguished simple zero labels a stationary orbit of the instanton. A choice of pole away from this zero gives the metric of the instanton in Kerr--Schild form, a flat metric plus a multiple of the square of a null one-form. We derive both properties from \eqref{eq:glue}. The twistor description of the instanton goes back to Sparling and Hitchin \cite{Sparling,Hitchin}. For the factorised presentation see Adamo, Bogna, Mason and Sharma \cite[\S3 and Appendix A]{ABMS}, in particular their (3.17)--(3.19). For the single Kerr--Schild form and its incidence relations see \cite{KimTN,AASS,Incidence}. The scale and the sign of time will be important.
 
-\subsection{Curves and variations}
-Use a coordinate in which the distinguished point $b$ is finite. Put $l=\lambda-b$. Let $2R$ be the derivative of the moment at $b$ and $w$ its leading quadratic coefficient. Write $z=R+a$.
+\subsection{Marked lines and their normal bundles}
+Use a coordinate in which the distinguished point $b$ is finite. Put $l=\lambda-b$. Let $2R$ be the derivative of the moment at $b$ and $w$ its leading quadratic coefficient. Write $z=R+a$. We choose the origin of the local parameter $t_0$ along $T_0$ as follows, writing $L$ for the exponent used to split $Q$ into its two factors.
 
 \begin{lemma}\label{lem:normal}
 On $Rz\ne0$, the marked curves have a local parametrisation by $(t_0,z,b,w)$ given by
@@ -155,30 +159,33 @@ On $Rz\ne0$, the marked curves have a local parametrisation by $(t_0,z,b,w)$ giv
  Q&=l(2R+wl),& L&=(-t_0+z+wl)/(2a),\nonumber\\
  \alpha&=l\e^{-L},&\beta&=(2R+wl)\e^L .\label{eq:split}
 \end{align}
-Their normal bundles are $\OO(1)\oplus\OO(1)$. Let $e=\dd z-w\,\dd b$ and $\ell=\dd t_0+e$. In the calibration of Definition~\ref{def:data} their metric is
+Their normal bundles are $\OO(1)\oplus\OO(1)$. Let $e=\dd z-w\,\dd b$ and $\ell=\dd t_0+e$. The metric $\gs$ on the family, in the calibration of Definition~\ref{def:data}, is
 \begin{equation}\label{eq:seed}
  \gs=-\dd t_0^2+e^2+2z\,\dd b\,\dd w+\frac az\ell^2 .
 \end{equation}
 \end{lemma}
 
 \begin{proof}
-The only positive power of $\lambda$ in $Q/(2a\lambda)$ is $w\lambda/(2a)$. This accounts for the $\lambda$-dependence of $L$ in \eqref{eq:split} and makes the reciprocal expressions in \eqref{eq:glue} regular at infinity. The ratio of two splittings with the same moment and ordered zeros is holomorphic and nowhere zero on $B$. It is constant, giving the time freedom in \eqref{eq:split}. Differentiation in $t_0$ induces \eqref{eq:T0}.
+The only positive power of $\lambda$ in $Q/(2a\lambda)$ is $w\lambda/(2a)$. This accounts for the $\lambda$-dependence of $L$ in \eqref{eq:split} and makes the reciprocal expressions in \eqref{eq:glue} regular at infinity. If $w=0$, the reciprocal expression for $\beta$ has a simple zero there. For two splittings with the same moment and ordered zeros the ratio of the two $\alpha$ factors is holomorphic and nowhere zero on $B$. It is constant, giving the time freedom in \eqref{eq:split}. Differentiation in $t_0$ induces \eqref{eq:T0}.
 
-The normal bundle of a section identifies with the vertical tangent bundle along it. At fixed $\lambda$, vary the four parameters of \eqref{eq:split}. Introduce the two linear polynomials in $l$ with one-form coefficients
+Since $\pi$ maps the section isomorphically onto $B$, variations at fixed $\lambda$, tangent to the fibres, represent normal displacements. To recognise when such a displacement vanishes, consider the two linear polynomials $\theta_0,\theta_1$ with one-form coefficients,
 \begin{equation}\label{eq:rows}
  \theta_0=\dd b-\frac{l}{2z}\ell,\qquad
  \theta_1=e-\dd t_0+\frac az\ell+l\,\dd w .
 \end{equation}
-To see how they describe evaluation put $B_1=2a\,\dd b+l(e-\dd t_0+l\,\dd w)$. Then
+Put $B_1=2a\,\dd b+l(e-\dd t_0+l\,\dd w)$. Since $\dd l=-\dd b$ and $2a\,\dd L=e-\dd t_0+l\,\dd w$, differentiation of \eqref{eq:split} gives
 \begin{align*}
- B_1&=2a\theta_0+l\theta_1,\\
- \dd Q&=2l e-2R\,\dd b+l^2\dd w=l B_1-2z\theta_0,\\
- 2a\,\dd\alpha\wedge\dd\beta
-       &=-l^{-1}B_1\wedge\dd Q=-2z\,\theta_0\wedge\theta_1 .
+ -2a\e^L\dd\alpha&=B_1=2a\theta_0+l\theta_1,\\
+ \dd Q&=2l e-2R\,\dd b+l^2\dd w=B_1-2z\theta_0 .
 \end{align*}
-The last expression is regular at $l=0$. For finite $l$ the forms are independent, as is seen by using the coframe $\dd b,\ell,e-\dd t_0,\dd w$. Their leading coefficients are independent at infinity. The two evaluation maps given by the vertical variations and by \eqref{eq:rows} therefore have rank two with the same kernel at every point. They identify the normal bundle holomorphically with two copies of $\OO(1)$. The four coefficients in \eqref{eq:rows} form a coframe. Thus the four variations supply all normal sections.
+Away from $l=0$ we may use $\dd\alpha\wedge\dd\beta=(\dd\alpha/\alpha)\wedge\dd Q$. Hence
+\begin{equation*}
+ 2a\,\dd\alpha\wedge\dd\beta
+       =-l^{-1}B_1\wedge\dd Q=-2z\,\theta_0\wedge\theta_1 .
+\end{equation*}
+The last expression is regular at $l=0$. For finite $l$ the rows are independent in the coframe $\dd b,\ell,e-\dd t_0,\dd w$. At infinity the rows in the reciprocal frame have values $-\ell/(2z)$ and $\dd w$, again independent. Evaluation of $(\dd\alpha,\dd\beta)$ and of $(\theta_0,\theta_1)$ gives two maps which have rank two and, by the exterior product identity, the same kernel. Quotienting the bundle of parameter variations by this kernel identifies the normal bundle holomorphically with $\OO(1)\oplus\OO(1)$. The four coefficients in \eqref{eq:rows} form a coframe, so the variations supply all normal sections.
 
-For a tangent vector, the normal section vanishes somewhere precisely when its linear and constant coefficients are dependent. Taking these coefficients as the first and second columns, respectively, the quadratic form with the specified normal area is
+Evaluate the forms on a tangent vector. The normal section vanishes somewhere precisely when its linear and constant columns are dependent. A vanishing linear column gives a zero at infinity. Applying the normal area to the columns in this order gives
 \begin{equation*}
  -2z\det
  \begin{pmatrix}
@@ -187,10 +194,10 @@ For a tangent vector, the normal section vanishes somewhere precisely when its l
  \end{pmatrix}
  =\ell\big(e-\dd t_0+(a/z)\ell\big)+2z\,\dd b\,\dd w .
 \end{equation*}
-The entries are evaluated on the same vector. This is \eqref{eq:seed}. Translation from $\lambda$ to $l$ does not change the determinant. The order of the columns gives $\gs(T_0,T_0)\to-1$ as $z\to\infty$.
+This is \eqref{eq:seed}. Translation from $\lambda$ to $l$ does not change the determinant. The order of the columns gives $\gs(T_0,T_0)\to-1$ as $z\to\infty$.
 \end{proof}
 
-\subsection{The instanton and its affine comparison}
+\subsection{The Taub--NUT metric and its flat comparison}
 For two distinct finite points $b,c$ the Cartesian notation of \eqref{eq:V} gives
 \begin{equation}\label{eq:n}
  n(b,c)=\frac{(2,-2bc,b+c)}{b-c}
@@ -200,21 +207,31 @@ This is the polynomial $2(\lambda-b)(\lambda-c)/(b-c)$. Thus $n(c,b)=-n(b,c)$ an
 \begin{equation}\label{eq:quadric}
  n^2=1,\qquad \dd n\cdot\dd n=\frac{4\,\dd b\,\dd c}{(b-c)^2}.
 \end{equation}
-These formulae have regular limits in reciprocal coordinates when just one point is infinite. Projective changes of coordinate act as proper complex rotations. In fact the polynomial transforms as a vector field, its discriminant is invariant and the projective group is connected.
+In reciprocal coordinates the formulae extend to either point at infinity, provided the two points remain distinct. Projective changes act as proper complex rotations since they preserve the discriminant and the group is connected.
 
-We check the identification of the instanton. Let $s_0=b-2R/w$ denote the second zero of $Q$, interpreted projectively, and put $\rho=\dd b/(b-s_0)$. Choose a reference length $R_0\ne0$ and introduce the incidence coordinate $X$ by the value $C$ of $\beta$ at the marked point,
+We check the identification of the instanton. Let $s_0=b-2R/w$ denote the second zero of $Q$, with $s_0=\infty$ for $w=0$, and put $\rho=\dd b/(b-s_0)$. Choose a reference length $R_0\ne0$ and introduce the incidence coordinate $X$ by the value $C$ of $\beta$ at the marked point,
 \begin{equation}\label{eq:clock}
  C=2R\e^{(z-t_0)/(2a)}=2R_0\e^{-X/(2a)},\qquad
  t_0=X+z+2a\log(R/R_0).
 \end{equation}
-As $Q=R\,n(b,s_0)$, its spatial metric is $\dd Q^2=e^2+2R\,\dd b\,\dd w$. With $V_0=1+a/R$, completion of the square gives
+As $Q=R\,n(b,s_0)$, its spatial metric is $\dd Q^2=e^2+2R\,\dd b\,\dd w$. Put $V_0=1+a/R$. On completing the square in $\dd t_0$ we obtain the one-form
+\begin{equation*}
+ \dd t_0-\frac aR e=\dd X+\frac{aw}{R}\,\dd b+V_0\,\dd R
+                     =\dd X+2a\rho+V_0\,\dd R .
+\end{equation*}
+Thus
 \begin{equation}\label{eq:GH}
  \gs=-V_0^{-1}\big(\dd X+2a\rho+V_0\dd R\big)^2+V_0\,\dd Q^2 .
 \end{equation}
-On the real unit sphere $s_0=-1/\bar b$, write $b=\e^{-\ii\psi}\cot(\theta/2)$ and take the outward area $\sigma=\sin\theta\,\dd\theta\wedge\dd\psi$. Then $2a\,\dd\rho=\ii a\sigma$ and $*_3\dd V_0=-a\sigma$, where $*_3$ uses $\dd Q^2$. The fibre one-form in parentheses multiplied by $\ii$ has curvature $*_3\dd V_0$. After a local change of fibre coordinate this is the complexification of the one-centre Gibbons--Hawking metric \cite{GH}. Its Euclidean time circle plays no part in the Lorentzian reality condition.
+To check the orientation, take $R>0$ and $s_0=-1/\bar b$. In polar and azimuthal angles $\theta,\psi$ on the real unit sphere write $b=\e^{-\ii\psi}\cot(\theta/2)$. Let $\sigma=\sin\theta\,\dd\theta\wedge\dd\psi$ be the outward area form and $*_3$ the Hodge operator for $\dd Q^2$ with volume $R^2\dd R\wedge\sigma$. Substitution gives
+\begin{equation*}
+ \rho=-\tfrac12\cot(\theta/2)\,\dd\theta-\tfrac{\ii}2(1+\cos\theta)\,\dd\psi,\qquad
+ 2a\,\dd\rho=\ii a\sigma,\qquad *_3\dd V_0=-a\sigma .
+\end{equation*}
+Thus $\ii$ times the fibre one-form in \eqref{eq:GH} has curvature $*_3\dd V_0$. A local change of fibre coordinate gives the complexified one-centre Gibbons--Hawking metric \cite{GH}. Its Euclidean time circle plays no part in the Lorentzian reality condition.
 
 \begin{lemma}[Evaluation at a fixed pole]\label{lem:affine}
-Fix $P\ne b$ and form $Y=Q+a n(b,P)$, with $z$ the selected square root of $Y^2$. In the coordinate with pole $P$, set $t_0=-t$. The pullback of \eqref{eq:seed} to $(t,Y,z)$ is
+Fix $P\ne b$ and form $Y=Q+a n(b,P)$, with $z$ the selected square root of $Y^2$. In a coordinate with pole $P$, set $t_0=-t$. Hold $P$ fixed in taking differentials. Denote by $L_P$ the null one-form in the Kerr--Schild expression, normalised to take the value one on $\partial_t$. The pullback of \eqref{eq:seed} to $(t,Y,z)$ is
 \begin{equation}\label{eq:S}
  \SsP_P=-\dd t^2+\dd Y^2+\frac az L_P^2,\qquad
  L_P=\dd t-n(b,P)\cdot\dd Y .
@@ -228,22 +245,34 @@ Set $P=\infty$. Then $n(b,\infty)$ is the polynomial $2(\lambda-b)$, so
  Y&=l(2z+wl),&
  (W,\wt,Z)&=(w,2zb-wb^2,wb-z).\label{eq:cart}
 \end{align}
-Consequently $\dd Y^2=e^2+2z\,\dd b\,\dd w$ and $n(b,\infty)\cdot\dd Y=b\,\dd w-\dd Z=e$. Equation \eqref{eq:seed} gives \eqref{eq:S}. Conversely the selected root of $Y$ and its leading coefficient recover $b,w$. The Jacobian is regular for $z\ne0$, even at $w=0$. Formula \eqref{eq:n} now proves the asserted covariance and holomorphicity. A change $t_0=-t+f(Y)$ preserving the identified flat metrics would introduce the mixed term $2\,\dd t\,\dd f$, hence $\dd f=0$.
+Consequently $\dd Y^2=e^2+2z\,\dd b\,\dd w$ and $n(b,\infty)\cdot\dd Y=b\,\dd w-\dd Z=e$. Equation \eqref{eq:seed} gives \eqref{eq:S}. Conversely the selected root of $Y$ and its leading coefficient recover $b,w$. The Jacobian of $(W,\wt,Z)$ with respect to $(w,b,z)$ is $-2z$, even at $w=0$. Formula \eqref{eq:n} now proves the asserted covariance and holomorphicity. A change $t_0=-t+f(Y)$ preserving the identified flat metrics would introduce the mixed term $2\,\dd t\,\dd f$, hence $\dd f=0$.
 \end{proof}
 
-The comparison in this lemma moves the curved line as $P$ varies at fixed $Y$. It is useful to see why this qualification matters. In a reference chart with pole $\infty$, denote the second zero of $Y$ by $c=b-2z/w$. Then
+\subsection{Changes of pole on the curved family and the flat comparison}
+What is held fixed when we change the pole? In Lemma~\ref{lem:affine}, fixing $Y$ on the chosen sheet fixes $b$, so the curved moment $Q=Y-a n(b,P)$ varies with $P$. In the reference chart with pole $\infty$, let $c$ be the second zero of $Y$. In terms of its quadratic coefficient $W$ we have $c=b-2z/W$, with $c=\infty$ for $W=0$. Then
 \begin{equation}\label{eq:L}
  L_\infty=\dd(t-z)+2z\frac{\dd b}{b-c},\qquad
  L_P=L_\infty-2z\frac{\dd b}{b-P}.
 \end{equation}
-The second equality follows from \eqref{eq:n} and the differential of $Y(b)=0$. For a constant change of frame $m(\lambda)=(p_0\lambda+q_0)/(c_0\lambda+d_0)$ of determinant one, put $j(\lambda)=c_0\lambda+d_0$. Simultaneous transformation of $b,c$ subtracts $\dd\log j(b)$ from $\dd b/(b-c)$. The potential $(a/z)L_\infty$ consequently changes by $-2a\,\dd\log j(b)$. The periods of this change lie in $4\pi\ii a\mathbb Z$. The coefficient $a/z$ is also the residue at $b$ of $2a\,\dd\lambda/Y(\lambda)$.
+For the second equality, differentiate $Y(b)=0$ to obtain $(\dd Y)(b)=-2z\,\dd b$. By \eqref{eq:n},
+\begin{equation*}
+ \big(n(b,P)-n(b,\infty)\big)\cdot\dd Y
+ =-\frac{(\dd Y)(b)}{b-P}=\frac{2z\,\dd b}{b-P}.
+\end{equation*}
+For a constant change of frame $m(\lambda)=(p_0\lambda+q_0)/(c_0\lambda+d_0)$ of determinant one, put $j(\lambda)=c_0\lambda+d_0$. Simultaneous transformation of $b,c$ subtracts $\dd\log j(b)$ from $\dd b/(b-c)$. The correction $(a/z)L_\infty$ to the flat time one-form consequently changes by $-2a\,\dd\log j(b)$. The periods of this change lie in $4\pi\ii a\mathbb Z$. The coefficient $a/z$ is also the residue at $b$ of $2a\,\dd\lambda/Y(\lambda)$.
+
+Now keep the curved line fixed. Use primes for the data in the new frame. We lift $m$ to the twistor space so that the moment, its distinguished zero and the value of $\beta$ there transform according to
+\begin{equation*}
+ Q'(m(\lambda))=Q(\lambda)/j(\lambda)^2,\qquad
+ b'=m(b),\qquad C'=C/j(b).
+\end{equation*}
 
 \begin{proposition}[Comparison on a fixed curved line]\label{prop:fixed}
-Put $\mu=w\,\dd b/(2z)$ in an adapted chart. On the original curved lines the curvature of the one-form $\Theta=(a/z)\dd X+2a\mu$ changes under a change of adapted pole by
+Put $\mu=w\,\dd b/(2z)$ in an adapted chart. For the one-form $\Theta=(a/z)\dd X+2a\mu$ on the curved family, a change of pole gives
 \begin{equation}\label{eq:defect}
  \dd\Theta'-\dd\Theta=4a^2z^{-2}\dd\log j(b)\wedge\dd z .
 \end{equation}
-In particular these expressions do not give a common curvature on the original lines when the omitted point changes.
+Thus this prescription gives different curvatures on the curved family for distinct poles.
 \end{proposition}
 
 \begin{proof}
@@ -254,7 +283,7 @@ The projective lift on a common finite chart is
  \beta'=\frac{\beta}{j(\lambda)}
      \exp\!\left(-\frac{c_0Q}{2a j(\lambda)}\right).
 \end{equation}
-It preserves the relative area with weight two. To check the new pole, put $N=p_0\lambda+q_0$. In the reciprocal frame the two exponents combine using $c_0N+1=p_0j$ to give $\pm p_0 Q/(2aN)$. At the old infinity use the reciprocal coordinates of \eqref{eq:glue}. If $c_0\ne0$ the first fibre multiplier is $(\lambda/j)\exp[-d_0Q/(2a\lambda j)]$. If $c_0=0$ use reciprocal coordinates in both charts, giving $(\lambda/N)\exp[-q_0Q/(2a\lambda N)]$. Both are regular, and the second multiplier has the opposite exponent. On the same line $Q'=Q/j^2$, $b'=m(b)$, $R'=R$ and $C'=C/j(b)$. Expanding $Q'$ at $b'$ and using \eqref{eq:clock} gives
+It preserves the relative area with weight two. To check the new pole, put $N=p_0\lambda+q_0$. In the reciprocal frame the two exponents combine using $c_0N+1=p_0j$ to give $\pm p_0 Q/(2aN)$. At the old infinity use the reciprocal coordinates of \eqref{eq:glue}. If $c_0\ne0$ the first fibre multiplier is $(\lambda/j)\exp[-d_0Q/(2a\lambda j)]$. If $c_0=0$ use reciprocal coordinates in both charts, giving $(\lambda/N)\exp[-q_0Q/(2a\lambda N)]$. Both are regular, and the second multiplier has the opposite exponent. Taking the product in \eqref{eq:lift} gives the stated transformation of the moment. At its distinguished zero the exponent vanishes, giving $b'=m(b)$ and $C'=C/j(b)$. The derivative of the moment there is invariant, so $R'=R$. Since $m(\lambda)-m(b)=l/(j(\lambda)j(b))$, expansion about $b'$ and \eqref{eq:clock} give
 \begin{equation*}
  w'=w j(b)^2-2R c_0 j(b),\quad
  \mu'=\mu-(R/z)\dd\log j(b),\quad
@@ -265,11 +294,11 @@ Thus $\Theta'-\Theta=(4a^2/z-2a)\dd\log j(b)$, proving \eqref{eq:defect}. For $c
 
 In \eqref{eq:L} it is $\dd(t-z)$ which occurs. The incidence coordinate of the auxiliary curved line is $X=-t-z-2a\log(R/R_0)$. The two time differentials cannot be interchanged. Proposition~\ref{prop:fixed} concerns the indicated prescription only.
 
-One can describe the space carrying \eqref{eq:L} without choosing an affine frame. Adjoin a nonzero cotangent vector $\xi\,\dd b$ at the marked point, with $\xi$ in fixed dimensionless units. Under \eqref{eq:lift} its component becomes $\xi j(b)^2$. The combination $X_\sharp=X-a\log\xi$ is invariant up to periods. The quotient by the local flow of $\partial_X+(\xi/a)\partial_\xi$ has coordinates $X_\sharp,z,b,s_0$. Identifying these with $t-z,z,b,c$ gives the comparison space. In particular its potential is
+One can describe the space carrying \eqref{eq:L} without choosing an affine frame. Adjoin a nonzero cotangent vector $\xi\,\dd b$ at the marked point, with $\xi$ in fixed dimensionless units. Under \eqref{eq:lift} its component becomes $\xi j(b)^2$. Hence $X_\sharp=X-a\log\xi$ is invariant locally. A change of logarithm can shift $X$ by a multiple of $4\pi\ii a$ and $X_\sharp$ by a multiple of $2\pi\ii a$. The quotient by the local flow of $\partial_X+(\xi/a)\partial_\xi$ has coordinates $X_\sharp,z,b,s_0$. Identifying these with $t-z,z,b,c$ gives the comparison space. Denote the corresponding potential by $\Theta_\sharp$. Thus
 \begin{equation}\label{eq:sharp}
  \Theta_\sharp=\frac a z\,\dd X_\sharp+2a\,\frac{\dd b}{b-s_0}.
 \end{equation}
-Its pullback to the enlarged space annihilates the flow and is invariant along it. The angular transition changes it by a logarithmic differential. To recover the curved evaluation of Lemma~\ref{lem:affine} one takes $w=2z/(b-c)$ in the chosen affine frame. Simply setting $\xi=1$ on the original line would retain the old $w=2R/(b-s_0)$ and would give a different identification.
+Its pullback annihilates the generator and is invariant under the flow. It changes by a logarithmic differential between angular charts. To recover the curved evaluation of Lemma~\ref{lem:affine} one takes $w=2z/(b-c)$ in the chosen affine frame. Simply setting $\xi=1$ on the original line would retain the old $w=2R/(b-s_0)$ and would give a different identification.
 
 \section{The two curves and their common null direction}\label{sec:alignment}
 

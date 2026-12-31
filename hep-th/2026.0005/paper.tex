@@ -1,0 +1,1841 @@
+% Self-contained source for pdfLaTeX. The abstract spans the two columns.
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[10pt,letterpaper,twoside,reqno]{amsart}
+\usepackage[british]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{mathtools,array}
+\usepackage{pxfonts,tgpagella}
+\usepackage{mathrsfs}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127}
+\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5 <6.5-8>rsfs7 <8->rsfs10}{}
+\usepackage[stretch=30,shrink=25]{microtype}
+\usepackage{needspace,xcolor}
+\definecolor{reviewred}{HTML}{B01923}
+\definecolor{crossref}{HTML}{2E536A}
+\definecolor{citation}{HTML}{0B605B}
+\usepackage[colorlinks=true,linkcolor=crossref,citecolor=citation,
+            urlcolor=citation,bookmarksopen=true,bookmarksnumbered=true]{hyperref}
+\hypersetup{pdftitle={On a Supertranslation Obstruction in Celestial CFT},
+            pdfauthor={Igor Mol},pdfsubject={Einstein gravity predicts a non-zero tree-level amplitude for two gravitons scattering through a right angle. Can the celestial four-graviton correlator describe this elementary process if each conformal primary, suitably smeared, prepares a graviton together with its long-range gravitational field independently of the other insertions? We show that, under the following hypotheses, such an interpretation rules out gravitational deflection altogether. We require the preparation of each graviton to preserve the scalar products and Poincaré transformation law of ordinary one-graviton wave packets, and supertranslations to act separately on the dressed particles. For finite energy flux and square-integrable gravitational memory, conservation of the supertranslation charges then confines the exclusive celestial four-point correlator to the forward and exchanged configurations. Allowing the gravitational field to fluctuate quantum mechanically does not evade the obstruction. Our result bears directly upon the identification, proposed by Arkani-Hamed, Pate, Raclariu and Strominger, of the dressed celestial correlator with the infrared-finite hard amplitude. If the latter retains the Einstein tree-level coefficient upon removal of the infrared regulator, this identification is incompatible with the independent-particle interpretation of the insertions under the hypotheses stated above. Extending a spectral argument of Fröhlich, Morchio and Strocchi from electrodynamics to gravity, we prove that no normalisable state can reproduce the graviton counting statistics predicted by the all-frequency dressing of Arkani-Hamed et al. This obstruction holds in every positive-energy representation of the freely evolving radiation field. What physical state, then, do two celestial conformal primaries prepare together?}}
+
+% Text block and running heads.
+\setlength{\textwidth}{7in}
+\setlength{\columnsep}{20pt}
+\setlength{\textheight}{9.47in}
+\setlength{\headheight}{10pt}
+\setlength{\headsep}{13pt}
+\setlength{\footskip}{22pt}
+\setlength{\topmargin}{\dimexpr-.25in-\headheight-\headsep\relax}
+\setlength{\oddsidemargin}{-.25in}
+\setlength{\evensidemargin}{-.25in}
+\setlength{\dbltextfloatsep}{0pt}
+\raggedbottom
+\setlength{\normalparindent}{1em}
+\setlength{\parindent}{\normalparindent}
+\DeclareMathSizes{9.6}{9.6}{7}{5}
+\DeclareMathSizes{9.5}{9.5}{7}{5}
+\DeclareMathSizes{9}{9}{6.5}{5}
+\makeatletter
+\def\ps@paper{\ps@empty
+  \def\@evenhead{\normalfont\footnotesize\rlap{\thepage}\hfil
+    \textls[90]{\scshape Igor Mol}\hfil}
+  \def\@oddhead{\normalfont\footnotesize\hfil
+    \textls[64]{\scshape On a Supertranslation Obstruction in Celestial CFT}\hfil
+    \llap{\thepage}}}
+\pagestyle{paper}
+% Full-width title, followed by the abstract in the AMS abstract box.
+\def\@maketitle{%
+  \begingroup\centering
+    % Use the amsart title at the class's native measure and in its default face.
+    \hbox to\textwidth{\hfil\vbox{%
+      \hsize=30pc\linewidth=\hsize
+      \microtypesetup{activate=false}%
+      \usefont{OT1}{cmr}{m}{n}%
+      \def\bfseries{\usefont{OT1}{cmr}{bx}{n}}%
+      \color{black}\@settitle}\hfil}%
+    \vskip 4pt
+    {\large\scshape\textls[98]{\authors}\par}
+    \vskip 3pt
+    {\small\itshape Institute of Exact Sciences, Federal University of Juiz de Fora (UFJF), Juiz de Fora, Minas Gerais, Brazil\par}
+    \vskip 2pt
+    {\small\@date\quad\textcolor{reviewred}{\textbf{Under review}}\par}
+  \endgroup
+  \vskip 10pt
+  \box\abstractbox
+  \vskip 12pt\relax}
+\renewenvironment{abstract}{%
+  \global\setbox\abstractbox=\vbox\bgroup
+    \hsize=\dimexpr\textwidth-24pt\relax
+    \normalfont\fontsize{9.6}{12.1}\selectfont
+    \parindent=1.15em\parskip=3pt
+    \noindent{\normalfont\scshape\textls[56]{Abstract}.}\enspace\ignorespaces
+}{\par\egroup
+    \global\setbox\abstractbox=\hbox to\textwidth{\hfil\box\abstractbox\hfil}}
+% Preserve the original equation and theorem numbers.
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{prop}[theorem]{Proposition}
+\newcommand{\bodyfontsize}{\fontsize{10}{11.9}}
+\let\amsnormalsize\normalsize
+\renewcommand{\normalsize}{%
+  \amsnormalsize\bodyfontsize\selectfont
+  \setlength{\abovedisplayskip}{4.25pt plus 2pt minus 2pt}%
+  \setlength{\belowdisplayskip}{\abovedisplayskip}%
+  \setlength{\abovedisplayshortskip}{1pt plus 2pt}%
+  \setlength{\belowdisplayshortskip}{3.5pt plus 2pt minus 1pt}%
+  \setlength{\jot}{2.25pt}}
+\normalsize
+\renewcommand{\section}{%
+  \@startsection{section}{1}{\z@}%
+    {-9pt plus 3pt minus 2pt}{5pt plus 1pt minus 1pt}%
+    {\normalfont\fontsize{10.7}{12.25}\selectfont\scshape\centering}}
+\renewcommand{\subsection}{%
+  \@startsection{subsection}{2}{\z@}%
+    {-7pt plus 2pt minus 1pt}{3pt plus 1pt minus 1pt}%
+    {\normalfont\fontsize{9.7}{11.7}\selectfont\bfseries\raggedright}}
+\AddToHook{cmd/appendix/after}{%
+  \renewcommand{\bodyfontsize}{\fontsize{9.5}{11.5}}%
+  \@addtoreset{equation}{section}%
+  \renewcommand{\theequation}{\thesection\arabic{equation}}%
+  \renewcommand{\theHequation}{app.\thesection.\arabic{equation}}%
+  \normalsize}
+\makeatother
+\renewcommand{\bibliofont}{\small}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doiRef}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\Sref}[1]{Sec.~\ref{#1}}
+\newcommand{\F}{\mathcal F}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Real}{\operatorname{Re}}
+\newcommand{\Imag}{\operatorname{Im}}
+\newcommand{\alg}{\mathfrak A}
+\newcommand{\w}{\mathsf W}
+
+% Notation specific to this paper.
+\newcommand{\CC}{\mathbb C}
+\newcommand{\one}{\id}
+\newcommand{\tf}{\mathrm{TF}}
+\newcommand{\arxiv}[1]{\arx{#1}}
+\newcommand{\doiurl}[2]{\doiRef{#1}{#2}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Cplus}{\mathcal C_+}
+\newcommand{\im}{\Imag}
+
+\hyphenation{mem-ory}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[1]
+\clubpenalty=8000
+\widowpenalty=8000
+\title{On a Supertranslation Obstruction\\ in Celestial CFT}
+\author{Igor Mol}
+\address{Instituto de Ciências Exatas, Universidade Federal de Juiz de Fora, Rua José Lourenço Kelmer, s/n -- Campus Universitário, São Pedro, 36036-900 Juiz de Fora, MG, Brazil}
+\email{\href{mailto:igormol@ime.unicamp.br}{igormol@ime.unicamp.br}}
+\date{30 December 2026}
+
+\begin{document}
+\begin{abstract}
+Einstein gravity predicts a non-zero tree-level amplitude for two gravitons scattering through a right angle. Can the celestial four-graviton correlator describe this elementary process if each conformal primary, suitably smeared, prepares a graviton together with its long-range gravitational field independently of the other insertions?
+
+We show that, under the following hypotheses, such an interpretation rules out gravitational deflection altogether. We require the preparation of each graviton to preserve the scalar products and Poincaré transformation law of ordinary one-graviton wave packets, and supertranslations to act separately on the dressed particles. For finite energy flux and square-integrable gravitational memory, conservation of the supertranslation charges then confines the exclusive celestial four-point correlator to the forward and exchanged configurations. Allowing the gravitational field to fluctuate quantum mechanically does not evade the obstruction.
+
+Our result bears directly upon the identification, proposed by Arkani-Hamed, Pate, Raclariu and Strominger, of the dressed celestial correlator with the infrared-finite hard amplitude. If the latter retains the Einstein tree-level coefficient upon removal of the infrared regulator, this identification is incompatible with the independent-particle interpretation of the insertions under the hypotheses stated above.
+
+Extending a spectral argument of Fröhlich, Morchio and Strocchi from electrodynamics to gravity, we prove that no normalisable state can reproduce the graviton counting statistics predicted by the all-frequency dressing of Arkani-Hamed et al. This obstruction holds in every positive-energy representation of the freely evolving radiation field.
+
+\emph{What physical state, then, do two celestial conformal primaries prepare together?}
+\end{abstract}
+\twocolumn[\maketitle]
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{One celestial insertion for each graviton}
+
+Two gravitons of equal energy \(E\) approach one another along the \(z\)-axis in their centre-of-momentum frame \(\mathrm R\). What is the amplitude for finding them emerging along the \(x\)-axis? Let us take four wave packets with energies close to \(E\) and directions in small disjoint caps about the four rays. However small we make these caps, we can choose the packets so that Einstein gravity gives a non-zero tree amplitude.
+
+Now change the direction of the second incident beam, keeping the frame \(\mathrm R\) and the first wave packet fixed. The total momentum has changed and we must reconsider which final momenta are kinematically allowed. But why should we have to alter anything in the preparation of the \emph{first} graviton?
+
+How do we describe this experiment on the celestial sphere? Each external graviton supplies one insertion of a conformal primary~\cite{PSbasis,PasLect}. Let \(\varepsilon\) and \(n\) denote its energy and direction in the momentum space amplitude \(\mathcal A\). Choose a reference energy \(E_*>0\). For an insertion of conformal dimension \(1+i\nu\), with \(\nu\) real, at the point \(n\) we perform the Mellin integral
+\begin{equation}
+       \int_0^\infty\frac{\dd\varepsilon}{\varepsilon}
+       \left(\frac{\varepsilon}{E_*}\right)^{1+i\nu}
+                     \mathcal A(\ldots,\varepsilon,n,\ldots),
+       \label{eq:mellin}
+\end{equation}
+understood after smearing. We suppress helicities and the choice of conjugate transform for a bra. Applying this prescription to the four external gravitons gives the celestial four-point correlator. We can redirect the second beam by changing the angular smearing of its~insertion~alone.
+
+In four spacetime dimensions the amplitude for deflection between prescribed graviton Fock states suffers, beyond tree level, from the familiar infrared divergence~\cite{Weinberg,KF,Ware}. One would like to dress each primary so that, upon smearing, it prepares a graviton together with its long-range gravitational field. Does keeping the first smearing fixed leave the first graviton \emph{and its gravitational field} undisturbed?
+
+\emph{The freedom to Mellin transform each external energy independently does not imply the freedom to prepare each external particle independently.}
+
+Return to the original collision. Let us prescribe the two outgoing gravitons and their fields as carefully as we prepare the incident pair. For this \emph{exclusive} amplitude we shall derive a restriction on the directions in which the gravitons can emerge. Under the hypotheses specified below, the independent-particle interpretation of the four insertions allows only the two incident directions, up to permutation.
+
+\subsection{The energy of a dressed graviton}
+
+Arkani-Hamed, Pate, Raclariu and Strominger~\cite{APRS} iden\-tify the amplitude of dressed celestial operators with the infrared-finite hard amplitude. To obtain the latter we divide out the universal soft factor and remove the infrared regulator in a prescribed subtraction scheme. Let us grant the entire calculation. If each dressed insertion prepares a physical state independently, we can omit the second beam altogether and measure the energy of the state prepared by the first insertion.
+
+Take a smooth packet of one helicity with compact momentum support away from zero. Choose an energy \(M\) well above the packet energies. How often shall we find even \emph{one} graviton of energy greater than \(M\) in the accompanying field?
+
+In the oscillator prescription of Ref.~\cite{APRS} the displacement of a graviton oscillator at fixed direction and helicity is proportional to the inverse of its frequency \(r\) in \(\mathrm R\). This prescription extends the soft behaviour to arbitrarily high frequencies. Fix the particle momentum \(p\) and use units \(\hbar=c=1\). The factor \(r\,\dd r\) in the density of modes combines with \(1/r^2\) from the squared displacement. Thus in an angular patch \(D\) the coherent field contains, on average, \(B_{p,D}\,\dd r/r\) gravitons in the interval \(\dd r\). Choose \(D\) so that \(0<B_{p,D}<\infty\) almost everywhere in the packet. Each doubling of the upper cut-off adds the same mean number of quanta. By the Poisson law the probability of no count in \(D\) between \(M\) and the upper cut-off \(\Lambda>M\) is
+\[
+                 \exp[-B_{p,D}\log(\Lambda/M)]=(M/\Lambda)^{B_{p,D}} .
+\]
+Hold the infrared cut-off fixed below the packet energies. As \(\Lambda\to\infty\) the probability of finding a graviton above \(M\) tends to unity. In Sec.~\ref{sec:states} we establish the same limit for the normalised packets of Eq.~\eqref{eq:packet}, allowing for exchange of identical gravitons.
+
+Could a state in another representation of the field reproduce the limiting measurements? Restrict the count to the band from \(M\) to \(2M\). Once \(\Lambda>2M\), the probability of at least one count in the coherent field at fixed \(p\) is \(1-2^{-B_{p,D}}\). For the packet we obtain the average of this number over the momentum distribution in the limit \(\Lambda\to\infty\). The answer is strictly positive and \emph{independent of \(M\)}.
+
+Now let \(M\) increase. We extend to gravity a spectral argument of Fr\"ohlich, Morchio and Strocchi~\cite{FMS} for the electromagnetic field. Suppose that in finite bands away from zero the radiation modes satisfy the Weyl relations and evolve freely under strongly continuous time translations with non-negative total energy. We prove that the probability of a count in this band cannot exceed the probability that the total energy is at least \(M\). In any fixed normalised state the latter probability tends to zero, even if the mean energy is infinite. No such state can reproduce the limiting probabilities for all the bands.
+
+At the end of Sec.~5.6 of the SAGEX review, McLoughlin, Puhm and Raclariu~\cite{SAGEX} suggest that the upper bound on photon energies imposed by momentum conservation loses its significance in the conformal primary basis, and draw the analogy with gravity. We can dispense with energy as a label of a basis vector whilst retaining the ability to measure it. On wave packets the Mellin transform is, after a change of normalisation, a Fourier transform in \(\log(\varepsilon/E_*)\). Transforming the state and the spectral projection for the measurement preserves the probability exactly.
+
+An operator involving only zero modes escapes this argument. Suppose, then, that we have found a dressing which prepares normalisable states. Can we use one such state for each external graviton?
+
+\subsection{The memory required for deflection}
+
+Return to the right-angle collision in \(\mathrm R\). The total energy and momentum of the two particles are unchanged. What if, before adding the energies, we weight each of them by a smooth real function \(f\) of the direction of motion?
+
+This weighted sum is the particle contribution to a charge of the Bondi--Metzner--Sachs (BMS) group. At future null infinity the corresponding supertranslation shifts the retarded time \(u\) along the null generator in direction \(n\) by \(tf(n)\), with \(t\) real. We identify antipodal points at past and future null infinity so that an undeflected particle retains its direction. A graviton of momentum \(p=E(1,n)\) contributes \(Ef(n)\) to the charge. The charges for the monopole \(f=1\) and the three dipoles given by the Cartesian components of \(n\) are the energy and the three components of momentum, respectively.
+
+Write \(n=(x,y,z)\) and choose the quadrupole \(f_\star(n)=z^2-x^2\). The incident particles contribute \(2E\) and the outgoing particles \(-2E\) at the central momenta. If the full charge is conserved, where does the missing \(4E\) come from?
+
+Gravitational memory, the permanent change in the asymptotic shear, can supply it. Write \(\Delta_{AB}\) for the symmetric trace-free memory tensor, absorbing the coefficient of its charge into the normalisation. Denote the covariant derivative and area element of the round unit sphere by \(D_A\) and \(\dd\Omega\). Memory couples to the second derivatives of \(f\). For the prescribed particles of energies \(E_i\) and directions \(n_i\), conservation requires
+\[
+ \int_{S^2}(\Delta_{\rm out}-\Delta_{\rm in})^{AB}D_A D_B f\,\dd\Omega
+       =\sum_{i\in{\rm in}}E_i f(n_i)-\sum_{j\in{\rm out}}E_j f(n_j).
+\]
+This angular balance equation admits a square-integrable difference of memories which works for \emph{all} \(f\) at once~\cite{ACL,PSamp}. Any additional radiative flux must itself be included on the right-hand side.
+
+In solving this equation we have specified \emph{all four} momenta. We wish to know what field to prepare with the first graviton before we have even chosen the second. Yet the solution just mentioned is a signed sum of terms, one for each external momentum. Why not assign the corresponding term to each graviton?
+
+In Sec.~\ref{sec:prepare} we do precisely this. For a particle of fixed momentum \(p=(E,\mathbf p)\) the assigned memory cancels every multipole of the particle charge above the dipole. The full charge is then the integral of \(f\) against the density
+\[
+                   L_p(n)=\frac{E+3\mathbf p\cdot n}{4\pi}.
+\]
+This density need not be positive. Its linearity in \(p\) ensures that four-momentum conservation suffices to balance all the charges.
+
+Would we obtain the same assignment in another frame? Let \(g\) be a proper orthochronous Lorentz transformation taking momentum components in \(\mathrm R\) to those in \(\mathrm R'\), with the origin held fixed. Describe the same preparation and the same supertranslation in both frames. If \(g\) takes \(E(1,n)\) to \(E'(1,n')\), invariance of the particle charge requires \(E'(gf)(n')=Ef(n)\). The transformed density \(gL_p\) must give the same charge on \(gf\) as \(L_p\) gives on \(f\).
+
+For the first incident graviton a boost along its direction produces a quadrupole in \(gL_p\) already to first order in the rapidity (Eq.~\eqref{eq:boost}). Applying our prescription to the boosted momentum gives \(L_{gp}\), which has no quadrupole at all. Why did we find no trace of this discrepancy in the balance equation? For fixed \(g\) the exact difference \(gL_p-L_{gp}\) is linear in \(p\). The very terms which invalidate the one-particle prescription cancel by four-momentum conservation in the complete collision.
+
+\subsection{Independent preparation and the conservation of charge}
+
+We have tried to assign a definite memory to a graviton of given momentum. Amongst the Lorentz transformations preserving this momentum are the null rotations. No non-zero square-integrable memory is invariant under this subgroup~\cite[Appendix~A]{PSrep}. But why should an individual outcome of a quantum measurement be invariant? The symmetry need preserve only the probability law. What would fluctuations have to accomplish in our experiment?
+
+Let us prepare the incident pair without allowing it to scatter. In a second experiment prepare the state specified by the two outgoing insertions. Measure the \emph{full} quadrupole charge in each preparation, including all contributions of the gravitational field. Denote the incident and final scattering spaces by the subscripts \(-\) and \(+\), respectively.
+
+On each separable physical Hilbert space we assume a strongly continuous unitary representation of the ordinary BMS group of proper orthochronous Lorentz transformations and smooth supertranslations, with the usual \(C^\infty\) topology on the weights. Write \(U(tf)\) for the unitary operator implementing the shift \(tf\). For fixed \(f\) we have \(U(tf)=e^{itQ_f}\), where \(Q_f\) is the self-adjoint charge generating these shifts. Let \(S\) be a bounded scattering operator from the incident to the final space. By charge conservation we mean that applying any such shift before scattering gives the same result as applying it afterwards,
+\[
+                    S U_-(tf)=U_+(tf) S
+             \qquad (t\in\RR,\ f\in C^\infty(S^2,\RR)).
+\]
+The spectral theorem then implies that \(S\) intertwines the spectral projections of the incident and outgoing generators for each \(f\). If the full quadrupole charge is positive with certainty in the first experiment, the scattered state lies in the positive spectral subspace of the outgoing charge. If the reading in the second experiment is negative with certainty, the prescribed final state is orthogonal to that subspace. The exclusive amplitude vanishes.
+
+More generally, the amplitude vanishes whenever some Borel set of readings has probability one in the incident state and zero in the prescribed final state. Fluctuations of the field might give the two laws a common part in spite of the opposite signs of the particle contributions. \emph{Can independently prepared gravitons supply the requisite change of memory in this way?}
+
+Let \(J\) assign to an ordinary one-graviton wave packet \(\psi\) of helicities \(\pm2\) the physical state \(J\psi\) of the graviton and its field. We require \(J\) to be a linear isometry, so as to preserve the scalar products measured in interference experiments. Transforming \(\psi\) and then dressing it must give the same state as applying the corresponding Poincar\'e transformation to \(J\psi\).
+
+Why include translations? We wish to identify the momentum distribution selected by smearing the insertion with that measured on the graviton \emph{together with its field}. The expectation values of the finite spacetime translations give the Fourier transform of this distribution. Requiring \(J\) to intertwine translations therefore makes the two distributions coincide. The Lorentz transformation law of a primary alone leaves this question undecided.
+
+A joint measurement of the commuting charges gives a linear functional \(\ell\), the \emph{supermomentum}, whose value \(\ell(f)\) is the reading for \(f\). The monopole and dipoles already measure the four-momentum. We can therefore condition the readings on the measured \(p=E(1,n)\). To give equal weight to both helicities at each momentum, we use an equal mixture of two packets of opposite helicities with the same strictly positive momentum density. Statements at fixed momentum refer to almost every \(p\) in the massless momentum measure. We need no normalisable state of sharp momentum.
+
+How singular may a charge be on the sphere? A finite flux measure acts on \(f\) itself, whilst square-integrable memory pairs with its second derivatives. The Sobolev norm of \(H^2(S^2)\) controls the square integrals of \(f\) and its first two derivatives and also its maximum modulus. Both contributions are therefore continuous in this norm. In the equal mixture at fixed momentum we require this continuity of almost every \emph{full} charge functional \(\ell\). We impose no moment condition on the readings.
+
+What do we require of a pair? On either side of the collision let \(J_1,J_2\) prepare the individual gravitons, and let \(I\) be a fixed isometric embedding of the tensor product of their physical one-particle spaces into the corresponding scattering space. Write \(J_{12}\) for the preparation of the pair and \(U_1,U_2,U\) for the supertranslation operators on the individual and combined spaces. On each side we require, for every supertranslation \(tf\),
+\[
+      J_{12}=I(J_1\otimes J_2),\qquad
+      U(tf)I=I\bigl(U_1(tf)\otimes U_2(tf)\bigr).
+\]
+The first equality allows us to change the second packet whilst leaving the first dressed factor fixed. The disjoint beams distinguish the two factors, and we are free to superpose product packets. The second requires supertranslations to act separately on the two factors. The scalar products of pair states alone leave this action undetermined.
+
+Denote the incident and outgoing pair preparations by \(J_-,J_+\). Given an incident pair packet \(u\) and a final pair packet \(v\) in our four caps, can the laws of the full quadrupole charge in \(J_-u\) and \(J_+v\) have a common part? If they cannot, the exclusive matrix element \(\langle J_+v,SJ_-u\rangle\) must vanish.
+
+\subsection{Can the full charge fluctuate at fixed momentum?}
+
+Let us again omit the second beam. We prove in Theorem~\ref{th:main} that, under the one-graviton hypotheses just stated, for almost every \(p=E(1,n)\) and in every polarisation the conditional law assigns probability one to the single outcome
+\[
+                \ell(f)=Ef(n)\qquad\hbox{for every smooth real }f .
+\]
+Knowing the four-momentum of the dressed graviton therefore suffices to predict \emph{all} its supertranslation charges. How can covariance determine an individual reading when the symmetry need preserve only its probability law?
+
+Consider changes of frame from \(\mathrm R\) to \(\mathrm R'\) for which \(gp=p\). These transformations form the little group of \(p\). Since they act by unitary operators on the two helicities, they preserve the equal mixture. Thus \(\ell(f)\) and \(\ell(gf)\) have the same conditional law in this mixture. There is a subtlety here. The exceptional set of momenta in the covariance law may depend on \(g\), and we have just chosen \(g\) in terms of \(p\). In Sec.~\ref{sec:obstruction} we transport the laws from generic momenta to a common reference momentum and prove invariance there before returning to almost every \(p\).
+
+Choose a smooth weight \(f\) which vanishes near \(n\). A particle travelling in direction \(n\) contributes nothing to this measurement. Could its field give a non-zero reading?
+
+Project stereographically from \(n\). The support of \(f\) lies in a bounded part of the plane. The null rotations fixing \(p\) act by translations of this plane. Take a sequence of null rotations \(g\) translating the support arbitrarily far away. On the sphere it shrinks towards \(n\). Although \(g\) leaves the graviton momentum fixed, it rescales null vectors in the directions being tested. We must therefore transform the weight as well as its support.
+
+Let \(a\) be the angular diameter of the shrinking patch. In Sec.~\ref{sec:obstruction} we show that the transformed weight is \(O(a)\), its gradient \(O(1)\) and its Hessian \(O(a^{-1})\). The patch has area \(O(a^2)\). Thus the weights remain bounded in \(H^2\) whilst tending to zero in \(L^2\). Hence they converge weakly to zero in \(H^2\). To see this, approximate any continuous linear functional \(\ell\) in the dual norm by a smooth density. The \(L^2\) estimate gives convergence for the density and the \(H^2\) bound makes the error uniformly small.
+
+Almost every reading \(\ell(gf)\) must therefore tend to zero. Yet its law has remained unchanged. The only possible law assigns probability one to zero.
+
+A countable dense family of such tests suffices to confine almost every charge to the particle ray. What can we measure on the ray itself? From an arbitrary smooth \(f\) subtract a linear combination of the monopole and dipoles with the same value and gradient at \(n\). The dipoles supply any tangent gradient and a constant adjusts the value. The remainder vanishes quadratically. We can set it smoothly to zero within angular distance \(\epsilon\) of \(n\) with an \(H^2\) error of order \(\epsilon\). Even the second derivatives of the rescaled cut-off, of order \(\epsilon^{-2}\), multiply a remainder of order \(\epsilon^2\) on an area of order \(\epsilon^2\). Each cut-off remainder has zero charge since it vanishes near \(n\). By continuity the original remainder has zero charge as well, leaving precisely the translation charge \(Ef(n)\).
+
+Could a particular polarisation give a different answer? As we show in Sec.~\ref{sec:obstruction}, at fixed momentum the probability of a departure from this result is the expectation value of a positive \(2\times2\) matrix on the two helicities. Its normalised trace is the probability in the equal mixture. A positive matrix of trace zero vanishes.
+
+We have imposed no equality between the incident and outgoing memories. The field may still fluctuate in ways invisible to these charges, and an ordinary packet may have a spread of momenta and hence of charges.
+
+\subsection{The support of the celestial four-point correlator}
+
+What does the result of this one-graviton experiment imply for the collision? In the joint spectral representation of the charges the finite supertranslation \(tf\) multiplies a state by \(e^{it\ell(f)}\). On every prepared packet we may now replace this phase by \(e^{itEf(n)}\), a function of the measured four-momentum alone. Since \(J\) intertwines translations, we can apply this function to the ordinary packet before dressing it, obtaining
+\[
+                    U(tf)J\psi=J\bigl(e^{itEf(n)}\psi\bigr).
+\]
+In particular, a supertranslation takes a prepared one-graviton state into another state of the same family. We had assumed this only for ordinary translations and Lorentz transformations.
+
+Only now do we use the separate action on the two factors. Their phases multiply, so the full charge of the pair is \(E_1f(n_1)+E_2f(n_2)\). Choose the caps small enough that \(f_\star\) is positive throughout the incident caps and negative throughout the final ones. The full quadrupole charge has the corresponding sign with certainty, whatever the positive energies. The scattered state is orthogonal to the prescribed final state. The exclusive amplitude vanishes, even if other channels are open.
+
+Write \(\delta_n\) for the unit point mass in direction \(n\). Two different angular distributions of particle energy can always be distinguished by integrating against a suitable smooth weight. Conservation for all smooth \(f\) gives the stronger selection rule
+\[
+             \sum_{i\in{\rm in}}E_i\delta_{n_i}
+                =\sum_{j\in{\rm out}}E_j\delta_{n_j}.
+\]
+More precisely, Theorem~\ref{th:main} states that \(J_+^*SJ_-\) intertwines the spectral projections of these angular energy measures. Thus in this channel the particle energy in \emph{every angular region} is conserved. In our companion paper~\cite{Mol} we obtained this selection rule under more general conditions. Here the regularity supplied by square-integrable memory permits a direct proof.
+
+Can the Mellin transform restore the missing amplitude? Equation~\eqref{eq:mellin} leaves the direction untouched. Denote the stereographic coordinates of the two distinct incident points by \(z_1,z_2\) and those of the outgoing points by \(z_3,z_4\). Since both incident rays carry positive energy, each must occur amongst the two outgoing rays. The celestial four-point correlator representing this exclusive matrix element can have support only at
+\[
+               (z_3,z_4)=(z_1,z_2)\quad\hbox{or}\quad
+               (z_3,z_4)=(z_2,z_1).
+\]
+The cross-ratio \(\xi=(z_1-z_3)(z_2-z_4)/[(z_1-z_2)(z_3-z_4)]\) is then \(0\) or \(1\). For our right-angle collision take the four points to be \(0,\infty,1,-1\). Taking \(z_2\to\infty\) gives \(\xi=1/2\).
+
+Let \(G\) denote Newton's constant. In Sec.~\ref{sec:tree} we choose packets in arbitrarily small caps about these four points for which the Einstein tree amplitude is \(Gc(v,u)\) with \(c(v,u)\ne0\). \emph{On those very smearings the proposed physical matrix element vanishes identically.} If our hypotheses hold for all sufficiently small \(G>0\), this matrix element cannot have the expansion \(Gc(v,u)+o(G)\) for the fixed packets.
+
+Why is this a difficulty for the identification proposed in Ref.~\cite{APRS}? The free transition between our disjoint beams vanishes. At fixed regulator, dividing by a soft factor \(1+O(G)\) therefore leaves the Einstein tree coefficient unchanged. An exclusive amplitude between the independently prepared states cannot reproduce this coefficient \emph{after} removal of the infrared regulator. Whether removal of the regulator and expansion in \(G\) commute in Einstein gravity remains open.
+
+Could the infrared divergence itself tell us whether the preparations were independent? In Sec.~\ref{sec:applications} we impose a frequency cut-off in the rest frame of the \emph{pair}. Change the second beam whilst keeping \(\mathrm R\), the first momentum and the radiation mode under consideration fixed. The energy of that mode in the rest frame of the pair can change, and with it the field assigned to the first beam. Yet the logarithmically divergent term in the real part of the soft exponent agrees for each collision with that of Ref.~\cite{APRS}.
+
+Consider also the Fock-like tensor product proposed by Choi and Mitra~\cite{CM}. Grant that the soft contractions reproduce the Coulomb phase and that the dressed packets have the ordinary two-particle scalar products. We still need the scalar product of the normalised incident pair with the state obtained by applying a finite quadrupole supertranslation to \emph{that same pair}. As a function of \(t\) this is the Fourier transform of the full quadrupole charge distribution. We need the corresponding function for the prescribed final pair as well.
+
+If both functions agree for every real \(t\) with the respective independent-particle predictions, uniqueness of the Fourier transform gives the two opposite signs with certainty. A bounded scattering operator conserving this charge can give a non-zero amplitude between the two states only if at least one of the functions differs from the prediction for some \(t\) (Sec.~\ref{sec:joint}). The Coulomb phase determines neither function. Whether the proposed states pass this test remains open.
+
+Can we change the second beam whilst leaving the first graviton and its field undisturbed? If supertranslations act separately on the dressed gravitons and the remaining hypotheses of Theorem~\ref{th:main} hold, we cannot accord this independence to all four insertions and still recover the Einstein coefficient for exclusive deflection. The obstruction requires no particular choice of dressing. Deflection may still occur when we sum over unobserved radiation.
+
+We could retain one celestial operator for each external particle whilst allowing two insertions to act on a common gravitational field. In the two-scalar example of Sec.~\ref{sec:joint} we arrange for the joint distributions of all the charges to be identical in the incident and final states. Changing the phase of a single partial wave turns a vanishing amplitude into a non-zero one whilst leaving both laws unchanged. For gravity two questions remain open. \emph{Which state of the gravitational field do the two incident insertions prepare? Does the transition to the state specified by the two outgoing insertions reproduce the Einstein coefficient?} Cancelling the infrared divergence in the four-point correlator leaves both questions unanswered.
+
+\Needspace{8\baselineskip}
+\section*{Acknowledgements and use of artificial intelligence}
+
+I chose the problem and developed the physical ideas which guided this investigation. Throughout the research, GPT Astra 6.3 served as my collaborator and performed the tasks ordinarily entrusted to a graduate research assistant. In particular, it helped me to formulate the physical arguments precisely and to turn the heuristic steps into rigorous theorems. I also asked it to act as a referee, to challenge the arguments and to look for counterexamples, and as an editor, to help me assemble the results into the present paper. I have personally checked every assertion and theorem with pencil and paper. I take full responsibility for the contents of this work. (How could it be otherwise?)
+
+\textls[9]{I gratefully acknowledge financial support from} FAPEMIG (Minas Gerais) and the Instituto de Ciências Exatas, Universidade Federal de Juiz de Fora (UFJF).
+
+\Needspace{9\baselineskip}
+\section{Dressed celestial primaries}\label{sec:primaries}
+
+Suppose we are given the infrared-finite celestial four-point correlator for the collision of Sec.~\ref{sec:intro}. We have chosen the wave packets of the two incident gravitons. What gravitational field must we prepare with them if the smeared correlator is to give the amplitude for their deflection?
+
+If each insertion prepares a graviton and its field independently, we can omit the second beam altogether. Keep the first packet fixed in the frame \(\mathrm R\) and choose a frequency band above all the energies in this packet. How often shall we find a graviton in the band? We ought to be able to answer this question without specifying any of the other three insertions.
+
+\subsection{The infrared-finite amplitude}
+
+Let \(\mathcal A_{\rm bare}\) be the regulated momentum space amplitude and \(\mathcal A_{\rm soft}\) the universal soft factor. Suppressing the regulator and the scale separating soft and hard momenta, we write schematically
+\[
+          \mathcal A_{\rm bare}=\mathcal A_{\rm soft}\mathcal A_{\rm hard}.
+\]
+To obtain the finite hard amplitude we divide out the soft factor and remove the regulator in a prescribed subtraction scheme.
+
+Why perform the division before the Mellin transform? Even a single power of the energy \(\varepsilon\) shifts the conformal dimension in the kernel of Eq.~\eqref{eq:mellin},
+\[
+ \varepsilon\left(\frac{\varepsilon}{E_*}\right)^{1+i\nu}
+       = E_*\left(\frac{\varepsilon}{E_*}\right)^{2+i\nu}.
+\]
+The Mellin transform of a product need not be the product of the transforms. Nor does this identity of integrands justify continuing the correlator off the line of dimensions \(1+i\nu\), with \(\nu\) real. We shall use momentum variables whenever we compare states.
+
+Arkani-Hamed, Pate, Raclariu and Strominger~\cite{APRS}, henceforth APRS, write the celestial soft factor as an operator shifting these dimensions (their Eq.~(3.21)). They express it as a correlator of exponentials of the Goldstone field \(C\), which shifts under supertranslations. Could we supply the inverse factor by dressing each external particle?
+
+In Sec.~3.3.5 of APRS the gravitational Faddeev--Kulish exponent is linear in graviton creation and annihilation operators. The \emph{dressing profile} weights each mode according to its momentum. For the moment let \(k\) label an external particle of energy \(E_k\) at the stereographic coordinate \(z_k\). APRS use the affine energy \(\omega_k=E_k/(1+|z_k|^2)\) and signs \(\eta_k=-1\) for incoming and \(+1\) for outgoing particles. With \(R_k[1]\) denoting their exponent for the constant profile \(1\), Eqs.~(3.58) and (3.59) of the \emph{published} paper give
+\begin{equation}
+ e^{R_k[1]}=e^{-i\eta_k\omega_k C(z_k,\bar z_k)},\qquad
+                 \mathcal A_{\rm dressed}=\mathcal A_{\rm hard}.
+ \label{eq:APRS}
+\end{equation}
+The first equality refers to the action on a particle of the specified momentum. The second identifies the dressed celestial amplitude with the hard amplitude.
+
+Grant the second equality. To predict the count we must ask what state the oscillator exponential in the \emph{first} equality prepares. APRS themselves point out, at the end of their Sec.~3.3.4 on electrodynamics, that in the absence of further soft insertions the amplitude is the same whether the photon cloud is incoming or outgoing. An insertion of the soft current can distinguish the two assignments. They leave open a complete prescription for an infrared-finite unitary scattering operator.
+
+\subsection{The field accompanying one graviton}
+
+We work in the fixed frame \(\mathrm R\), with signature \(+{-}{-}{-}\) and \mbox{\(c=\hbar=1\)}. For a unit spatial vector \(n\) put \(q(n)=(1,n)\). Write \(p_i=E_iq(n_i)\) for the future-directed physical momenta of the external particles, with signs \(\eta_i\) as above. Henceforth \(k=rq(n)\) denotes the momentum of a radiated graviton of frequency \(r>0\).
+
+For helicity \(h=\pm2\) write the polarisation tensor as \(\epsilon_h^{\otimes2}\), where the complex null vector \(\epsilon_h\) is transverse to \(k\) and homogeneous of degree zero in \(k\). Put \(\kappa^2=32\pi G\).
+
+For an oscillator with annihilation operator \(a\), the displacement \(\exp(Fa^\dagger-\bar F a)\), \(F\in\CC\), takes the vacuum into a coherent state of mean occupation \(|F|^2\). To predict the count we therefore need the coefficient of the creation operator in the exponent. For a particle of momentum \(p\) with \(p\cdot k\ne0\), Eqs.~(3.51)--(3.52) of APRS with the constant profile give, up to an overall sign and with complex conjugation absorbed into the helicity label,
+\begin{equation}
+ F_{p,h}(k)=\frac{\kappa}{2}\frac{(p\cdot\epsilon_h(k))^2}{p\cdot k}
+             =\frac{A_{p,h}(n)}r .
+ \label{eq:disp}
+\end{equation}
+The angular coefficient \(A_{p,h}\) is independent of \(r\) since only the denominator scales with the frequency.
+
+How much of Eq.~\eqref{eq:disp} follows from the leading soft graviton theorem~\cite{Weinberg}? Consider the amplitude for emission of one additional graviton as \(r\downarrow0\) at fixed direction away from the particle rays. In the soft factor multiplying the amplitude without this graviton, the coefficient of \(1/r\) is the \emph{signed sum}
+\[
+               \sum_i\eta_i A_{p_i,h}(n).
+\]
+Multiplying each displacement in Eq.~\eqref{eq:disp} by a profile tending to unity at zero preserves this coefficient~\cite{KF,Ware,ChoiFK}. Taking the profile to be unity at \emph{every} frequency, however high, is a further prescription.
+
+Even the assignment of a term to each particle calls for care. Hold all momenta fixed and change the polarisation representative by \(\epsilon_h\mapsto\epsilon_h+\alpha k\), with \(\alpha\) complex. The quotient multiplying \(\kappa/2\) in Eq.~\eqref{eq:disp} changes by
+\[
+                 2\alpha\,p\cdot\epsilon_h+\alpha^2p\cdot k .
+\]
+For the same \(\alpha\) on every leg the change cancels in the signed sum by four-momentum conservation, \(\sum_i\eta_i p_i=0\). An individual term has no such invariance. For the first graviton in isolation we shall calculate the count both in a time-transverse gauge and in the chart of APRS (Sec.~\ref{sec:states}).
+
+\subsection{The overlap of the incident and final fields}
+
+Suppose we knew the difference between the outgoing and incoming displacements of \emph{every} oscillator in the band. Would this suffice to predict the incident count?
+
+Take the band to be \(r_1<r<r_2\), with \(0<r_1<r_2<\infty\). For square-integrable displacements \(F,H\) on this band we use the scalar product, linear in its second argument,
+\begin{equation}
+ \begin{aligned}
+ \langle F,H\rangle&=\sum_h\int \overline{F_h(k)}H_h(k)\,\dd\mu(k),\\
+ \dd\mu(k)&=\frac{\dd^3\mathbf k}{(2\pi)^3\,2r}
+                  =\frac{r\,\dd r\,\dd\Omega}{2(2\pi)^3}.
+ \end{aligned}
+ \label{eq:measure}
+\end{equation}
+Here \(\dd\Omega\) is the area element of the unit sphere. In the normalised coherent state \(|F\rangle\) the mean occupation density of helicity \(h\) relative to \(\dd\mu(k)\) is \(|F_h(k)|^2\). Each quantum contributes energy \(r\), so the mean energy in the band is
+\[
+                     \sum_h\int r|F_h(k)|^2\,\dd\mu(k).
+\]
+
+For incident and final displacements \(F_-,F_+\) in this space the real soft exponent involves their difference. As we recall in Sec.~\ref{sec:states}, the normalised coherent states have overlap of modulus
+\begin{equation}
+          |\langle F_+|F_-\rangle|
+                  =\exp\bigl(-\tfrac12\|F_+-F_-\|^2\bigr).
+ \label{eq:overlap}
+\end{equation}
+Adding the same square-integrable displacement to both fields leaves this modulus unchanged. For example, take \(H\ne0\) and compare the two assignments
+\[
+        (F_-,F_+)=(0,H)\quad\hbox{and}\quad (F_-,F_+)=(-H,0).
+\]
+In both cases \(F_+-F_-=H\). In the first case the incident modes are in their vacuum \(|0\rangle\). In the second case the probability of no count is, by Eq.~\eqref{eq:overlap},
+\[
+                 |\langle 0|{-H}\rangle|^2=e^{-\|H\|^2}<1 .
+\]
+The mean incident energy has increased from zero to at least \(r_1\|H\|^2\).
+
+The difference therefore determines neither the incident count distribution nor the mean incident energy. In Sec.~\ref{sec:applications} we shall exhibit a gravitational dressing for which changing the second beam alters the field assigned to the first, whilst the real infrared logarithm agrees with that of APRS for each collision.
+
+\subsection{The scalar product of two incident states}
+
+If the dressing involves only zero modes at the endpoints of null infinity, there are no positive-frequency displacements to compare. How, then, can we test independent preparation?
+
+The Coulomb phase correlates particles on the \emph{same} side of the collision. How can a dressing assigned to one particle account for a phase depending on two momenta? Choi and Mitra~\cite{CM} introduce a zero mode whose contractions supply this phase. In their Eqs.~(5)--(8) they write the original operator as \(O_i=\mathcal U_i\widetilde O_i\), with \(\mathcal U_i\) acting on the soft sector. It is the product of the \(\widetilde O_i\) which prepares the dressed state. Their Eq.~(8) takes the inverse of the product of soft operators, thus reversing the order of the factors. They propose a Fock-like tensor product of dressed one-particle states.
+
+Let us restore the second beam. Denote by \(B_i(\psi_i)\) the proposed dressed creation operator smeared with a graviton packet \(\psi_i\) in beam \(i\). Take a reference vector \(\Omega\) in the domain of the ordered product for every pair of smearings under consideration and put
+\[
+             \Psi_-(\psi_1,\psi_2)=B_1(\psi_1)B_2(\psi_2)\Omega .
+\]
+Replace each \(\psi_i\) by a packet \(\phi_i\) in the same beam. Superposing the two preparations and varying their relative phase gives both the real and imaginary parts of their scalar product by interference.
+
+For the ordinary packets the Bose exchange term is \(\langle\phi_1,\psi_2\rangle\langle\phi_2,\psi_1\rangle\), which vanishes since the beams have disjoint angular supports. An isometric preparation must therefore give, for all such packets,
+\begin{equation}
+ \begin{aligned}
+ &\langle\Psi_-(\phi_1,\phi_2),\Psi_-(\psi_1,\psi_2)\rangle_{\rm phys}\\
+ &\qquad =\langle\phi_1,\psi_1\rangle\,\langle\phi_2,\psi_2\rangle .
+ \end{aligned}
+ \label{eq:gram}
+\end{equation}
+For \(\phi_1=\psi_1\) of unit norm the interference depends only on the scalar product in the \emph{second} beam. All four operators implicit in Eq.~\eqref{eq:gram} refer to incident particles. Neither the contraction giving the Coulomb phase nor commutativity of the creation operators would establish this identity.
+
+Grant Eq.~\eqref{eq:gram} and its outgoing counterpart. Do we now know how a supertranslation acts on the dressed pair? Take the same normalised product packet in the bra and ket, and denote its preparation by \(\Psi_-\). Apply the quadrupole supertranslation \(U_-(tf_\star)\) of Sec.~\ref{sec:intro} to the ket alone. The scalar product becomes
+\[
+       \langle\Psi_-,U_-(tf_\star)\Psi_-\rangle_{\rm phys}.
+\]
+By the spectral theorem this function of \(t\) is the Fourier transform of the probability law of the full quadrupole charge. Equation~\eqref{eq:gram} fixes its value at \(t=0\). It leaves the action of \(U_-(tf_\star)\) on the prepared states undetermined.
+
+Does this expectation factorise for every real \(t\)? Suppose it is the product of the two one-graviton expectations on each side of the collision. Under the one-graviton hypotheses of Sec.~\ref{sec:intro}, each factor is the average of \(e^{itE_i f_\star(n_i)}\) over the momentum of one graviton. Since the momenta are independent in a product packet, multiplication gives the Fourier transform of the law of the \emph{sum} of the two particle contributions. By uniqueness of the Fourier transform the full charge has this same law. It is positive with certainty in the incident pair and negative with certainty in the final pair. No bounded scattering operator conserving this charge can connect them (Sec.~\ref{sec:joint}).
+
+The Coulomb phase cannot settle this question of factorisation. Even after cancelling the infrared divergence we have yet to specify the incident field. What does the oscillator prescription of APRS predict when we omit the second beam?
+
+\section{The energy of the all-frequency dressing}\label{sec:states}
+
+Omit the second beam and keep the smearing of the first insertion fixed. In the frame \(\mathrm R\) choose an energy \(M\) well above all the energies in the incident packet. Suppose we detect a graviton of energy greater than \(M\). Where could it have come from? Only the dressing could have supplied it. We can therefore test the proposed incident state without allowing the graviton to scatter.
+
+Keep the infrared cut-off \(\lambda>0\) fixed below the packet energies and increase the upper cut-off \(\Lambda\) in the oscillator exponential of APRS. How often shall we detect such a graviton? We shall find that the probability tends to unity, however large the fixed value of \(M\).
+
+Removing a cut-off may oblige us to change the representation of the radiation field. Let us count only in a \emph{finite} frequency interval \([\rho,2\rho]\) above the packet energies. For each such band take the limit \(\Lambda\to\infty\). Can a single normalisable state in a positive-energy representation reproduce all these probabilities?
+
+\subsection{The number and energy of the gravitons}
+
+Why does it matter which end of the frequency integral we extend? Recall the corresponding calculation in electrodynamics. For a charge \(e\) of velocity \(\boldsymbol\beta\), \(0<|\boldsymbol\beta|<1\), summing the squared transverse projections in the soft factor gives the coherent mean number of photons
+\[
+ \dd m_{\rm em}=\frac{e^2}{2(2\pi)^3}
+ \frac{|\boldsymbol\beta|^2-(\boldsymbol\beta\cdot n)^2}
+ {(1-\boldsymbol\beta\cdot n)^2}\,\dd\Omega\,\frac{\dd r}{r}.
+\]
+Let \(B_{\rm em}\) be the integral of the angular coefficient. Each interval \([R,2R]\) contributes \(B_{\rm em}\log 2\) photons on average and a mean energy \(B_{\rm em}R\). On successively halving \(R\) the mean energies have a finite sum. On successively doubling \(R\) they grow without bound.
+
+APRS themselves remark in Sec.~3.3.2 that their conformal dressing in electrodynamics does not have finite energy. Why pursue the question further? A normalised state can have infinite mean energy. Yet in any such state the probability of measuring an energy below \(M\) must tend to unity as \(M\to\infty\).
+
+For the moment fix the momentum \(p\) of the graviton selected by the insertion and consider its accompanying field alone. Let \(D\) be a measurable region of the sky. By Eqs.~\eqref{eq:disp} and~\eqref{eq:measure} the mean number of gravitons in \(D\) between \(r\) and \(r+\dd r\) is \(B_{p,D}\,\dd r/r\), where
+\begin{equation}
+ B_{p,D}=\frac{1}{2(2\pi)^3}\sum_h\int_D |A_{p,h}(n)|^2\,\dd\Omega .
+ \label{eq:B}
+\end{equation}
+Since the displacement of a single particle depends on the polarisation representative, let us find a region with \(0<B_{p,D}<\infty\) in each of the two conventions of Sec.~\ref{sec:primaries}.
+
+In a time-transverse gauge choose orthonormal vectors \(e_1,e_2\) perpendicular to \(n\) and put \(\epsilon_\pm=(0,(e_1\pm i e_2)/\sqrt2)\). Write \(p=Eq(u_p)\) and \(c=u_p\cdot n\). Then \(|p\cdot\epsilon_\pm|^2=E^2(1-c^2)/2\), whilst \(p\cdot k=Er(1-c)\). The collinear pole thus cancels in the modulus. Summing over helicities we find
+\begin{equation}
+ \sum_h|A_{p,h}|^2=\frac{\kappa^2E^2}{8}(1+c)^2,\qquad
+ B_{p,S^2}=\frac{\kappa^2E^2}{24\pi^2}.
+ \label{eq:angular}
+\end{equation}
+Here we used \(\int_{S^2}(1+c)^2\,\dd\Omega=16\pi/3\). Any \(D\) of positive area will do.
+
+In the chart of APRS, Appendix~A, write \(z=(n_x+i n_y)/(1+n_z)\) and denote the particle position by \(z_p\). The affine frequencies are
+\[
+     \omega=\frac{r}{1+|z|^2},\qquad
+     \omega_p=\frac{E}{1+|z_p|^2}.
+\]
+For \(\epsilon_+=(\bar z,1,-i,-\bar z)/\sqrt2\), the scalar products are \(p\cdot\epsilon_+=\sqrt2\,\omega_p(\bar z-\bar z_p)\) and \(p\cdot k=2\omega_p\omega|z-z_p|^2\) in our signature. Accordingly, for \(z\ne z_p\),
+\begin{equation}
+ \frac{(p\cdot\epsilon_+)^2}{p\cdot k}
+     =\frac{\omega_p}{\omega}\frac{\bar z-\bar z_p}{z-z_p}.
+ \label{eq:chart}
+\end{equation}
+The last factor is a phase. Take the packet in a small cap away from the pole of the chart and choose for \(D\) a closed disc of positive radius disjoint from the cap. Then \(0<B_{p,D}<\infty\) throughout the packet.
+
+At the omitted pole, however, \(1/\omega\) grows as \(|z|^2\) at fixed \(r\). Even at finite frequency cut-offs we therefore multiply the displacement in this chart by a fixed bounded function of compact support, equal to one on \(D\), to obtain a Fock vector. This leaves the displacement in \(D\) unchanged. We impose the frequency cut-offs on \(r\). Cut-offs on \(\omega\) would rescale the endpoints on \(D\) by bounded positive factors. We would then place the detector band above the largest lower endpoint.
+
+\emph{The probability of no count.} For either choice of polarisation suppress \(p\), write \(F_h=A_h(n)/r\) and denote the angular weights on \(D\) and on the whole sphere by \(B_D\) and \(B\), respectively. Put \(F_\Lambda=\one_{\lambda<r<\Lambda}F\). With \(\Cplus\) the punctured future null cone, the one-graviton space for the two helicities is
+\[
+        \mathfrak h=L^2(\Cplus,\dd\mu;\CC^2).
+\]
+On its symmetric Fock space let \(\Omega\) be the vacuum and \(a^\dagger,a\) the creation and annihilation operators. The displacement \(W(F_\Lambda)=\exp(a^\dagger(F_\Lambda)-a(F_\Lambda))\) prepares the coherent state
+\[
+ \begin{gathered}
+ |F_\Lambda\rangle=W(F_\Lambda)\Omega
+   =e^{-\|F_\Lambda\|^2/2}\bigoplus_{m\ge0}
+        \frac{F_\Lambda^{\otimes m}}{\sqrt{m!}},\\
+ \|F_\Lambda\|^2=B\log(\Lambda/\lambda).
+ \end{gathered}
+\]
+Taking scalar products gives Eq.~\eqref{eq:overlap}. Squaring the component norms gives a Poisson law of mean \(\|F_\Lambda\|^2\). Both the Fock space and the coherent vector factorise over disjoint sets of modes. The count in each set therefore has a Poisson law with mean equal to the squared norm of the restricted displacement.
+
+Let \(H_{\rm rad}\) be the sum of the energies of all the quanta and \(N_{I,D}\) their number in a frequency interval \(I\) and angular region \(D\).
+
+Write \(\Pr_\Lambda\) for probabilities in \(|F_\Lambda\rangle\). A single count above \(M\) in \(D\) puts the energy above \(M\). Thus for \(\lambda<M<\Lambda\)
+\begin{equation}
+ \begin{aligned}
+ \Pr_\Lambda(H_{\rm rad}\le M)
+    &\le \Pr_\Lambda\bigl(N_{(M,\Lambda),D}=0\bigr)\\
+    &=\exp[-B_D\log(\Lambda/M)]\\
+    &=(M/\Lambda)^{B_D}.
+ \end{aligned}
+ \label{eq:escape}
+\end{equation}
+For every fixed \(M>\lambda\), the probability of detecting at least one graviton above \(M\) tends to unity as \(\Lambda\to\infty\).
+
+\subsection{Exchange of identical gravitons}
+
+For a distinguishable particle the orthogonality of momentum eigenstates allows us to average Eq.~\eqref{eq:escape} over the packet. Dominated convergence then gives the same limit if \(B_{p,D}>0\) almost everywhere in the packet. For an incident graviton, might Bose exchange invalidate the estimate?
+
+Take a non-zero smooth packet \(w\) of one helicity with compact support \(K\subset\Cplus\), and \(0<\lambda<\inf_K p^0\). Write \(a^\dagger(p)\) for the creation density of this helicity relative to \(\dd\mu(p)\). For \(F_p\) take either of the two displacements just considered, retaining the angular cut-off in the APRS chart. Put \(f_p=\one_{\lambda<r<\Lambda}F_p\). To allow for the order of the displacement and the creation operator include a scalar \(b(p)\) in the packet
+\begin{equation}
+             \Phi_\Lambda=\int_K w(p)
+                  [a^\dagger(p)+b(p)]|f_p\rangle\,\dd\mu(p).
+             \label{eq:packet}
+\end{equation}
+The displayed order permits \(b=0\). Reversing it requires a value for the polarisation phase at coincidence which the almost-everywhere formula leaves undetermined. We allow any uniformly bounded measurable \(b\), even one depending on the cut-offs.
+
+At finite cut-offs Eq.~\eqref{eq:packet} means that we adjoin the variable \(p\) to the \(m\)-graviton wave function of \(|f_p\rangle\), multiply by \(\sqrt{m+1}\,w(p)\) and symmetrise. The squared norm of the creation term is bounded by the sum of the squared norms before symmetrisation,
+\[
+       \int_K |w(p)|^2(1+\|f_p\|^2)\,\dd\mu(p)<\infty .
+\]
+The \(b\) term is norm integrable. Only the smeared expression need define a vector.
+
+\emph{Normalisation.} Commuting \(a(p')\) through \(a^\dagger(p)\) in the squared norm gives a delta function relative to \(\dd\mu\). Its contribution is \(\|w\|^2\) since each coherent vector has norm one. In the remaining terms the annihilation operators act on the coherent vectors. We obtain an ordinary double integral against \(\overline{w(p')}w(p)\,\dd\mu(p')\,\dd\mu(p)\) with kernel
+\[
+ \bigl(f_p(p')+\overline{b(p')}\bigr)
+ \bigl(\overline{f_{p'}(p)}+b(p)\bigr)\langle f_{p'}|f_p\rangle .
+\]
+Here \(f_p(p')\) denotes the component of the selected helicity. Both crossed evaluations are essentially bounded on \(K\times K\), uniformly in \(\Lambda\), by Eq.~\eqref{eq:angular} or Eq.~\eqref{eq:chart}. For \(b=0\) the two adjoined variables occupy different slots in this exchange term.
+
+Why should the ordinary integral disappear? Choose \(R>\sup_K p^0\). Only the coherent fields have modes above \(R\). For \(\Lambda>R\) the modulus of their overlap on these modes is, by Eq.~\eqref{eq:overlap},
+\begin{equation}
+ \begin{gathered}
+ (R/\Lambda)^{B(p,p')/2},\\
+ B(p,p')=\frac{1}{2(2\pi)^3}\sum_h\int|A_{p,h}-A_{p',h}|^2\,\dd\Omega .
+ \end{gathered}
+ \label{eq:exchange}
+\end{equation}
+In the time-transverse gauge two equal profiles would give equal continuous angular intensities in Eq.~\eqref{eq:angular}. The position and height of the maximum determine \(u_p\) and \(E\), respectively. In the APRS chart the coefficients include the fixed angular cut-off. Already on \(D\) the moduli differ if \(\omega_p\ne\omega_{p'}\), which holds for almost every pair by integration over the two energies. Thus \(B(p,p')>0\) almost everywhere in the double integral.
+
+The overlap below \(R\) has modulus at most one. A constant times \(|w(p')w(p)|\) therefore dominates the absolute integrand, and Eq.~\eqref{eq:exchange} makes it tend to zero almost everywhere. By dominated convergence \(\|\Phi_\Lambda\|^2\to\|w\|^2\). Only the commutator term survives.
+
+\emph{A count above the packet energies.} Take \(R>M\) as well. To record no graviton above \(R\) in \(D\) we must project those modes onto their vacuum. In place of their overlap we now have the product of the two vacuum amplitudes,
+\[
+                (R/\Lambda)^{(B_{p,D}+B_{p',D})/2}.
+\]
+The remaining overlap has modulus at most one. This time the factor tends to zero \emph{even on the diagonal}, eliminating the commutator term as well. After normalisation the probability of a count above \(R\) tends to unity, and that of total energy at most \(M\) to zero. No unit vector can therefore be the norm limit in Fock space.
+
+\emph{A count in a fixed band.} Now hold \(I=[\rho,2\rho]\) fixed, with \(\rho>\sup_K p^0\). Insert any bounded operator on the Fock space of this band in the scalar product. The corresponding matrix element between normalised coherent vectors on \(I\) is bounded by the operator norm. The unobserved frequencies above \(2\rho\) still supply the factor in Eq.~\eqref{eq:exchange} with \(R=2\rho\). Hence only the commutator term survives. For \(\Lambda>2\rho\) the displacement on \(I\) is already independent of \(\Lambda\).
+
+The limiting density matrix on \(I\) is the average of the coherent state projectors for \(\one_I F_p\) with weights \(|w(p)|^2\dd\mu(p)/\|w\|^2\). At fixed \(p\) the mean count in \(D\) is \(B_{p,D}\log 2\), so the probability of no count is \(2^{-B_{p,D}}\). Consequently
+\begin{equation}
+ \begin{aligned}
+ &\lim_{\Lambda\to\infty}\Pr_{\Phi_\Lambda/\|\Phi_\Lambda\|}
+          (N_{[\rho,2\rho],D}\ge1)\\
+ &\quad =\frac{1}{\|w\|^2}\int_K |w(p)|^2(1-2^{-B_{p,D}})\,\dd\mu(p)>0 .
+ \end{aligned}
+ \label{eq:bandlaw}
+\end{equation}
+We took the limit at fixed \(\rho\). Doubling the minimum energy for a count now leaves its probability unchanged.
+
+\Needspace{8\baselineskip}
+\subsection{The positive-energy argument of Fr\"ohlich, Morchio and Strocchi}\label{sec:FMS}
+
+As in the infrared problem, we might hope to change the representation. Would we still be entitled to count the gravitons in \(I\)? Could the remaining degrees of freedom compensate for their energy?
+
+In electrodynamics Fr\"ohlich, Morchio and Strocchi (FMS)~\cite{FMS} showed that, under the relativistic spectrum condition, one can count asymptotic photons above any strictly positive frequency even in a charged sector. The energy of these photons cannot exceed the total energy. See Theorem~3.1 and Eqs.~(3.19)--(3.20) of the \href{https://cds.cern.ch/record/133273/files/197811013.pdf}{CERN preprint}. For gravitons in a finite band, positivity of the energy in \(\mathrm R\) suffices. See also the Supplemental Material to Ref.~\cite{Mol}, Sec.~SVII\,I.
+
+Let \(\HH\) be the physical Hilbert space. For \(f,g\in\mathfrak h\) supported in finite frequency bands away from zero suppose that the unitary operators representing the displacements satisfy the Weyl relations
+\begin{equation}
+  \begin{aligned}
+ W(f)W(g)&=e^{-i\im\langle f,g\rangle}W(f+g),\\
+ W(f)^*&=W(-f).
+ \end{aligned}
+ \label{eq:weyl}
+\end{equation}
+Assume that time translations form a strongly continuous group of unitary operators \(U(t)=e^{itH}\) with \(H\ge0\), and that the modes evolve freely,
+\[
+            U(t)W(f)U(-t)=W(T_tf),\qquad T_tf=e^{itr}f .
+\]
+We assume neither a ground state nor continuity of \(W(f)\) in \(f\).
+
+Fix any \(\rho>0\) and put \(I=[\rho,2\rho]\). We shall prove that the Weyl operators of \(I\) act as the ordinary Fock operators on one tensor factor of \(\HH\) and as the identity on the other. This is a Fock representation with multiplicity. With \(N_{I,D}\) defined by counting on the first factor, we shall obtain, for every normalised vector and every measurable \(D\),
+\begin{equation}
+          \Pr(N_{I,D}\ge1)\le\Pr(H\ge\rho).
+          \label{eq:cost}
+\end{equation}
+The Hamiltonian \(H\) is the same for every band.
+
+\emph{How does the band vacuum arise?} A state whose energy is confined to \([0,a]\), with \(2a<\rho\), should give the vacuum expectation for every displacement in \(I\). We cannot simply apply an annihilation operator to lower the energy by at least \(\rho\). We have yet to construct one. We shall calculate the expectation by comparing two orders of the Weyl operators.
+
+For \(0<a<\rho/2\) take \(\psi\in P_a\HH\), where \(P_a=\one_{[0,a]}(H)\). We shall return to the case \(P_a=0\). For \(f,g\) supported in \(I\) put \(c(t)=\langle f,T_tg\rangle\). Assign frequency \(E\) to \(e^{itE}\), so that \(c\) has frequencies in \(I\). The phase for interchanging \(W(f)\) and \(W(T_tg)\) is \(e^{-2i\im c(t)}\). We multiply by \(e^{c(t)}\) so that interchanging the operators replaces this multiplier by \(e^{\overline{c(t)}}\) and reverses the signs of its frequencies. Thus, writing \(D(t)\) for the resulting function,
+\begin{equation}
+ \begin{split}
+ D(t)&=e^{c(t)}\langle\psi,W(f)U(t)W(g)\psi\rangle\\
+     &=e^{\overline{c(t)}}\langle\psi,U(t)W(g)U(-t)W(f)U(t)\psi\rangle .
+ \end{split}
+ \label{eq:twoorders}
+\end{equation}
+The first line has only non-negative frequencies. By the spectral theorem the matrix element is the Fourier transform of a finite complex measure supported in \([0,\infty)\). For \(e^c\) the corresponding measure is the convolution exponential of the measure for \(c\). The measure for \(c\) is finite by Cauchy--Schwarz. Thus the series converges in total variation, and the term of order \(m\ge1\) is supported in \([m\rho,2m\rho]\).
+
+In the second line \(e^{\bar c}\) and the middle evolution \(U(-t)\) contribute only non-positive frequencies. Each outer \(U(t)\) contributes at most \(a\), since the vector at either end is \(\psi\). To see this directly, replace the two outer evolutions on the bra and ket by finite spectral sums on \([0,a]\). Each intervening matrix element of \(U(-t)\) then acquires a frequency shift of at most \(2a\). The approximants are uniformly bounded and converge pointwise, hence also as distributions.
+
+Thus the frequencies of \(D\) lie in \([0,2a]\). To recover the first matrix element in Eq.~\eqref{eq:twoorders} multiply \(D\) by \(e^{-c}\). The constant term gives \(D\) itself. Every other term has frequencies at least \(\rho>2a\). We can therefore isolate \(D\) exactly by retaining only intermediate energies in \([0,2a]\), i.e.\ by inserting the spectral projection \(P_{2a}\),
+\[
+     D(t)=\langle\psi,W(f)U(t)P_{2a}W(g)\psi\rangle .
+\]
+At \(t=0\) the Weyl phase cancels the imaginary part of \(c(0)\) in the exponent. Since
+\[
+ 2\operatorname{Re}c(0)=\|f+g\|^2-\|f\|^2-\|g\|^2 ,
+\]
+we can absorb the remaining factors by putting \(V(f)=e^{\|f\|^2/2}W(f)\). We obtain
+\begin{equation}
+       \langle\psi,V(f)P_{2a}V(g)\psi\rangle
+                       =\langle\psi,V(f+g)\psi\rangle .
+       \label{eq:low}
+\end{equation}
+With arguments \((-g,g)\) this identity says that \(A_g=P_{2a}V(g)\) is isometric on \(P_a\HH\), however large \(\|g\|\) may be.
+
+To exploit the small effect of a short time translation on low-energy vectors we write a \emph{fixed} \(f\) as \(T_tg-g\). For \(0<t<\pi/\rho\) take
+\[
+                g=\frac{f}{e^{itr}-1}\quad\text{on } I
+\]
+and set \(g=0\) elsewhere. The denominator is bounded away from zero on \(I\) for each such \(t\), although \(\|g\|\) diverges as \(t\downarrow0\) if \(f\ne0\). Apply Eq.~\eqref{eq:low} to \((-g,T_tg)\). Since \(A_{T_tg}=U(t)A_gU(-t)\), we have
+\[
+   \langle\psi,V(f)\psi\rangle
+       =\langle A_g\psi,U(t)A_gU(-t)\psi\rangle .
+\]
+On \(P_a\HH\) the norm of \(U(-t)-\one\) is at most \(a|t|\), and \(A_g\) preserves the norm there. Its range on this subspace lies in \(P_{2a}\HH\), where \(U(t)-\one\) has norm at most \(2a|t|\). Hence the two vectors on the right differ by at most \(3a|t|\|\psi\|\) in norm. Their scalar product tends to \(\|\psi\|^2\) without our having to take a limit of either vector separately. Undoing the normalisation of \(V\) gives
+\begin{equation}
+       \langle\psi,W(f)\psi\rangle=e^{-\|f\|^2/2}\|\psi\|^2 .
+       \label{eq:vac}
+\end{equation}
+For a unit vector this is the band vacuum expectation.
+
+\emph{From low energies to the whole Hilbert space.} For a unit vector \(\psi\in P_a\HH\), the scalar products of the \(W(f)\psi\) are those of the corresponding coherent vectors by Eqs.~\eqref{eq:weyl} and~\eqref{eq:vac}. Since coherent vectors are total in Fock space, the closed span of the \(W(f)\psi\) carries a copy of the band Fock representation.
+
+Consider the closed span of \emph{all} copies of the band Fock representation in \(\HH\). It reduces the band Weyl operators. It also reduces time translations, since the free band evolution implements \(T_t\) in Fock space and hence the time translate of any copy is again a copy. Suppose the orthogonal complement were non-zero. On this complement alone subtract the infimum of the spectrum of its Hamiltonian. This leaves the evolution of the Weyl operators unchanged and makes the spectral projection on \([0,a]\) non-zero for every \(a>0\). The argument just given would produce a further copy in the complement, a contradiction. This reasoning covers also the case in which the original \(P_a\) vanished.
+
+Choose a maximal orthogonal family of copies. If its closed span were proper, the projection onto its complement would have a non-zero restriction \(A\) to some copy. The projection intertwines the band Weyl operators. By irreducibility of the Fock representation, Schur's lemma makes \(A^*A\) a strictly positive scalar multiple of the identity on that copy. Rescaling \(A\) would give an isometric intertwiner into the complement, contradicting maximality. The orthogonal sum gives the asserted tensor product.
+
+\emph{The energy of a count.} Write \(\dd\Gamma_I(r)\) for the sum of the frequencies on the Fock factor. Both \(U(t)\) and \(e^{it\dd\Gamma_I(r)}\otimes\one\) implement \(T_t\) on the band. Their relative evolution
+\[
+            (e^{-it\dd\Gamma_I(r)}\otimes\one)U(t)
+\]
+therefore commutes with every band Weyl operator. By irreducibility on the first factor it acts on the multiplicity space alone. In particular it commutes with the free band evolution and hence forms a strongly continuous group. Denoting its generator on the multiplicity space by \(K_I\), we have, by joint spectral calculus,
+\[
+              H=\dd\Gamma_I(r)\otimes\one+\one\otimes K_I .
+\]
+Here \(H\) is the original Hamiltonian. On the band vacuum tensored with the entire multiplicity space it reduces to \(K_I\), whence \(K_I\ge0\). The rest of the system cannot compensate for the energy of a count. The projection onto at least one quantum in \(I\) and \(D\) commutes with the two energy terms, and on its range the first term alone is at least \(\rho\). Thus
+\[
+          \one_{[1,\infty)}(N_{I,D})\le\one_{[\rho,\infty)}(H),
+\]
+which proves Eq.~\eqref{eq:cost}.
+
+\emph{Can one state reproduce the counts?} Suppose a normalised vector reproduces just the limiting Weyl expectations on each fixed band. Tracing over the multiplicity space gives a density matrix on the band Fock space. The Weyl expectations determine it uniquely. By the Weyl relations and irreducibility the linear span of these operators is ultraweakly dense in the algebra of all bounded operators on this factor, and density matrices define ultraweakly continuous functionals. Thus the density matrix must be the mixture obtained above and must give Eq.~\eqref{eq:bandlaw}.
+
+Only now raise \(\rho\), keeping the vector fixed. The spectral projections \(\one_{[\rho,\infty)}(H)\) decrease strongly to zero, even on vectors of infinite mean energy. By Eq.~\eqref{eq:cost} the probability of a count must tend to zero. Yet Eq.~\eqref{eq:bandlaw} gives the same strictly positive number for every such band above the packet energies. \emph{No normalisable state in a representation satisfying our assumptions can reproduce these measurements.}
+
+\subsection{Does the conformal primary basis remove the energy restriction?}\label{sec:SAGEX}
+
+At the end of Sec.~5.6 of the SAGEX review, McLoughlin, Puhm and Raclariu~\cite{SAGEX} discuss the upper bound on photon energies imposed by momentum conservation. They write that \emph{``In a conformal primary basis such a constraint is irrelevant''} and draw the analogy with gravity. Does the absence of an energy label on the primary allow us to dispense with the upper cut-off when we prepare a packet?
+
+For a one-graviton wave function \(w\) put \(y=\log(E/E_*)\). By Eq.~\eqref{eq:measure},
+\[
+ \int |w(p)|^2\,\dd\mu(p)
+    =\int\left|\frac{E\,w(Eq(n))}{\sqrt{2(2\pi)^3}}\right|^2
+                    \dd y\,\dd\Omega .
+\]
+On the rescaled wave function the principal-series Mellin transform of Eq.~\eqref{eq:mellin} is, up to normalisation, the Fourier transform in \(y\). Denote the unitary change of basis by \(\mathcal M\), extending it to tensor products and symmetric Fock sectors as required. For a normalised packet \(\Psi\) and an energy or count projection \(P\), the projection representing the same measurement in the new basis is \(\mathcal M P\mathcal M^{-1}\). Hence
+\begin{equation}
+                 \|(\mathcal M P\mathcal M^{-1})\mathcal M\Psi\|^2
+                    =\|P\Psi\|^2 .
+                 \label{eq:unitary}
+\end{equation}
+The probabilities in Eqs.~\eqref{eq:escape} and~\eqref{eq:bandlaw} are unchanged, both at finite cut-offs and in the limit. We can dispense with energy as a label whilst retaining the ability to measure it.
+
+Restricting the \emph{total} four-momentum of the graviton and its field could suppress high frequencies. This changes the preparation and requires a fresh calculation of the scalar products. We assign no probabilities to an unsmeared boost eigenstate.
+
+An operator involving only zero modes escapes the energy argument. If a dressing does prepare a normalisable state for the first graviton, can we retain that state unchanged on restoring the second beam?
+
+\Needspace{14\baselineskip}
+\section{Independent preparation}\label{sec:prepare}
+
+Suppose that we have found a dressing which passes the energy test of Sec.~\ref{sec:states}. Keep the frame \(\mathrm R\) and the smearing of the first incident insertion fixed. If we change the direction of the second beam, can we leave the first graviton and its field undisturbed and still account for deflection?
+
+There is a simple reason to expect that we can. For the collision of Sec.~\ref{sec:intro} a change of memory balancing the supertranslation charges can be written as a signed sum of four terms, one for each external momentum. Why not take each term, with the appropriate sign, to be the memory of the corresponding graviton?
+
+\subsection{A memory for each graviton}
+
+Let us first make this assignment for the right-angle collision, without committing ourselves to any particular dressing. In the centre-of-momentum frame \(\mathrm R\) the incident rays lie along the \(z\)-axis and the outgoing rays along the \(x\)-axis. We identify antipodal points at past and future null infinity so that an undeflected particle retains its direction.
+
+For a smooth real weight \(f\) on the sphere and \(t\in\RR\), the supertranslation \(tf\) acts at future null infinity by shifting retarded time along the null generators, \(u\mapsto u+tf(n)\). For a finite collection \(X\) of massless particles write \(p_i=E_iq(n_i)\), with \(q(n)=(1,n)\). The angular energy measure \(\mu_X=\sum_{i\in X}E_i\delta_{n_i}\), where \(\delta_{n_i}\) is the unit point mass at \(n_i\), contributes
+\begin{equation}
+                       \mu_X(f)=\sum_{i\in X} E_i f(n_i)
+                       \label{eq:flux}
+\end{equation}
+to the supertranslation charge. A spacetime translation by \(a\) has weight \(f_a(n)=a\cdot q(n)\). Thus \(\mu_X(f_a)=a\cdot\sum_{i\in X}p_i\), which agrees for the two pairs by four-momentum conservation.
+
+To distinguish the pairs, write \(n=(x,y,z)\) in terms of its direction cosines and take the quadrupole
+\begin{equation}
+                       f_\star(n)=z^2-x^2 .
+                       \label{eq:quad}
+\end{equation}
+At the central momenta each particle has energy \(E\). The incident pair contributes \(2E\) and the outgoing pair \(-2E\). Where can the missing \(4E\) come from?
+
+Gravitational memory, the permanent change of the asymptotic shear, contributes to the same charge. Let \(\Delta_{AB}\) be the symmetric trace-free memory tensor, with the coefficient of the soft charge absorbed into its normalisation. Write \(D_A\) and \(\dd\Omega\) for the covariant derivative and area element of the round unit sphere, using its metric for contractions. Label the data at past and future null infinity by \({\rm in}\) and \({\rm out}\), respectively. In the absence of further flux the balance law for all \(f\) reads~\cite{Strominger,ACL,PSamp}
+\begin{equation}
+ \int_{S^2}(\Delta_{\rm out}-\Delta_{\rm in})^{AB}D_A D_B f\,\dd\Omega
+                    =\mu_{\rm in}(f)-\mu_{\rm out}(f).
+ \label{eq:balance}
+\end{equation}
+Equal memories would imply \(\mu_{\rm in}=\mu_{\rm out}\). The equation constrains only the difference of the two memories. Adding the same tensor to both leaves that difference unchanged. As with the coherent displacements of Sec.~\ref{sec:primaries}, knowing the difference leaves the incident field undetermined.
+
+Prabhu and Satishchandran~\cite[Eqs.~(4.14)--(4.20)]{PSamp} obtain a square-integrable change of memory by summing contributions from the external particles. Any further radiation must be included in the energy flux on the right of Eq.~\eqref{eq:balance}. Solving this angular equation does not construct a history of the Bondi news producing non-zero memory at zero energy cost.
+
+\emph{Which multipoles can we cancel?} Since the memory is trace-free, only \(\mathsf H_{AB}f=(D_A D_B f)^{\tf}\), the trace-free Hessian, enters its charge. The Hessians of the three direction cosines are pure trace. Thus \(\mathsf H f_a=0\) for every translation, so the memory term leaves the four-momentum unchanged.
+
+Let \(u_p\) be the direction of the graviton of momentum \(p=(E,\mathbf p)=Eq(u_p)\). Suppose we can find a square-integrable tensor \(\Delta_{AB}(p)\) such that
+\[
+ E f(u_p)+\int_{S^2}\Delta^{AB}(p)\mathsf H_{AB}f\,\dd\Omega=0
+\]
+for every \(f\) with vanishing monopole and dipole. On adding these tensors on each side we would have solved Eq.~\eqref{eq:balance}, since the four remaining charges balance by four-momentum conservation. Cancelling each higher multipole for each graviton separately goes beyond what the balance law requires.
+
+Integrating by parts twice, we see that the double divergence of the memory must cancel a point source with its monopole and dipole removed. If we seek the memory itself as a trace-free Hessian, the equation for its potential is of fourth order. Let \(\theta\) denote angular distance from \(u_p\). In two dimensions one Laplacian acting on \(\theta^2\log\theta\) produces a logarithmic singularity and a second supplies a point source.
+
+Since \(s=p\cdot q(n)=E(1-u_p\cdot n)\) behaves as \(E\theta^2/2\), take a reference energy \(\mu>0\) and form, for \(n\ne u_p\),
+\begin{equation}
+ S_{AB}(p)=\mathsf H_{AB}[s\log(s/\mu)]
+                 =\frac{(D_A s D_B s)^{\tf}}{s}.
+ \label{eq:S}
+\end{equation}
+Since \(s\) is a linear combination of the monopole and dipoles, \(\mathsf Hs=0\). The last equality follows by the chain rule and is independent of \(\mu\). In two dimensions the trace-free part of \(D_A s D_B s\) has eigenvalues \(\pm|Ds|^2/2\). Since \(|Ds|^2=s(2E-s)\), the norm of \(S_{AB}(p)\) is \((2E-s)/\sqrt2\). The tensor is bounded and square-integrable irrespective of the value assigned at the ray.
+
+To determine the coefficient of this tensor we must retain the point term in its double divergence. Write \(D^2=D^AD_A\) and denote the formal adjoint of \(\mathsf H\) by \(\mathsf H^*\). Commuting derivatives on the unit sphere, whose Ricci tensor equals its metric, gives for smooth \(h\)
+\[
+ D^B\mathsf H_{AB}h=\tfrac12D_A(D^2+2)h,\qquad
+ \mathsf H^*\mathsf H h=\tfrac12D^2(D^2+2)h .
+\]
+Both identities extend to distributions. Using \(D^2s=2(E-s)\) and the formula for \(|Ds|^2\), we obtain
+\[
+ \begin{aligned}
+ (D^2+2)[s\log(s/\mu)]&=4E-3s+2E\log(s/\mu),\\
+ D^2\log(s/\mu)&=-1+4\pi\delta_{u_p}.
+ \end{aligned}
+\]
+In the first line the potential and its first derivatives vanish at the ray, so excising a small disc leaves no boundary term. In the second, \(\partial_\theta\log(s/\mu)=\cot(\theta/2)\), so the flux through the small circle is \(2\pi\sin\theta\cot(\theta/2)\to4\pi\). Identifying densities with distributions using \(\dd\Omega\), we apply \(\tfrac12D^2\) to the first line to obtain
+\begin{equation}
+         D^AD^B S_{AB}(p)=4\pi E\delta_{u_p}-E-3\mathbf p\cdot n .
+         \label{eq:div}
+\end{equation}
+Choose \(\Delta_{AB}(p)=-S_{AB}(p)/(4\pi)\). The point term in its double divergence cancels \(E\delta_{u_p}\), leaving the full charge density
+\begin{equation}
+                       L_p(n)=\frac{E+3\mathbf p\cdot n}{4\pi}.
+                       \label{eq:L}
+\end{equation}
+This density need not be positive. Its integral against \(f_a\) is \(a\cdot p\) and it has no multipoles above the dipole. In particular the memories contribute \(-2E\) to the incident quadrupole and \(+2E\) to the final one. This accounts for the missing \(4E\).
+
+Since \(L_p\) depends linearly on \(p\), the sums of the densities agree on both sides for \emph{every} collision conserving four-momentum. But we separated the monopole and dipoles from the higher harmonics in the frame \(\mathrm R\). Would we obtain the same physical charge in another frame?
+
+\subsection{A boost of the one-particle charge}
+
+Keep the preparation, the physical supertranslation and the spacetime origin fixed. Let \(g\) be the proper orthochronous Lorentz transformation taking momentum components in \(\mathrm R\) to those in \(\mathrm R'\). We can transform the charge assigned in \(\mathrm R\), or we can first transform the momentum and apply Eq.~\eqref{eq:L} in \(\mathrm R'\). Lorentz covariance requires the resulting densities \(gL_p\) and \(L_{gp}\) to agree.
+
+Define the transformed direction \(n'\) and the positive energy factor \(d_g(n)\) by \(gq(n)=d_g(n)q(n')\). A particle on this ray has energy \(E'=d_g(n)E\) in \(\mathrm R'\). If \(gf\) describes the same supertranslation in that frame, the particle phase \(e^{itEf(n)}\) must equal \(e^{itE'(gf)(n')}\) for every \(t\). Let \(\ell(f)\) be the full charge, linear in \(f\). Requiring the same value in both frames gives
+\begin{equation}
+        (gf)(n')=f(n)/d_g(n),\qquad (g\ell)(gf)=\ell(f),
+        \label{eq:action}
+\end{equation}
+where the second equality defines the dual action on charges. In particular, \((ga)\cdot q(n')=a\cdot q(n)/d_g(n)\), so \(gf_a=f_{ga}\). The translation \emph{weights} form an invariant subspace. Does the same hold for charge \emph{densities} containing only a monopole and dipoles?
+
+Invariance of the measure \(E\,\dd E\,\dd\Omega\) gives \(\dd\Omega'=d_g^{-2}\dd\Omega\). The weight contributes another factor \(d_g^{-1}\) in the integral of the charge. To leave that integral unchanged we must have
+\[
+                 (gL_p)(n')=d_g(n)^3L_p(n).
+\]
+Take the first graviton, \(p=E(1,0,0,1)\), and a boost along its direction with rapidity \(\eta\) such that \((gp)^0=e^\eta E\). The graviton stays on the same ray. For an arbitrary ray we have
+\[
+ d_g(n)=\cosh\eta+z\sinh\eta,\qquad
+ z'=\frac{z\cosh\eta+\sinh\eta}{d_g(n)} .
+\]
+At the same \(n'\) the two prescriptions give
+\[
+ \begin{aligned}
+ (gL_p)(n')&=\frac{E}{4\pi}\,d_g(n)^3(1+3z),\\
+ L_{gp}(n')&=\frac{E}{4\pi}\,e^\eta(1+3z').
+ \end{aligned}
+\]
+Substituting \(z=z'-\eta(1-z'^2)+O(\eta^2)\) in the first line and subtracting the second, we find
+\begin{equation}
+       (gL_p)(n')-L_{gp}(n')
+        =\frac{4\eta E}{4\pi}(3z'^2-1)+O(\eta^2).
+       \label{eq:boost}
+\end{equation}
+The two assignments agree on all translations. A single quadrupole distinguishes them. Choose \(f'(n')=z'^2-x'^2\) in \(\mathrm R'\). The weight for this very measurement in \(\mathrm R\) is \(g^{-1}f'\). Applying Eq.~\eqref{eq:L} to \(gp\) gives zero. The transformed density gives \(8\eta E/5+O(\eta^2)\), since the spherical averages of \(z'^4\) and \(z'^2x'^2\) are \(1/5\) and \(1/15\), respectively.
+
+Why did the balance equation give no indication of this failure? For fixed \(g\) the exact discrepancy is linear in \(p\). With the signs \(\eta_i\) of Sec.~\ref{sec:primaries} we have, even for a finite boost,
+\[
+ \sum_i\eta_i\bigl(gL_{p_i}-L_{gp_i}\bigr)=0
+       \qquad\text{if}\qquad\sum_i\eta_i p_i=0 .
+\]
+Conservation of four-momentum thus conceals the failure of the one-particle prescription. We encountered the same cancellation in Sec.~\ref{sec:primaries} when we changed the polarisation representative in the soft factor.
+
+\emph{Could we choose a different memory for each \(p\)?} Consider now those changes of frame for which \(gp=p\). They form the little group of \(p\). A covariant assignment of a definite memory to \(p\) alone would require every element of this group to preserve that memory. Amongst these elements are the null rotations, which act as translations on the plane obtained by stereographic projection from \(u_p\). As shown by Prabhu and Satishchandran~\cite[Appendix~A, Lemma~A.1]{PSrep}, invariance under even one non-trivial one-parameter group of null rotations forces a square-integrable memory to vanish.
+
+In our conventions their Eq.~(A.11) for memory of conformal weight \(-1\) gives \(|(g\Delta)(n')|=d_g(n)|\Delta(n)|\). Since \(\dd\Omega'=d_g^{-2}\dd\Omega\), an invariant memory would make \(|\Delta|^2\dd\Omega\) a finite invariant measure. Every bounded disc has infinitely many pairwise disjoint translates along the direction of this subgroup. By invariance and finiteness its measure must vanish. The omitted point carries no weight since the measure has a density on the sphere. Thus \(\Delta=0\) almost everywhere.
+
+Why, however, should a quantum preparation assign a definite memory to a graviton? At the same momentum we might obtain different readings on repeating the experiment. In that case the symmetry need preserve only their \emph{probability law} in an unpolarised preparation.
+
+\Needspace{9\baselineskip}
+\subsection{One graviton and its field}
+
+What do we mean by repeating the experiment at the same momentum? Smearing a celestial insertion specifies a wave packet. We wish to condition the charge measurements on the momentum of the graviton \emph{together with its field}. Why should this momentum have the distribution selected by the smearing?
+
+Let \(\psi\) be an ordinary graviton packet in the space \(\mathfrak h\) of Sec.~\ref{sec:states}, with helicities \(h=\pm2\) and squared norm \(\sum_h\int|\psi_h(p)|^2\,\dd\mu(p)\). Write \(J\psi\) for the physical state prepared by the smeared insertion. We require \(J\) to be a linear isometry, so that the preparation preserves superpositions and the scalar products measured by interference.
+
+On each physical Hilbert space we assume a strongly continuous unitary representation of the ordinary Bondi--Metzner--Sachs (BMS) group. The proper orthochronous Lorentz group acts on smooth real supertranslations by Eq.~\eqref{eq:action}. We use the usual \(C^\infty\) topology on the weights and take the Hilbert spaces to be separable. The translations \(f_a\) and Lorentz transformations form the Poincar\'e subgroup.
+
+Denote the restriction of the physical representation to this subgroup by \(U_{\rm phys}\) and the ordinary massless helicity representation by \(U_{\rm particle}\)~\cite{Wigner}. For every Poincar\'e transformation \(g\) we require
+\begin{equation}
+                     U_{\rm phys}(g)J=J U_{\rm particle}(g).
+                     \label{eq:intertwine}
+\end{equation}
+For a Lorentz transformation this is the comparison made in the two frames above. Dressing the transformed packet must give the transform of the dressed packet.
+
+For a translation by \(a\), \(U_{\rm particle}(a)\) multiplies the wave function by \(e^{ia\cdot p}\). Let \(P^0\) generate physical time translations. Taking \(a=(t,\mathbf0)\) in Eq.~\eqref{eq:intertwine} and using \(J^*J=\one\), we obtain for every normalised packet
+\[
+      \langle J\psi,e^{itP^0}J\psi\rangle
+         =\sum_h\int e^{itE}|\psi_h(p)|^2\,\dd\mu(p).
+\]
+The two sides are the Fourier transforms of the measured and prescribed energy distributions. Equality for every \(t\) identifies the two laws, and varying all four components of \(a\) does the same for four-momentum. The Lorentz transformation law of a celestial primary alone leaves this identification undecided. If \(p\) labels a hard excitation to which we subsequently add radiation, the translation hypothesis requires justification.
+
+\emph{What else can fluctuate?} Write \(U(tf)=e^{itQ_f}\) for the unitary operator implementing the shift \(tf\), where \(Q_f\) is the self-adjoint charge. The supertranslations commute. As we justify in Sec.~\ref{sec:obstruction}, the outcome of a joint measurement of their charges is a distribution \(\ell\) on the sphere, the \emph{supermomentum}. This is a continuous linear functional of the smooth weight \(f\). Its value \(\ell(f)\) is the reading for \(Q_f\).
+
+The four readings for \(1,x,y,z\) give the energy and the three components of momentum. Hence we can condition the remaining readings on the measured momentum \(p\). To give both helicities equal weight at each momentum, take an equal mixture of two opposite-helicity packets with the same strictly positive probability density relative to \(\dd\mu(p)\). Thus a set of momenta has probability zero precisely when it has zero massless measure. All statements at fixed momentum are understood almost everywhere in this sense. We need no normalisable momentum eigenstate.
+
+Conditional on \(p=Eq(u_p)\), we have \(\ell(f_a)=a\cdot p\) for all \(a\) with probability one. How much freedom remains in \(\ell(f_\star)\)? The little group acts by unitary operators on the two helicities and preserves their equal mixture. In Sec.~\ref{sec:obstruction} we show how this implies invariance of the conditional law, taking account of the exceptional sets of momenta which can depend on the Lorentz transformation.
+
+\emph{Angular regularity.} By translating a bounded region of the stereographic plane sufficiently far, the null rotations confine its image on the sphere to an arbitrarily small patch about the particle ray. To use this observation we must know how a charge responds to the variation of the weight across the patch. For example, let \(m\) be a finite measure of energy flux, including the particle contribution, and \(\Delta\) a square-integrable memory. Suppose the outcome is
+\[
+ \ell(f)=\int_{S^2} f\,\dd m+
+          \int_{S^2}\Delta^{AB}\mathsf H_{AB}f\,\dd\Omega .
+\]
+The flux tests \(f\) itself, whilst the memory tests two angular derivatives. Writing \(\|m\|_{\rm TV}\) for the total variation and applying Cauchy--Schwarz to the second term gives
+\[
+     |\ell(f)|\le \|m\|_{\rm TV}\sup|f|+
+                       \|\Delta\|_2\|\mathsf H f\|_2 ,
+\]
+where \(\|\cdot\|_2\) is the \(L^2\) norm on the sphere. The Sobolev norm of \(H^2(S^2)\) controls the \(L^2\) norms of \(f\), its gradient and its full Hessian, and, by Sobolev embedding in two dimensions, also \(\sup|f|\).
+
+Our regularity hypothesis concerns the \emph{full} charge. In the equal mixture, conditional on almost every \(p\), almost every outcome \(\ell\) must admit a finite constant \(C_\ell\) such that
+\begin{equation}
+       |\ell(f)|\le C_\ell\|f\|_{H^2(S^2)}
+                      \quad\hbox{for all real smooth } f .
+       \label{eq:regular}
+\end{equation}
+Equivalently, \(\ell\in H^{-2}(S^2)\), the dual of \(H^2(S^2)\). A bound on the mean charge would give no such control of individual outcomes. We require no moment of \(C_\ell\) and no separate observable for the memory. Any further contribution to the charge must be included in checking both Eq.~\eqref{eq:regular} and the four translation components.
+
+Fix \(p=Eq(u_p)\). Suppose a probability law on \(H^{-2}(S^2)\) is invariant under the little group of \(p\) and gives \(\ell(f_a)=a\cdot p\) for all \(a\) with probability one. Must it then give
+\[
+                         \ell(f)=E f(u_p)
+\]
+for all smooth real \(f\) with probability one? If so, a measurement of the four-momentum would suffice to predict every supertranslation charge of the dressed graviton.
+
+\Needspace{10\baselineskip}
+\subsection{Supertranslations of a pair of gravitons}
+
+Restore the second beam. What must we keep fixed when we redirect it?
+
+For normalised ordinary packets \(\psi_1,\psi_2\) in disjoint caps the Bose state is
+\[
+       \frac{\psi_1\otimes\psi_2+\psi_2\otimes\psi_1}{\sqrt2}.
+\]
+The exchange terms vanish in scalar products, giving the product on the right of Eq.~\eqref{eq:gram}. Thus the ordinary subspace containing one graviton in each cap is isometric to the tensor product of the two packet spaces. The caps select the experimental packets without restricting the one-graviton Lorentz representation.
+
+Does this identification persist when we include the gravitational field? On each side of the collision let \(J_1,J_2\) prepare the gravitons separately and let \(J_{12}\) prepare the pair. We assume a fixed isometric embedding \(I\) of the tensor product of the two physical one-particle spaces into the scattering space. Write \(U_i(f)\) and \(U(f)\) for the supertranslation operators on the individual and combined spaces, respectively. Our two requirements are
+\begin{equation}
+      J_{12}=I(J_1\otimes J_2),\qquad
+      U(f)I=I\bigl(U_1(f)\otimes U_2(f)\bigr).
+      \label{eq:ind}
+\end{equation}
+The first equality permits us to vary \(J_2\psi_2\) whilst keeping \(J_1\psi_1\) and \(I\) fixed. The second, required for every \(f\), says that supertranslations act separately on the two factors. Even if all scalar products factorise as in Eq.~\eqref{eq:gram}, the symmetry might still act on a field shared by the two beams.
+
+What does the second equality predict for the interference experiment of Sec.~\ref{sec:primaries}? Put \(\Psi_i=J_i\psi_i\) and \(\Psi=I(\Psi_1\otimes\Psi_2)\). Apply the supertranslation \(tf\) to the ket alone. By Eq.~\eqref{eq:ind} and \(I^*I=\one\),
+\[
+ \langle\Psi,U(tf)\Psi\rangle
+   =\prod_{i=1}^2\langle\Psi_i,U_i(tf)\Psi_i\rangle .
+\]
+At \(t=0\) we recover only the squared norm of the product. As a function of \(t\), the left-hand side is the characteristic function of the full charge \(Q_f\). The right-hand side is the characteristic function of the sum of two independent readings, one from each of the individual preparations. By uniqueness of the Fourier transform the two laws coincide.
+
+We have neither prescribed the readings nor required \(U_i(tf)\) to preserve the range of \(J_i\). Equation~\eqref{eq:ind} applies by linearity and continuity to superpositions of product packets, whose momenta may be entangled. The expectation in such a state need no longer factorise.
+
+\emph{The exclusive amplitude.} Prepare the incident and prescribed final pairs in separate experiments. What can we learn about deflection by measuring the full quadrupole charge in each state without allowing the particles to scatter?
+
+Write \(J_-,J_+\) for the incident and final pair preparations and \(U_-,U_+\) for the full supertranslation actions. We assume a bounded scattering operator \(S\) from the incident to the final space and impose charge conservation in the form
+\begin{equation}
+                      S U_-(f)=U_+(f) S
+                           \quad\hbox{for every } f .
+                      \label{eq:cons}
+\end{equation}
+Fix a normalised incident packet \(u\). As the normalised final packet \(v\) varies, the vectors \(J_+v\) span the closed range of the isometry \(J_+\). The orthogonal projection onto that range is \(J_+J_+^*\). Thus \(J_+^*SJ_-u\) expresses the projection of \(SJ_-u\) in ordinary packet variables. Writing \(s=J_+^*SJ_-\) for this compression of \(S\), we obtain the exclusive amplitude
+\begin{equation}
+          \mathcal A(v,u)=\langle J_+v,SJ_-u\rangle
+                        =\langle v,su\rangle .
+          \label{eq:exclusive}
+\end{equation}
+The choice of \(J_+\) specifies the accompanying field as well as the outgoing gravitons. Even a unitary scattering operator \(S\) can carry part of the incident state into other channels orthogonal to the range of \(J_+\). In that case \(s\) cannot be unitary.
+
+Suppose there is a Borel set \(B\) of quadrupole readings with probability one in the incident preparation and zero in the prescribed final one. Denote by \(P_\pm(B)\) the respective spectral projections of the full quadrupole charge. Then
+\[
+        P_-(B)J_-u=J_-u,\qquad P_+(B)J_+v=0 .
+\]
+Take the matrix element of Eq.~\eqref{eq:cons} for \(tf_\star\) between arbitrary incident and final vectors \(\alpha,\beta\). By the spectral theorem the finite complex measures
+\[
+ \begin{aligned}
+  B&\mapsto\langle S^*\beta,P_-(B)\alpha\rangle ,\\
+  B&\mapsto\langle\beta,P_+(B)S\alpha\rangle
+ \end{aligned}
+\]
+have equal Fourier transforms for every real \(t\). Boundedness of \(S\) allows us to use all \(\alpha,\beta\). Uniqueness of the Fourier transform therefore gives \(SP_-(B)=P_+(B)S\). For the set of readings just specified,
+\[
+ \begin{aligned}
+ \mathcal A(v,u)&=\langle J_+v,S P_-(B)J_-u\rangle\\
+                &=\langle P_+(B)J_+v,SJ_-u\rangle=0 .
+ \end{aligned}
+\]
+The scattered state and the prescribed final state lie in orthogonal spectral subspaces, however many other channels are open.
+
+Take \(B=(0,\infty)\). For any positive energies the particle contributions alone separate the states, since \(f_\star\) is positive throughout the incident caps and negative throughout the final ones.
+
+In the frame \(\mathrm R\) we could keep the memory assigned to the first graviton fixed on redirecting the second beam. The prescription failed because in \(\mathrm R'\) it gave a different physical charge for that graviton. A quantum preparation need assign no definite memory.
+
+For a non-zero exclusive amplitude the laws of the \emph{full} quadrupole charge must have a common part, i.e.\ no Borel set \(B\) may separate them as above. Even identical laws would leave the amplitude undetermined (Sec.~\ref{sec:joint}). If the full charge of each graviton at given momentum is \(E f_\star(u_p)\) with certainty, the separate action~\eqref{eq:ind} adds these contributions. The opposite signs would then force the exclusive amplitude to vanish.
+
+\Needspace{16\baselineskip}
+
+\section{The supertranslation obstruction}\label{sec:obstruction}
+
+Could fluctuations of the gravitational field supply the missing quadrupole charge? Let us withdraw the second beam and prepare just the graviton travelling approximately along the positive \(z\)-axis. Measure the total four-momentum of the graviton and its field, together with the supertranslation charge \(Q_f\) for a smooth real weight \(f\). Once we know the momentum, can the reading of \(Q_f\) still fluctuate?
+
+Consider first a measurement well away from the beam. In the frame \(\mathrm R\) take \(f\) non-negative, not identically zero and supported in a small cap about the positive \(x\)-axis. The particle contributes nothing. Yet the memory assigned in Sec.~\ref{sec:prepare} gives a positive reading. For the central momentum \(p=E(1,0,0,1)\) the density~\eqref{eq:L} at the centre of the cap is \(E/(4\pi)\). It remains positive throughout the cap for a sufficiently narrow beam.
+
+This very measurement detects the failure of covariance. Keep the preparation, the origin and the physical supertranslation fixed. Let the longitudinal boost \(g\) of Eq.~\eqref{eq:boost} take momentum components in \(\mathrm R\) to those in \(\mathrm R'\). For sufficiently small positive rapidity the transformed weight \(gf\) is still non-negative and supported where \(3z'^2-1<0\). Integrating the discrepancy in Eq.~\eqref{eq:boost} against \(gf\) thus gives a non-zero result already to first order. If we require only the \emph{probability law} to transform covariantly, could we sometimes obtain a non-zero charge in the cap?
+
+Even if every reading away from the particle ray vanishes, a second question remains. At the north pole the quadrupole \(f_\star\) agrees in value and first derivatives with the time translation of weight one. Yet
+\[
+                       f_\star-1=-2x^2-y^2 .
+\]
+The second derivatives along the \(x\) and \(y\) directions at the pole are unequal. The difference thus has a non-zero trace-free Hessian, precisely what the memory tests in Eq.~\eqref{eq:balance}. Could a distribution supported on the particle ray distinguish these two weights?
+
+Given the measured momentum \(p=Eq(n)\), subtract the particle contribution \(E\delta_n\) from the measured supermomentum \(\ell\). Can the remaining distribution on the sphere be non-zero with positive probability? If it vanishes almost surely, separate action of the supertranslations on two gravitons identifies the full charge of the pair with its particle contribution \(\mu_X(f)\) in Eq.~\eqref{eq:flux}.
+
+To state the scattering consequence, consider an event concerning the angular energy measure \(\mu_X\) of the pair \(X=(p_1,p_2)\), for instance that the energy in a given cap exceeds a prescribed value. In general, let \(\mathcal B\) be a Borel set in the space of finite positive measures on the sphere equipped with the weak topology. The projections \(\Pi_-(\mathcal B)\) and \(\Pi_+(\mathcal B)\) for the event \(\mu_X\in\mathcal B\) multiply the incident and final packets, respectively, by \(\one_{\mathcal B}(\mu_X)\). Can a transition occur if the event is certain in one packet and impossible in the other?
+
+\Needspace{10\baselineskip}
+\begin{theorem}\label{th:main}
+Let \(J\) be a linear isometry from the ordinary one-graviton space \(\mathfrak h\) into a separable Hilbert space carrying a strongly continuous unitary representation of the BMS group of Sec.~\ref{sec:prepare}. Suppose \(J\) intertwines the Poincar\'e transformations as in Eq.~\eqref{eq:intertwine} and the full charge satisfies the angular regularity hypothesis~\eqref{eq:regular} in the equal mixture of helicities. For \(\dd\mu\)-almost every \(p=Eq(n)\) and every polarisation, the conditional law assigns probability one to the event
+\[
+              \ell(f)=E f(n)\quad\text{for all }f\in C^\infty(S^2,\RR).
+\]
+
+Suppose these hypotheses hold for each graviton, the incident and final pair preparations obey Eq.~\eqref{eq:ind} and the bounded scattering operator \(S\) obeys Eq.~\eqref{eq:cons}. Then the compression \(s=J_+^*SJ_-\) of Eq.~\eqref{eq:exclusive} satisfies
+\[
+          \Pi_+(\mathcal B)s=s\Pi_-(\mathcal B)
+                     \quad\text{for every such }\mathcal B .
+\]
+In particular, the exclusive amplitude vanishes for all packets supported in the four sufficiently small caps of the right-angle collision of Sec.~\ref{sec:intro}.
+\end{theorem}
+
+\begin{proof}
+We first solve the problem posed in Sec.~\ref{sec:prepare} for \emph{any} probability law \(\nu_0\) on \(H^{-2}(S^2)\) invariant under the little group of a reference momentum \(p_0=E_0q(n_0)\) and giving \(\ell(f_a)=a\cdot p_0\) for all translations with probability one. A null rotation fixes \(p_0\) but can confine the weight of our first measurement to an arbitrarily small patch of the sky. We shall see that the reading tends to zero whilst its probability law remains unchanged.
+
+We must then show that the preparation of wave packets gives precisely such a law. There is a difficulty here. The probability of measuring \(p_0\) itself is zero in every packet.
+
+\emph{Measurements away from the ray.} Choose the axes of \(\mathrm R\) so that \(n_0\) is the north pole. Stereographic projection from \(n_0\) gives plane coordinates
+\[
+                    w=\frac{(n_x,n_y)}{1-n_z}
+\]
+with inverse \(n(w)\). A smooth weight vanishing near \(n_0\) has compact support in this plane. How does a null rotation change the support and the magnitude of the weight?
+
+For a four-vector \(k\) put \(k^\pm=k^0\pm k^3\) and \(k_\perp=(k^1,k^2)\). Let the null rotation \(g\) with parameter \(b\in\RR^2\) take components in \(\mathrm R\) to those in \(\mathrm R'\). It leaves \(k^-\) unchanged and takes
+\[
+ \begin{aligned}
+  k_\perp&\longmapsto k_\perp+b k^-,\\
+  k^+&\longmapsto k^++2b\cdot k_\perp+|b|^2 k^- .
+ \end{aligned}
+\]
+This transformation preserves \(k^+k^--|k_\perp|^2\) and fixes \(p_0\). For a future null vector off the ray we have \(w=k_\perp/k^-\) and \(k^0=k^-(1+|w|^2)/2\). Hence \(w'=w+b\) and the energy factor in Eq.~\eqref{eq:action} is
+\[
+                    d_g(n(w))=\frac{1+|w+b|^2}{1+|w|^2}.
+\]
+For a smooth weight \(\varphi_0\) vanishing near \(n_0\), define \(\phi(w)=(1+|w|^2)\varphi_0(n(w))\). Division of \(\varphi_0\) by \(d_g\) now gives \(\phi(w)/(1+|w'|^2)\). Dropping the prime, the transformed weight \(\varphi_b=g\varphi_0\) is
+\begin{equation}
+          \varphi_b(n(w))=\frac{\phi(w-b)}{1+|w|^2},
+          \qquad \phi\in C_c^\infty(\RR^2,\RR).
+          \label{eq:probe}
+\end{equation}
+Keep the preparation and origin fixed. For the same physical supertranslation and the same outcome in the two frames, \((g\ell)(\varphi_b)=\ell(\varphi_0)\). Now \(g\ell\) and \(\ell\) have the same law under \(\nu_0\). We may therefore compare \emph{different} measurements in \(\mathrm R\). The readings \(\ell(\varphi_b)\) and \(\ell(\varphi_0)\) have the same law for every \(b\). We have assumed no invariance of individual outcomes.
+
+Let \(R=|b|\) tend to infinity. The translated support has bounded plane diameter and lies at \(|w|=R+O(1)\). By the round metric \(4|\dd w|^2/(1+|w|^2)^2\) its angular diameter is \(O(R^{-2})\) and its area \(O(R^{-4})\). Since \(\sup|\varphi_b|=O(R^{-2})\), any fixed finite flux measure gives a reading tending to zero. Memory, however, tests two angular derivatives. How large can they become?
+
+In the regular chart \(y=w/|w|^2\) about \(n_0\) the prefactor in Eq.~\eqref{eq:probe} is \(|y|^2/(1+|y|^2)\). Its first and second derivatives are \(O(R^{-1})\) and \(O(1)\), whilst those of \(w=y/|y|^2\) are \(O(R^2)\) and \(O(R^3)\). Thus the gradient of the weight is \(O(1)\). In the Hessian the largest term comes from differentiating \(\phi\) twice, giving two factors of order \(R^2\) multiplied by the prefactor of order \(R^{-2}\). The covariant Hessian is therefore \(O(R^2)\). Multiplying these bounds by the square root of the area gives
+\begin{equation}
+             \|\varphi_b\|_2=O(R^{-4}),\qquad
+             \|\varphi_b\|_{H^2}=O(1).
+             \label{eq:weak}
+\end{equation}
+The \(H^2\) norm need not tend to zero. But we are asking how a \emph{fixed} \(\ell\in H^{-2}\) responds to these weights. Approximate \(\ell\) in the dual norm by a smooth density \(h\), for instance by truncating its spherical harmonic expansion. Then
+\[
+ |\ell(\varphi_b)|\le
+       \|\ell-h\|_{H^{-2}}\|\varphi_b\|_{H^2}
+            +\|h\|_2\|\varphi_b\|_2 .
+\]
+The first term can be made arbitrarily small uniformly for large \(R\). For the chosen \(h\) the second tends to zero. Thus \(\varphi_b\) tends weakly to zero in \(H^2\).
+
+Along any sequence with \(|b|\to\infty\) the readings therefore tend to zero almost surely. Since their law is unchanged, bounded convergence applied to the indicator of a reading of magnitude greater than \(\delta>0\) gives
+\[
+ \nu_0\{|\ell(\varphi_0)|>\delta\}
+     =\lim_{|b|\to\infty}\nu_0\{|\ell(\varphi_b)|>\delta\}=0 .
+\]
+We have required no moment of the charge.
+
+Exhaust the plane by closed discs. Amongst the tests supported in each disc choose a countable family dense in the smooth topology. With probability one all the corresponding readings vanish simultaneously. Continuity then gives zero for every smooth weight vanishing near \(n_0\). Thus almost every \(\ell\) is supported at \(n_0\).
+
+\emph{What can the charge measure on the ray?} For the quadrupole we need only compare \(f_\star\) with the constant one. For an arbitrary smooth \(f\) choose a translation weight \(f_a\) agreeing with \(f\) in value and first derivatives at \(n_0\). For instance, regard the spherical gradient \(Df(n_0)\) as a vector tangent to the unit sphere in \(\RR^3\) and take
+\[
+                       a=(f(n_0),-Df(n_0)).
+\]
+Then \(f_a(n)=a\cdot q(n)=f(n_0)+Df(n_0)\cdot n\), with the Euclidean scalar product in the last term. We use derivatives of smooth weights here without assuming that evaluation of a derivative is continuous in \(H^2\).
+
+At angular distance \(\theta\) from \(n_0\) the remainder \(r=f-f_a\) satisfies
+\[
+        r=O(\theta^2),\qquad |Dr|=O(\theta),\qquad
+                      |D_A D_B r|=O(1).
+\]
+Since \(\ell\) is supported at \(n_0\), we may replace \(r\) by \(\chi_\epsilon r\), where the smooth cut-off \(\chi_\epsilon\) equals one for \(\theta\le\epsilon\) and zero for \(\theta\ge2\epsilon\). Rescaling a fixed profile gives first and second derivatives of the cut-off of orders \(\epsilon^{-1}\) and \(\epsilon^{-2}\). In the product Hessian these multiply \(Dr\) and \(r\), respectively. The product and its first two derivatives are thus bounded on an area \(O(\epsilon^2)\). Consequently
+\[
+     |\ell(r)|=|\ell(\chi_\epsilon r)|
+          \le\|\ell\|_{H^{-2}}\|\chi_\epsilon r\|_{H^2}
+          =O(\epsilon).
+\]
+Letting \(\epsilon\) tend to zero gives, on the same set of probability one for all smooth real \(f\),
+\[
+              \ell(f)=\ell(f_a)=a\cdot p_0=E_0 f(n_0).
+\]
+In particular, the quadrupole and the energy must give the same reading at this pole. The only possible law \(\nu_0\) assigns probability one to \(E_0\delta_{n_0}\).
+
+\emph{From wave packets to a law at fixed momentum.} Why should the preceding argument apply to the state \(J\psi\)? We need a joint probability law for the readings, a means of conditioning it on four-momentum and, finally, invariance under the little group. The difficulty is to deduce this invariance from Lorentz covariance at almost every momentum.
+
+For a normalised physical vector \(\Psi\), strong continuity makes \(f\mapsto\langle\Psi,U(f)\Psi\rangle\) continuous in the smooth topology. This function is of positive type by the group law. Since \(C^\infty(S^2,\RR)\) is a real nuclear space, the Bochner--Minlos theorem~\cite{Minlos} gives a probability measure \(\nu_\Psi\) on real distributions such that
+\[
+       \langle\Psi,U(f)\Psi\rangle
+              =\int e^{i\ell(f)}\,\dd\nu_\Psi(\ell).
+\]
+Taking \(f=\sum_j t_j f_j\) gives the characteristic function of the joint readings for any finite collection of weights. In real spherical harmonic coordinates the distributions form the countable union of the spaces \(H^{-m}\), \(m=0,1,\ldots\), each specified by convergence of a weighted sum of squares. Thus the outcome space is standard Borel, with its Borel sets generated by the readings.
+
+To compare different packets we need the spectral projections of the same measurement. On the cyclic subspace generated by \(\Psi\) identify \(U(f)\Psi\) with \(e^{i\ell(f)}\) in \(L^2(\nu_\Psi)\). The scalar products agree. If \(h\in L^2(\nu_\Psi)\) is orthogonal to all these exponentials, the finite complex measure \(\bar h\,\dd\nu_\Psi\) has zero Fourier transform on every finite collection of readings. It therefore vanishes on all cylinder sets and hence on all Borel sets. Thus \(h=0\) almost everywhere. The exponentials are total and \(U(f)\) acts by multiplication by \(e^{i\ell(f)}\). Taking an orthogonal sum of cyclic subspaces gives the joint spectral measure \(\mathsf E\), with \(\mathsf E(B)\) selecting the outcomes \(\ell\in B\).
+
+For a normalised one-graviton packet \(\psi\) the probability of a Borel event \(B\) is
+\[
+       \|\mathsf E(B)J\psi\|^2
+           =\langle\psi,J^*\mathsf E(B)J\psi\rangle .
+\]
+The projection \(\mathsf E(B)\) commutes with physical translations. By Eq.~\eqref{eq:intertwine} its compression to the packet space commutes with every phase \(e^{ia\cdot p}\) and hence, by the spectral theorem, with every bounded measurable multiplier in \(p\). The compression can mix the helicities at a given momentum. It cannot mix different momenta.
+
+To see this explicitly, take a strictly positive normalised \(w\in L^2(\Cplus,\dd\mu)\). Each helicity entry \(T\) of the compression satisfies \(T(bw)=b\,Tw\) for every bounded measurable \(b\). Taking indicators gives \(|Tw/w|\le\|T\|\) almost everywhere. Since functions of the form \(bw\) are dense, \(T\) is multiplication by \(Tw/w\). Thus \(J^*\mathsf E(B)J\) acts by a \(2\times2\) matrix \(F_p(B)\). Testing on momentum sets of finite measure with a countable dense family of constant polarisations shows that \(0\le F_p(B)\le\one\) almost everywhere. Is \(F_p(B)\) a projection? We do not yet know whether \(\mathsf E(B)\) preserves the range of \(J\).
+
+Take the equal mixture of helicities with common momentum density \(\rho=|w|^2\) relative to \(\dd\mu\). Since the four translation readings determine \(p\) and our outcome space is standard Borel, we may disintegrate the joint law with respect to \(p\). Write \(\nu_p\) for the conditional law of \(\ell\). For every Borel set \(A\) of momenta we can compute the probability of \(p\in A\) and \(\ell\in B\) either by conditioning or by averaging over helicities. Passing the momentum projection through \(J\) gives
+\[
+ \int_A \nu_p(B)\,\rho(p)\,\dd\mu(p)
+       =\int_A \tfrac12\tr F_p(B)\,\rho(p)\,\dd\mu(p).
+\]
+Since \(A\) is arbitrary and \(\rho>0\), the normalised trace gives \(\nu_p(B)\) almost everywhere for each \(B\), independently of \(\rho\). Disintegration gives a single probability kernel for all events. Conditional on almost every \(p\), the four translation readings imply \(\ell(f_a)=a\cdot p\) for every \(a\) with probability one.
+
+\emph{Which law is invariant?} Keep the preparation, the origin and the physical supertranslation fixed. For the Lorentz transformation \(g\) from \(\mathrm R\) to \(\mathrm R'\), the components \(p,f,\ell\) become \(gp,gf,g\ell\) as in Eq.~\eqref{eq:action}. Write \(gB\) for the transformed event. Since conjugation by \(U_{\rm phys}(g)\) takes \(U(f)\) to \(U(gf)\), uniqueness of the joint spectral measure gives
+\[
+              U_{\rm phys}(g)\mathsf E(B)U_{\rm phys}(g)^*
+                    =\mathsf E(gB).
+\]
+Let \(C(g,p)\) be the unitary Wigner matrix taking the helicity components at \(p\) to those at \(gp\). Compression by \(J\) and Eq.~\eqref{eq:intertwine} give, for almost every \(p\),
+\[
+                  F_{gp}(gB)=C(g,p)F_p(B)C(g,p)^* .
+\]
+Taking traces eliminates the Wigner matrices. It suffices to use a countable family of cylinder sets determining the law, so for each fixed \(g\)
+\[
+                   \nu_{gp}=g_*\nu_p
+                    \quad\text{for almost every }p ,
+\]
+where \(g_*\nu_p\) is the law of \(g\ell\) when \(\ell\) has law \(\nu_p\). We need no Lorentz invariance of the packet density.
+
+Why can we not simply put \(gp=p\)? The fixed momenta of a non-trivial null rotation lie on a single ray. The exceptional set in the last equality could contain that entire ray.
+
+Instead of evaluating the conditional law at \(p_0\), bring the law at a generic momentum \(gp_0\) back to \(p_0\). Choosing a measurable version of the kernel, put
+\[
+                         L(g)=(g^{-1})_*\nu_{gp_0}.
+\]
+This law depends measurably on \(g\), since each evaluation \((g^{-1}\ell)(f)=\ell(gf)\) is measurable in \(\ell\) and continuous in \(g\), hence jointly measurable. Countably many evaluations suffice to determine the law.
+
+A Borel set of momenta is null for \(\dd\mu\) precisely when its inverse image under \(g\mapsto gp_0\) has Haar measure zero. In smooth local product coordinates this projection forgets the little group coordinate, and both measures have smooth positive densities in their respective coordinates. Thus for each fixed Lorentz transformation \(k\), covariance gives
+\[
+       L(kg)=(g^{-1})_*(k^{-1})_*\nu_{kgp_0}=L(g)
+                        \quad\text{for almost every }g .
+\]
+Fubini's theorem gives this equality for almost every pair \((k,g)\). The change of variables \((k,g)\mapsto(g',g)=(kg,g)\) preserves the Haar measure class. Hence \(L(g')=L(g)\) for almost every pair. Fixing one generic \(g\) now gives a single law \(\nu_0\) with \(L(g')=\nu_0\) almost everywhere.
+
+For any \(h\) fixing \(p_0\) we have \(ghp_0=gp_0\). Bringing the law at this same momentum back to \(p_0\) in the two ways gives
+\[
+                         L(gh)=(h^{-1})_*L(g).
+\]
+Right translation by \(h\) preserves Haar null sets. For each fixed \(h\), both \(L(g)\) and \(L(gh)\) therefore equal \(\nu_0\) for almost every \(g\). It follows that \((h^{-1})_*\nu_0=\nu_0\) for \emph{every} \(h\) in the little group. The exceptional set may depend on \(h\). The law \(\nu_0\) is the same throughout.
+
+For almost every \(g\) the translation readings give, with \(\nu_{gp_0}\)-probability one,
+\[
+       (g^{-1}\ell)(f_a)=\ell(f_{ga})=(ga)\cdot(gp_0)=a\cdot p_0 .
+\]
+For fixed \(g\) the smooth weighted change of coordinates in Eq.~\eqref{eq:action} acts boundedly on \(H^2(S^2)\). Its dual preserves \(H^{-2}(S^2)\), so Eq.~\eqref{eq:regular} gives the required regularity of \(\nu_0\). Our argument with the shrinking weights now applies. Transporting the sole possible outcome \(E_0\delta_{n_0}\) to \(p=gp_0=Eq(n)\) gives \(E\delta_n\) by Eq.~\eqref{eq:action}. Thus \(\nu_p\) assigns probability one to this outcome for almost every \(p\).
+
+\emph{Could the helicity average conceal a fluctuation?} Read \(p\) from the translation components of \(\ell\) and take for \(B\) the single event
+\[
+                 p=Eq(n)\in\Cplus,\qquad \ell\ne E\delta_n .
+\]
+This event is Borel since equality of distributions can be tested on a countable dense family. The positive matrix \(F_p(B)\) has trace \(2\nu_p(B)=0\) almost everywhere and hence vanishes. Thus \(\|\mathsf E(B)J\psi\|^2=0\) for every packet, even if its polarisation varies with momentum.
+
+Equation~\eqref{eq:intertwine} puts the measured momentum on \(\Cplus\) with certainty. On every \(J\psi\) we can therefore replace the spectral multiplier \(e^{it\ell(f)}\) by \(e^{itE f(n)}\). The latter is a bounded function of the four translation generators. Passing this function through \(J\) gives, for every real \(t\),
+\begin{equation}
+             U(tf)J\psi=J\bigl(e^{itE f(n)}\psi\bigr).
+             \label{eq:phase}
+\end{equation}
+Every supertranslation preserves the range of \(J\). We had required this only of the Poincar\'e subgroup.
+
+\emph{The two beams.} Only now do we use independent preparation. By Eq.~\eqref{eq:ind} the phases of Eq.~\eqref{eq:phase} multiply. Their product at \(X=(p_1,p_2)\) is \(e^{it\mu_X(f)}\). Denote multiplication by this phase on the incident and final packet spaces by \(M_-(t,f)\) and \(M_+(t,f)\), respectively. Then
+\[
+                      U_\pm(tf)J_\pm=J_\pm M_\pm(t,f)
+\]
+first on product packets and hence on their closed linear span, including packets with correlated momenta. Taking the adjoint of the outgoing equality at \(-t\) and using conservation~\eqref{eq:cons} gives
+\[
+ \begin{aligned}
+ M_+(t,f)s&=J_+^*U_+(tf)SJ_-\\
+           &=J_+^*S U_-(tf)J_-=sM_-(t,f).
+ \end{aligned}
+\]
+By uniqueness of the Fourier transform, as in Sec.~\ref{sec:prepare}, \(s\) intertwines the spectral projections of \(\mu_X(f)\). This already settles the collision. Take \(f=f_\star\) and let \(\mathcal B\) be the event \(\mu_X(f_\star)>0\). For all positive energies this event is certain in the incident caps and impossible in the final ones. Thus \(\Pi_-(\mathcal B)u=u\) and \(\Pi_+(\mathcal B)v=0\), whence
+\[
+       \mathcal A(v,u)=\langle v,su\rangle
+                   =\langle\Pi_+(\mathcal B)v,su\rangle=0 .
+\]
+
+Why does the result extend to the entire angular energy measure? The intertwining relation holds for finite products of the projections just obtained. Choose a countable family of smooth weights, including the constant one, uniformly dense in the continuous real functions on the sphere. Convergence of their integrals implies convergence of the total masses, which are therefore bounded. Uniform approximation then gives convergence against every continuous weight. These integrals thus generate the weak topology on finite positive measures and its Borel sets. By the monotone class theorem \(\Pi_+(\mathcal B)s=s\Pi_-(\mathcal B)\) for every such event.
+\end{proof}
+
+Return to the single beam along the positive \(z\)-axis. In the cap about the positive \(x\)-axis the full charge gives zero with certainty. The positive reading predicted by Eq.~\eqref{eq:L} cannot occur even as a fluctuation. The quadrupole reading can vary from trial to trial, but the measured momentum determines it completely. For the pair the full quadrupole charge is therefore positive with certainty in the incident state and negative with certainty in the prescribed final state, however many other channels are open.
+
+If the particle energy in a cap exceeds a prescribed value with certainty in \(u\), then \(su\) vanishes almost everywhere on the set of final configurations at or below that threshold. We can use any Borel region of the sky. Evaluation of a measure on an open set is Borel by approximation of its indicator from below by continuous functions, and the monotone class theorem extends this to all Borel sets. \emph{In the exclusive channel the particle energy in every angular region is conserved.}
+
+What became of the memory which could balance the collision? We imposed no equality of the incident and final memories. If square-integrable memory alone accounts for \(\ell-E\delta_n\), the one-graviton result gives, for almost every outcome,
+\[
+           \int_{S^2}\Delta^{AB}\mathsf H_{AB}f\,\dd\Omega=0
+                       \quad\text{for every smooth real }f .
+\]
+Only the projection of \(\Delta\) onto the closed span of the trace-free Hessians must vanish. The orthogonal component is invisible to these charges. In the presence of further contributions the theorem constrains their sum with the memory term.
+
+Conditioning on \(p\) gives no normalisable state of sharp momentum. In general a packet contains a range of values of \(E f(n)\) and hence of \(Q_f\). Prabhu, Satishchandran and Wald~\cite[Sec.~6.3]{PSW} show that, under their Hadamard and decay assumptions, an eigenstate of a supertranslation charge for a smooth weight with support equal to the whole sphere must be the vacuum. Our conditional law supplies no such eigenstate.
+
+\subsection{Comparison with the Einstein tree amplitude}\label{sec:tree}
+
+Suppose the celestial four-point correlator, smeared with the wave packets of Sec.~\ref{sec:primaries}, gives the exclusive matrix element~\eqref{eq:exclusive}. If Theorem~\ref{th:main} applies for each choice of disjoint beams on either side, where can this distribution have support?
+
+Let \(z_1,z_2\) denote distinct incident points and \(z_3,z_4\) the outgoing ones, with the antipodal identification of Sec.~\ref{sec:prepare}. If one outgoing ray differs from both incident rays, choose a smooth non-negative weight equal to one near that ray and zero near both incident rays. Its integral against the particle energy measure is strictly positive in the final pair and zero in the incident pair. If an incident ray is absent from the outgoing pair, interchange the rôles of the two pairs.
+
+The same weight separates the two measures throughout sufficiently small \emph{open neighbourhoods} of the four points, whatever the positive energies. Every matrix element between packets supported there vanishes. It suffices to test distinct outgoing directions. For fixed \(u\) the outgoing wave function \(su\) is square-integrable, so the set of coincident outgoing directions, of product measure zero, cannot carry an additional contribution.
+
+The Mellin transform~\eqref{eq:mellin} acts on the energies alone. Thus, for distinct incident points, the only possible angular support of this celestial correlator is
+\begin{equation}
+          (z_3,z_4)=(z_1,z_2)\quad\hbox{or}\quad
+          (z_3,z_4)=(z_2,z_1).
+          \label{eq:support}
+\end{equation}
+Before the transform the equality of the two angular energy measures fixes the energy on each ray as well.
+
+The cross-ratio
+\[
+        \xi=\frac{(z_1-z_3)(z_2-z_4)}{(z_1-z_2)(z_3-z_4)}
+\]
+equals \(0\) and \(1\) in the direct and exchanged configurations, respectively. At the centre of our caps the points are \(0,\infty,1,-1\) in that order, giving \(\xi=1/2\). Small enough caps exclude both allowed values. Does Einstein gravity give a non-zero tree coefficient for \emph{packets in these very caps}?
+
+Take all four physical helicities to be \(+2\). The incoming and outgoing polarisation tensors for the same physical helicity are complex conjugates. On crossing an incident leg to the outgoing side, \((p,+2)\) is therefore represented by \((-p,-2)\). The all-outgoing labels \(--++\) describe the process \(++\to++\) without a physical reversal of helicity.
+
+Form the Mandelstam invariants from the future-directed momenta, \(\mathsf s=(p_1+p_2)^2\), \(\mathsf t=(p_1-p_3)^2\) and \(\mathsf u=(p_1-p_4)^2\). At the central momenta \(\mathsf s=4E^2\) and \(\mathsf t=\mathsf u=-2E^2\). With the four-momentum delta function removed, the Einstein tree amplitude has modulus~\cite{DT}
+\begin{equation}
+       |\mathcal M_{\rm tree}(++\to++)|
+       =8\pi G\,\frac{\mathsf s^3}{|\mathsf t\mathsf u|}
+       =128\pi G E^2
+       \label{eq:tree}
+\end{equation}
+at right angles.
+
+Does this coefficient survive smearing? To integrate the momentum delta function, consider the map on the product of the four punctured light cones
+\[
+                    (p_i)\longmapsto p_1+p_2-p_3-p_4 .
+\]
+At the central momenta the incident tangent hyperplanes have independent normals \(p_1,p_2\) and hence span four-momentum space. The differential thus has rank four. Using the four components of the mismatch as local coordinates and integrating them out leaves a smooth positive density on the eight-dimensional collision manifold.
+
+In smooth local helicity frames the stripped amplitude is continuous. By Eq.~\eqref{eq:tree} a constant phase on one incident packet makes the real part of the integrand positive near the collision wherever all four envelopes are positive. Choose smooth non-negative envelopes, each positive at its central momentum, with product support in this neighbourhood. The integral has strictly positive real part. After normalisation the smeared tree amplitude is \(G c(v,u)\) with \(c(v,u)\ne0\).
+
+Hold these ordinary packets fixed. If Theorem~\ref{th:main} applies for every sufficiently small \(G>0\), the exclusive amplitude vanishes throughout this interval, even if the preparations depend on \(G\). \emph{The celestial correlator of independently prepared gravitons cannot represent this exclusive transition and reproduce the Einstein coefficient for deflection.}
+
+In particular, identifying the matrix element with the hard amplitude in Eq.~\eqref{eq:APRS} fails if we require
+\[
+                    \mathcal A(v,u)=G c(v,u)+o(G)
+\]
+\emph{after} removal of the infrared regulator. Why insist on this order? For an energy scale \(L>0\) and a cut-off \(0<\lambda<L\), consider the function
+\[
+                       Gc(v,u)(\lambda/L)^{G E^2}.
+\]
+At fixed \(\lambda\) the coefficient of \(G\) is \(c(v,u)\). Removing the cut-off first gives zero for every \(G>0\). This example leaves open whether the two operations commute in Einstein gravity. There is no contradiction within the perturbative calculation of the hard amplitude.
+
+\subsection{The rôle of angular regularity}
+
+Did we need the result for every weight? Take a smooth weight equal to \(+1\) near the incident caps and \(-1\) near the final caps. Every derivative of positive order of a point mass on any of the four rays annihilates this weight. Such terms could affect the quadrupole reading at the pole, yet the constant values on the caps would still separate the beams, as in Sec.~\ref{sec:applications}.
+
+Theorem~14 in Sec.~VIII of our companion paper~\cite{Mol} uses the one-graviton law to derive the obstruction for independent pairs from conservation of four-momentum and the five quadrupole components. Here the regularity~\eqref{eq:regular} supplied by finite flux and square-integrable memory allowed us to follow a single translated test and derive Eq.~\eqref{eq:phase} without assuming that supertranslations preserve the prepared family.
+
+Would the same proof work for charges in \(H^{-5/2}\)? The approximation by smooth densities would require a uniform \(H^{5/2}\) bound in Eq.~\eqref{eq:weak}. To see why this fails, take a non-zero \(\phi\) in Eq.~\eqref{eq:probe} and a point \(w_0\) at which its plane gradient \(\nabla\phi\) is non-zero. At \(w=w_0+b\) the round metric gives
+\[
+ |D\varphi_b|=\tfrac12\left|\nabla\phi(w_0)
+               -\frac{2w\,\phi(w_0)}{1+|w|^2}\right| .
+\]
+As \(|b|\to\infty\) this tends to \(\tfrac12|\nabla\phi(w_0)|>0\). A uniform \(H^{5/2}\) bound would give a subsequence converging in \(C^1\) by compact Sobolev embedding on the two-sphere. Its limit would be zero by Eq.~\eqref{eq:weak}, contradicting the gradient estimate. In Supplemental Sec.~SV\,A of Ref.~\cite{Mol} we estimate a family of translated tests together and obtain the same concentration of the law under the weaker hypothesis that \(\ell\in H^{-5/2}\) almost surely.
+
+The change of memory allowed by Eq.~\eqref{eq:balance} could account for deflection. Can four independent preparations supply it through quantum fluctuations? Under our hypotheses, no. Each momentum fixes the full charge. The exclusive amplitude vanishes, leaving open the probability of deflection when we sum over unobserved radiation.
+
+Must each celestial insertion prepare a physical state in isolation? If the two incident insertions act on a common gravitational field, what can we ask of their product without either of the assumptions~\eqref{eq:ind}?
+
+\Needspace{23\baselineskip}
+\section{Can a joint preparation evade the obstruction?}\label{sec:joint}
+
+Keep the four smearings of Sec.~\ref{sec:tree} for which the Einstein coefficient is non-zero. In Theorem~\ref{th:main} we determined the charge of each graviton in isolation and used Eq.~\eqref{eq:ind} to add the two charges. Suppose, however, that the two incident insertions act on a common gravitational field. We can still vary the second smearing whilst keeping the first fixed, but we may need \emph{both} smearings to specify the state of the field. There need be no operation which changes just the second dressed graviton.
+
+Can a measurement on the pair itself still exclude deflection? If the charges permit the transition, what can we infer about its amplitude?
+
+\subsection{The quadrupole charge in each preparation}\label{sec:quadrupole}
+
+Prepare the incident pair without allowing it to scatter. In a separate experiment prepare the state prescribed by the two outgoing insertions, again allowing the field to depend on both smearings. In the frame \(\mathrm R\) measure in each state the full charge for the quadrupole \(f_\star(n)=z^2-x^2\) of Eq.~\eqref{eq:quad}.
+
+At the central momenta the particles contribute \(2E\) in the first experiment and \(-2E\) in the second. Memory can supply the missing \(4E\). Would it suffice for the two \emph{mean} charges to agree? Suppose one preparation gave zero with certainty and the other gave \(E\) and \(-E\) with equal probabilities. Both means would vanish, yet no reading in one state could occur in the other.
+
+Denote the incident and prescribed final vectors by \(\Psi_-\) and \(\Psi_+\), respectively. The subscripts label the two sides of the collision. We require \(0<\|\Psi_\pm\|<\infty\) in the physical scalar products. Let the shifts \(tf_\star\) act on each side by a strongly continuous one-parameter group of unitary operators. Its self-adjoint generator \(Q_\pm\) includes all field contributions, in particular any radiative energy flux.
+
+To determine the probability law \(\Pr_\pm\) of the reading \(q\), apply the shift to the ket alone. By the spectral theorem the normalised overlap is the characteristic function
+\begin{equation}
+ \begin{aligned}
+ \chi_\pm(t)&=
+ \frac{\langle\Psi_\pm,e^{itQ_\pm}\Psi_\pm\rangle}
+      {\langle\Psi_\pm,\Psi_\pm\rangle}\\
+ &=\int_{\RR}e^{itq}\,\dd\Pr_\pm(q),\qquad t\in\RR .
+ \end{aligned}
+ \label{eq:characteristic}
+\end{equation}
+Varying \(t\) determines each law uniquely from scalar products on the \emph{same} side of the collision.
+
+Now let \(S\) be a bounded scattering operator conserving this charge, so that \(S e^{itQ_-}=e^{itQ_+}S\) for every real \(t\). As in Sec.~\ref{sec:prepare}, the spectral projections \(P_\pm(B)\) for any Borel set \(B\subset\RR\) satisfy \(SP_-(B)=P_+(B)S\). If \(\Pr_-(B)=1\) and \(\Pr_+(B)=0\), then \(P_-(B)\Psi_-=\Psi_-\) and \(P_+(B)\Psi_+=0\), whence
+\[
+ \langle\Psi_+,S\Psi_-\rangle
+   =\langle P_+(B)\Psi_+,S\Psi_-\rangle=0 .
+\]
+Laws separated by such a set are \emph{mutually singular}. A non-zero amplitude requires a common part, i.e.\ there must be no such \(B\).
+
+Even identical supports will not suffice. In each of two disjoint countable dense subsets of a closed interval assign mass \(2^{-j}\) to the \(j\)-th point, \(j\ge1\). Both laws have the whole interval as support, yet the first subset separates them. A test of the quadrupole alone could also miss a separation visible in the joint law of two conserved charges.
+
+\subsection{Do quadrupole supertranslations act separately on the two gravitons?}
+
+What would the two experiments give if the full charge were just the particle charge? We can calculate this prediction from the smearings alone, even if neither insertion by itself prepares a physical state.
+
+Write \(w_-=u\) and \(w_+=v\) for the normalised ordinary packets of Sec.~\ref{sec:tree}. As in Sec.~\ref{sec:prepare}, the disjoint caps allow us to use the tensor product of the two beam spaces. At \(X=(p_1,p_2)\), with \(p_i=E_i q(n_i)\), the particle charge is \(\mu_X(f_\star)=\sum_i E_i f_\star(n_i)\). On the respective packet space let \(V(t)\) multiply a packet \(w\) by the corresponding phase,
+\[
+                     (V(t)w)(X)=e^{it\mu_X(f_\star)}w(X).
+\]
+Compare the measured overlaps~\eqref{eq:characteristic} with the particle predictions. Could we have
+\[
+            \chi_\pm(t)=\langle w_\pm,V(t)w_\pm\rangle
+                       \quad\text{for all }t\in\RR
+\]
+on both sides? The average on the right uses the joint momentum law, including any correlations. For a product packet it factorises into two one-graviton averages.
+
+Since \(f_\star\) is positive throughout the incident caps and negative throughout the final ones, the particle laws are separated by \((0,\infty)\) at any positive energies. Agreement for every \(t\) would give the same separation for the full charges by uniqueness of the Fourier transform. Thus if a bounded scattering operator \(S\) conserves this charge and gives a non-zero amplitude, \emph{at least one of the two overlaps must differ from the particle prediction for some finite shift}. A discrepancy alone would not suffice. The field might alter the magnitude of the charge whilst preserving its sign.
+
+\emph{What would agreement on all packets imply?} Suppose now that we can prepare the gravitons separately by maps \(J_i\) satisfying the one-graviton hypotheses of Theorem~\ref{th:main}. On either side let \(J_{12}\) be a linear isometry preparing the pair, with normalised states \(\Psi_\pm=J_{12}w_\pm\) on the respective sides. We assume neither equality in Eq.~\eqref{eq:ind}.
+
+Denote the strongly continuous unitary representations of supertranslations on the pair and individual spaces by \(U_{12}\) and \(U_i\), respectively. Varying the smearings independently in the bra and ket gives the matrix elements of the compressions
+\[
+ C_{12}(f)=J_{12}^*U_{12}(f)J_{12},\qquad
+ C_i(f)=J_i^*U_i(f)J_i .
+\]
+At \(f=0\) isometry gives the identity operators. By Eq.~\eqref{eq:phase}, \(C_i(tf_\star)\) multiplies the packet by \(e^{itE_i f_\star(n_i)}\) without changing its angular support. On the tensor product of the two beam spaces we can therefore ask whether, for every real \(t\),
+\begin{equation}
+ C_{12}(tf_\star)
+   \ \stackrel{?}{=}\ C_1(tf_\star)\otimes C_2(tf_\star)
+   =V(t).
+ \label{eq:finitepair}
+\end{equation}
+
+By the polarisation identity, diagonal matrix elements on all packets determine the operator. Agreement on our two packets alone would not suffice.
+
+Suppose Eq.~\eqref{eq:finitepair} holds. Could the shift still carry part of \(J_{12}w\) out of the prepared family? The projection \(J_{12}J_{12}^*\) would discard that component, yet the component retained has the entire norm since \(V(t)\) is a unitary operator. Explicitly, for every \(w\), isometry and Eq.~\eqref{eq:finitepair} give
+\begin{equation}
+ \begin{aligned}
+ &\|U_{12}(tf_\star)J_{12}w-J_{12}V(t)w\|^2\\
+ &\qquad=2\|w\|^2-2\operatorname{Re}
+            \langle V(t)w,C_{12}(tf_\star)w\rangle=0 .
+ \end{aligned}
+ \label{eq:pairnorm}
+\end{equation}
+Thus \(U_{12}(tf_\star)J_{12}=J_{12}V(t)\) on the whole packet space. This argument tests only the quadrupole subgroup on the prepared pairs.
+
+\subsection{The sign of the charge and the exclusive amplitude}
+
+How often must the readings depart from the signs predicted by the particles if we are to recover the Einstein coefficient? We return to the two states of Sec.~\ref{sec:quadrupole}, dispensing with the preparation maps, independence and angular regularity.
+
+In each experiment ask whether the reading is \emph{strictly positive}. Count zero with the negative readings on both sides, since conservation permits a transition from zero to zero. Put \(\psi_\pm=\Psi_\pm/\|\Psi_\pm\|\) and let \(P_\pm=\one_{(0,\infty)}(Q_\pm)\) project onto positive charge. The probabilities of exceptions to the particle predictions are
+\[
+ \begin{aligned}
+ \varepsilon_-&=\Pr_-(Q_-\le0)=\|(\one-P_-)\psi_-\|^2,\\
+ \varepsilon_+&=\Pr_+(Q_+>0)=\|P_+\psi_+\|^2 .
+ \end{aligned}
+\]
+We can determine both probabilities without allowing the gravitons to scatter. An inclusive deflection probability would require a sum over unobserved final states after scattering.
+
+Let \(S\) conserve the quadrupole charge and suppose now that \(S\) is a contraction, \(\|S\|\le1\). Since \(SP_-=P_+S\), only components giving the same answer can contribute to the exclusive amplitude \(\mathcal A_{\rm excl}=\langle\psi_+,S\psi_-\rangle\). Hence
+\[
+ \begin{aligned}
+ \mathcal A_{\rm excl}
+ &=\langle P_+\psi_+,S P_-\psi_-\rangle\\
+ &\quad+\langle(\one-P_+)\psi_+,S(\one-P_-)\psi_-\rangle .
+ \end{aligned}
+\]
+In the first term the exceptional component belongs to the final state and has norm \(\sqrt{\varepsilon_+}\). In the second it belongs to the incident state and has norm \(\sqrt{\varepsilon_-}\). Put \(\delta=\varepsilon_-+\varepsilon_+\). Using \(\|S\|\le1\) and applying Cauchy--Schwarz to each term gives the first bound in
+\begin{equation}
+ \begin{aligned}
+ |\mathcal A_{\rm excl}|&
+ \leq\sqrt{(1-\varepsilon_-)\varepsilon_+}
+        +\sqrt{\varepsilon_-(1-\varepsilon_+)}\\
+ &\leq\sqrt{\delta(2-\delta)}\leq\sqrt{2\delta}.
+ \end{aligned}
+ \label{eq:signbound}
+\end{equation}
+For the second apply Cauchy--Schwarz to the two vectors \((\sqrt{\varepsilon_+},\sqrt{\varepsilon_-})\) and \((\sqrt{1-\varepsilon_-},\sqrt{1-\varepsilon_+})\), of squared norms \(\delta\) and \(2-\delta\). The last estimate remains useful when we have only upper bounds on the probabilities.
+
+Keep the ordinary normalised packets \(u,v\) fixed whilst allowing the physical preparations to depend on \(G\). Suppose that for every sufficiently small \(G>0\) the scattering operator \(S(G)\) is a charge-conserving contraction and that \emph{after} removal of the infrared regulator
+\[
+              \mathcal A_{\rm excl}=G c+o(G),\qquad c=c(v,u)\ne0 .
+\]
+Could both exceptional probabilities be \(o(G^2)\)? Each term in the amplitude would then contain a component of norm \(o(G)\). More precisely, squaring the last bound in Eq.~\eqref{eq:signbound} and dividing by \(G^2\) gives
+\begin{equation}
+ \liminf_{G\downarrow0}
+       \frac{\varepsilon_-(G)+\varepsilon_+(G)}{G^2}
+       \ \geq\ \frac{|c|^2}{2}.
+ \label{eq:signlimit}
+\end{equation}
+Both probabilities may tend to zero. Their \emph{sum} cannot be \(o(G^2)\). The argument gives no positive lower bound on either probability separately. For a uniform bound \(\|S(G)\|\le C\), \(C>0\), applying the estimate to \(S(G)/C\) gives \(|c|^2/(2C^2)\) on the right. Boundedness at each \(G\) alone would not suffice.
+
+The first inequality in Eq.~\eqref{eq:signbound} is the two-interval case of Eq.~(297) of Ref.~\cite{Mol}. Given the full charge distributions one may take the infimum over finite partitions. Equation~(298) and Supplemental Sec.~SVII\,H of that paper give the optimal bound under charge conservation and a prescribed norm bound alone. The operator attaining it can depend on the packets and need neither be unitary nor commute with Lorentz transformations.
+
+\emph{How do we find the two probabilities from the overlaps?} On either side write \(Q\) for the charge and \(\chi\) for its characteristic function. An atom at zero contributes nothing to \(\operatorname{Im}\chi(t)\), since \(\sin(tq)\) vanishes there. The real part determines the weight of this atom.
+
+The average of \(\cos(tq)\) over \(0<t<T\) is unity at zero and \(\sin(Tq)/(Tq)\) elsewhere. It is bounded in modulus by one and tends to zero for every non-zero \(q\). Taking the expectation and using dominated convergence gives
+\[
+ \Pr(Q=0)=\lim_{T\to\infty}\frac1T\int_0^T\operatorname{Re}\chi(t)\,\dd t .
+\]
+To recover the sign, integrate the sine against \(\dd t/t\). For \(0<\eta<T<\infty\), the bound \(1/t\) permits us to take the expectation under the integral in
+\[
+ \int_\eta^T\frac{\sin(tq)}t\,\dd t
+       =\int_{\eta q}^{Tq}\frac{\sin u}u\,\dd u .
+\]
+The sine integral from zero to \(x\) is bounded and tends to \(\pm\pi/2\) as \(x\to\pm\infty\). The difference of the two sine integrals is thus bounded uniformly in \(q,\eta,T\). By dominated convergence, first as \(\eta\downarrow0\) and then as \(T\to\infty\),
+\[
+ \begin{aligned}
+ &\Pr(Q>0)-\Pr(Q<0)\\
+ &\qquad=\frac2\pi\lim_{T\to\infty}\lim_{\eta\downarrow0}
+                 \int_\eta^T\frac{\operatorname{Im}\chi(t)}{t}\,\dd t .
+ \end{aligned}
+\]
+Half the sum of this difference and \(1-\Pr(Q=0)\) gives \(\Pr(Q>0)\). We use this probability for the final pair and its complement for the incident pair. No first moment is required.
+
+\Needspace{12\baselineskip}
+\subsection{Two identical charge distributions and two different amplitudes}
+
+Suppose the incident and prescribed final states have identical joint laws for \emph{all} supertranslation charges. Can two BMS-invariant unitary scattering operators give different answers as to whether deflection occurs between these very states?
+
+At the centre of our caps the two pairs differ in their direction of relative motion, whilst both have total momentum \(P=(2E,\mathbf0)\). If the charges depended only on \(P\), no supertranslation charge could distinguish the axes. Let us realise this possibility with two distinguishable massless scalars so that we can use ordinary spherical harmonics for the partial waves.
+
+\emph{A charge depending only on the total momentum.} For a pair \(X=(p_1,p_2)\), put \(P=p_1+p_2\). Can we assign to \(X\) a supermomentum \(\ell_P\) covariantly whilst retaining the ordinary action of spacetime translations?
+
+A single massless particle has no rest frame. The pair has one since \(P\) is timelike off the collinear set of measure zero. Put \(M=\sqrt{P^2}\) and let \(B(P)\) be the rotation-free boost taking \((M,\mathbf0)\) to \(P\). Keep the pair, the origin and the physical supertranslation fixed. Pass from \(\mathrm R\) to the rest frame \(\mathrm R'\) by \(g=B(P)^{-1}\).
+
+All spatial rotations preserve the rest momentum. A covariant charge depending only on that momentum must therefore have the same value on a weight and on its rotational average. The latter is the spherical mean. Since the unit weight gives the energy \(M\), the rest-frame density is \(M/(4\pi)\).
+
+To express this charge in \(\mathrm R\), recall that \(gq(n)=d_g(n)q(n')\), so
+\[
+                 P\cdot q(n)=(gP)\cdot gq(n)=M d_g(n).
+\]
+In the rest-frame integral the weight \((gf)(n')=f(n)/d_g(n)\) supplies one inverse power of \(d_g\) and the area element \(\dd\Omega'=d_g^{-2}\dd\Omega\) supplies two more. Thus
+\begin{equation}
+  \ell_P(f)=\int_{S^2}\frac{(P^2)^2}{4\pi[P\cdot q(n)]^3}
+                         f(n)\,\dd\Omega .
+  \label{eq:jointlaw}
+\end{equation}
+For a general proper orthochronous Lorentz transformation \(g\) from \(\mathrm R\) to \(\mathrm R'\), describe the same pair and supertranslation in both frames. Since \((gP)\cdot q(n')=P\cdot q(n)/d_g(n)\), the density acquires a factor \(d_g(n)^3\). This cancels the factors from the weight and area element, giving \(\ell_{gP}(gf)=\ell_P(f)\). Taking \(g=B(P)^{-1}\) and \(gf_a=f_{ga}\) yields \(\ell_P(f_a)=M(ga)^0=a\cdot P\).
+
+\emph{Where have the directed particle energies gone?} Even in the rest frame, where the full charge is uniform, the particle measure \(\mu_X\) consists of two point masses. The difference \(\ell_P-\mu_X\) vanishes on all translations. Can we supply this difference by square-integrable memory?
+
+For a particle of unit energy in direction \(m\), Eq.~\eqref{eq:div} gives a point source with its monopole and dipole removed. Superpose the tensors of Eq.~\eqref{eq:S} with the required sign, putting
+\[
+ \Delta_{AB}(X)=-\frac1{4\pi}\int_{S^2}
+          S_{AB}(q(m))\,\dd(\mu_X-\ell_P)(m).
+\]
+The bound following Eq.~\eqref{eq:S} is uniform in \(m\). Integration against a finite signed measure therefore gives a square-integrable tensor. On taking the distributional double divergence, the constant and linear terms in \(m\) in Eq.~\eqref{eq:div} integrate to zero. The point term gives
+\[
+            (D^AD^B\Delta_{AB}(X))\,\dd\Omega=\ell_P-\mu_X .
+\]
+If \(P\) is conserved, subtracting the incident equation from the final one eliminates \(\ell_P\) and gives Eq.~\eqref{eq:balance}. At the central momenta \(\ell_P(f_\star)=0\), so memory contributes \(-2E\) to the incident quadrupole and \(+2E\) to the final one. We have accounted for the missing \(4E\) in the angular balance law. A gravitational realisation would have to specify the radiation producing this memory and include its energy flux.
+
+\emph{Where is the direction of motion recorded?} Let \(n_*\) be the direction of the first scalar in the rest frame. The second travels in the opposite direction. Thus \(P,n_*\) determine the two momenta in \(\mathrm R\) by
+\[
+       p_1=\tfrac M2 B(P)q(n_*),\qquad
+       p_2=\tfrac M2 B(P)q(-n_*) .
+\]
+Although \(n_*\) appears in none of the charges, it remains an argument of the wave function. To see how to normalise a packet in these variables, insert \(\int\dd^4P\,\delta^{(4)}(P-p_1-p_2)=1\) in the product of the two measures~\eqref{eq:measure}. At fixed \(P\) evaluate the remaining integral in the rest frame. The spatial delta functions set the three-momenta equal and opposite. For their common magnitude \(r\) we obtain
+\[
+ \int_0^\infty\frac{r^2\,\dd r}{(2\pi)^6(2r)^2}
+                     \delta(M-2r)=\frac{1}{8(2\pi)^6}.
+\]
+Write \(\dd\Omega_*\) for the rest-frame solid angle. Absorbing a constant in the normalisation, we take square-integrable wave functions \(w(P,n_*)\) on the open future timelike cone times the sphere with measure \(\dd^4P\,\dd\Omega_*/(4\pi)\).
+
+For the same pair in frames \(\mathrm R\) and \(\mathrm R'\) related by \(g\), the total momenta are \(P\) and \(gP\). To compare the rest directions, boost from rest to \(P\), apply \(g\) and return to rest. The resulting transformation fixes \((M,\mathbf0)\) and hence acts on \(n_*\) by the Wigner rotation
+\[
+                           B(gP)^{-1}gB(P).
+\]
+This preserves the angular measure at each \(P\), whilst \(P\mapsto gP\) preserves \(\dd^4P\).
+
+Let \(U(g)\) act on wave functions by the inverse change of variables and represent a supertranslation \(f\) by
+\[
+             (U(f)w)(P,n_*)=e^{i\ell_P(f)}w(P,n_*).
+\]
+Covariance of \(\ell_P\) gives \(U(g)U(f)U(g)^*=U(gf)\). We thus have a unitary representation of the BMS group with the ordinary two-scalar Poincar\'e action. Strong continuity follows for supertranslations by dominated convergence and for Lorentz transformations by continuity of \(B(P)\), first on continuous packets of compact support and then by density and unitarity.
+
+\Needspace{8\baselineskip}
+\emph{The two preparations.} A state of sharp \(P\) would not be normalisable. To keep the law of \(P\) fixed whilst changing the beam axis, take the same smooth normalised envelope \(F(P)\) of compact support about \((2E,\mathbf0)\). Choose smooth non-negative functions \(g_z,g_x\) of unit norm in \(L^2(S^2,\dd\Omega_*/(4\pi))\) supported in disjoint caps about the positive \(z\)- and \(x\)-axes, respectively. Put
+\[
+ w_-(P,n_*)=F(P)g_z(n_*),\qquad
+ w_+(P,n_*)=F(P)g_x(n_*).
+\]
+By continuity of \(B(P)\) at rest we can keep the momenta in the four caps in \(\mathrm R\) by shrinking the supports. Integrating over \(n_*\) gives the same law \(|F(P)|^2\,\dd^4P\) for \(P\) in both states. Since every reading depends only on \(P\), all joint charge laws agree.
+
+Can a single finite shift detect the departure from the particle prediction? Writing \(q_\star(P)=\ell_P(f_\star)\), we have
+\[
+ \langle w_\pm,U(tf_\star)w_\pm\rangle
+     =\int |F(P)|^2 e^{itq_\star(P)}\,\dd^4P .
+\]
+Choose \(t=\pi/(4E)\). As the supports shrink to the central momenta, both overlaps tend to unity since \(q_\star\) is continuous and vanishes at rest. The particle phases of Eq.~\eqref{eq:finitepair} give limits \(+i\) and \(-i\) from the charges \(2E\) and \(-2E\). Thus this one shift disproves factorisation for sufficiently narrow packets, although reconstruction of the laws by Eq.~\eqref{eq:characteristic} uses all real \(t\).
+
+\emph{The scattering operator.} At fixed \(P\) every partial wave acquires the same supertranslation phase. Can we alter the interference between partial waves whilst preserving Lorentz symmetry as well? Let \(\Pi_0\) project onto the constant angular mode,
+\[
+       (\Pi_0 w)(P,n_*)=\int_{S^2} w(P,m)\,\frac{\dd\Omega_m}{4\pi}.
+\]
+Angular averaging commutes with every Wigner rotation and with the phase \(e^{i\ell_P(f)}\). Thus both \(\one\) and \(\one-2\Pi_0\) are BMS-invariant unitary scattering operators. The second reverses the sign of the \(s\) wave alone.
+
+The packets have disjoint angular supports, yet each has a non-zero \(s\) wave since \(\bar g_j=\int g_j\,\dd\Omega_*/(4\pi)>0\) for \(j=x,z\). Hence
+\[
+ \begin{aligned}
+ \langle w_+,w_-\rangle&=0,\\
+ \langle w_+,(\one-2\Pi_0)w_-\rangle&=-2\bar g_x\bar g_z\ne0 .
+ \end{aligned}
+\]
+For the identity operator the \(s\) wave cancels the contribution of all higher partial waves taken together. Reversing its sign spoils the cancellation whilst leaving both preparations and every charge distribution unchanged.
+
+A joint preparation can therefore evade the obstruction at the level of BMS symmetry. The charges in this example determine the total momentum and leave the direction of relative motion undetermined. We have neither constructed a pair of dressed gravitons nor imposed the gravitational field equations. For gravity, which state of the field do the two incident insertions prepare? Does the transition to the state specified by the outgoing insertions reproduce the Einstein coefficient? Let us examine how much of the answer follows from cancellation of the infrared divergence.
+
+\section{Implications for celestial holography}\label{sec:applications}
+
+Smear the dressed celestial four-point correlator of APRS with the packets of Sec.~\ref{sec:tree}. Grant its identification with the infrared-finite hard amplitude~\eqref{eq:APRS}. Can each insertion prepare its own graviton and gravitational field if the correlator gives the exclusive amplitude for deflection?
+
+Choose arbitrarily small caps about the four rays of our right-angle collision, for which \(\xi=1/2\), and fix \(u,v\) with \(c(v,u)\ne0\). Since the caps are disjoint the free matrix element vanishes. At fixed regulator, division by a soft factor \(1+O(G)\) thus leaves the term \(G c(v,u)\) unchanged. If this first coefficient survives removal of the regulator, the answer is non-zero for all sufficiently small \(G>0\). Yet on those very smearings the exclusive amplitude vanishes if the hypotheses of Theorem~\ref{th:main} hold.
+
+Where, in cancelling the infrared divergence, did we establish that the gravitons could be prepared independently?
+
+\subsection{The real infrared logarithm for a joint preparation}
+
+Let us recover the real infrared logarithm of APRS with a cut-off which depends on both incident momenta. We saw in Sec.~\ref{sec:states} why we wish to suppress high frequencies. Why should we need the second momentum?
+
+\emph{A cut-off for one particle.} A massless particle has no rest frame, but \(p\cdot k\) is a Lorentz scalar. Multiply the pole~\eqref{eq:disp} of each particle by \(\chi(p\cdot k/L^2)\), where \(L>0\) is an energy scale and \(\chi\) is continuous on \([0,\infty)\) with \(\chi(0)=1\). This preserves the leading soft factor. Can we also retain the cancellation of the gauge variation at every positive frequency?
+
+Hold all momenta fixed and replace \(\epsilon_h\) by \(\epsilon_h+\alpha k\) in the signed sum, with the same \(\alpha\) on every leg. By Sec.~\ref{sec:primaries} the term linear in \(\alpha\) vanishes for both helicities in a time-transverse gauge only if
+\[
+       \sum_i\eta_i\,\chi(p_i\cdot k/L^2)\,\mathbf p_{i\perp}=0 ,
+\]
+where \(\perp\) denotes projection onto the plane perpendicular to \(\mathbf k\). Require this for every collision, with no further terms in the current.
+
+In the centre-of-momentum frame take directions \(\pm n\to\pm n'\) and energy \(E\) per particle. Choose \(n,n'\) with the same polar cosine \(c\in(-1,1)\) relative to \(\mathbf k\), but different azimuths. Put \(s=Er/L^2\) with \(r=k^0\). Within each pair the transverse projections are opposite. Along the first projection their weighted sum has component
+\[
+ E\sqrt{1-c^2}\,[\chi(s(1-c))-\chi(s(1+c))].
+\]
+The two pairs give this same coefficient along different directions. It must therefore vanish. Continuity away from the rays permits this comparison even if cancellation holds only almost everywhere.
+
+For any \(a,b>0\) take \(s=(a+b)/2\) and \(c=(b-a)/(a+b)\). Thus \(\chi(a)=\chi(b)\), whence \(\chi=1\) by continuity at zero. This excludes a cut-off of the stated form on each pole without compensating terms.
+
+\emph{A cut-off for the pair.} Two non-collinear particles have a rest frame. Donnay and Herfray~\cite{DH}, immediately after Eq.~(8.28) of the arXiv version, use the total momentum to compensate the leading gravitational current. We shall use it also to specify the energy at which to cut off the field.
+
+On either side of the collision let \(X\) be a finite collection of massless particles with \(P=\sum_{i\in X}p_i\) timelike. Put \(M=\sqrt{P^2}\) and \(T=P/M\). Keep the collection, the radiation mode and the origin fixed. Let \(g\) take components in \(\mathrm R\) to components in a rest frame \(\mathrm R'\), so that \(gP=(M,\mathbf0)\). The frequency in \(\mathrm R'\) is \((gk)^0=T\cdot k\), irrespective of the choice of spatial axes.
+
+Choose a smooth, rapidly decreasing \(\chi\) equal to unity near zero. To make the current transverse on \emph{each side separately}, subtract the pole associated with the total momentum \(P\). Away from the rays the displacement of helicity \(h\) is the contraction of \(\epsilon_h^{\otimes2}\) with
+\begin{equation}
+ F_X^{\mu\nu}(k)=\frac\kappa2\chi(T\cdot k/L)
+ \left[\sum_{i\in X}\frac{p_i^\mu p_i^\nu}{p_i\cdot k}
+                  -\frac{P^\mu P^\nu}{P\cdot k}\right].
+ \label{eq:collective}
+\end{equation}
+Contraction with \(k_\mu\) gives zero since the two terms in brackets give \(P^\nu\) and \(-P^\nu\). The displacement is therefore independent of the polarisation representative. Lorentz transformations preserve the argument of the cut-off when we transform \(P\) and \(k\) together. Redirecting the second beam in \(\mathrm R\) at fixed \(p_1,k\) changes \(P\) and can alter the cut-off on the field of the first graviton.
+
+In \(\mathrm R'\) the subtraction drops out on contraction with a time-transverse polarisation. Equation~\eqref{eq:angular} then gives a finite angular integral of the squared residue for each of the finitely many terms. Values on the rays themselves are immaterial. Writing \(r\) for the frequency in this frame, Eq.~\eqref{eq:measure} gives a mean energy proportional to \(\int_0^\infty|\chi(r/L)|^2\,\dd r\). The mean number may still diverge at zero. We retain a lower cut-off in all Fock space scalar products.
+
+\emph{The charge of one pair.} Does the pole in Eq.~\eqref{eq:collective} give the memory contribution to the charge found in Sec.~\ref{sec:joint}?
+
+In \(\mathrm R\) put \(s=P\cdot q(n)>0\) and extend Eq.~\eqref{eq:S} to \(P\). The derivatives \(D_A s=-\mathbf P\cdot D_A n\) give the transverse components up to a sign which disappears on squaring. The trace drops out on contraction with a null polarisation. Thus the angular tensor of the pole in brackets is \(\sum_{i\in X} S_{AB}(p_i)-S_{AB}(P)\). Its double divergence determines the memory contribution.
+
+For the individual particles we have Eq.~\eqref{eq:div}. For \(P\) there is no singular ray. We have \(D^2s=2(P^0-s)\) and \(|Ds|^2=2P^0s-s^2-M^2\), whence
+\[
+ \begin{aligned}
+ (D^2+2)[s\log(s/\mu)]&=4P^0-3s\\
+ &\quad+2P^0\log(s/\mu)-M^2/s .
+ \end{aligned}
+\]
+To apply \(\tfrac12D^2\) as in Sec.~\ref{sec:prepare}, use
+\[
+ D^2\log(s/\mu)=-1+M^2/s^2,\qquad
+ D^2(1/s)=2P^0/s^2-2M^2/s^3 .
+\]
+The terms in \(P^0M^2/s^2\) cancel, leaving
+\[
+ D^AD^B S_{AB}(P)=M^4/s^3-P^0-3\mathbf P\cdot n .
+\]
+Subtract this from the sum of Eq.~\eqref{eq:div} over the particles. The monopole and dipole terms cancel by \(\sum_{i\in X}p_i=P\), leaving the point sources and the smooth density \(M^4/(4\pi s^3)\) of Eq.~\eqref{eq:jointlaw}. Thus
+\begin{equation}
+ \frac1{4\pi}D^AD^B\left[\sum_{i\in X}S_{AB}(p_i)-S_{AB}(P)\right]\dd\Omega
+                   =\mu_X-\ell_P .
+ \label{eq:comp}
+\end{equation}
+With the normalisation of Sec.~\ref{sec:prepare} take as candidate memory \(-1/(4\pi)\) times the tensor in brackets. Its charge is \(\ell_P-\mu_X\). Adding the particle charge leaves \(\ell_P\), just as in the two-scalar example. In the rest frame this measure is uniform, so the quadrupole vanishes for either beam axis. Identifying \(\ell_P\) with the full quantum charge would require, amongst other things, accounting for the energy flux of the dressing.
+
+\emph{What survives in the overlap?} At equal total momentum the subtraction in Eq.~\eqref{eq:collective} cancels between the two sides and the radial profiles coincide. We need only calculate the squared angular norm of the difference of the residues.
+
+Work in the common rest frame and let \(X\) now denote the entire signed configuration, with \(\eta_i=-1\) for incident and \(+1\) for outgoing momenta. Write \(S_X=\sum_i\eta_i S(p_i)\). In an orthonormal tangent frame put \((S_X)_{11}=-(S_X)_{22}=a\) and \((S_X)_{12}=b\). The two helicity contractions are \(a\pm ib\). The sum of their squared moduli is \(2(a^2+b^2)=|S_X|^2\). Thus the oscillator norm requires precisely \(\|S_X\|_2^2\).
+
+In \(\int S_X^{AB}(S_X)_{AB}\,\dd\Omega\) write the first tensor as the trace-free Hessian of the signed sum of the potentials~\eqref{eq:S}. By momentum conservation, Eq.~\eqref{eq:div} gives \(4\pi\sum_j\eta_j E_j\delta_{n_j}\) for the double divergence of the second. Integrating twice by parts evaluates each potential at the particle rays. Since \(E_jp_i\cdot q(n_j)=p_i\cdot p_j\), we obtain
+\[
+ \|S_X\|_2^2=4\pi\sum_{i,j}\eta_i\eta_j(p_i\cdot p_j)
+                         \log\frac{p_i\cdot p_j}{E_j\mu}.
+\]
+The summand at \(p_i\cdot p_j=0\) is zero by continuity. The potentials are continuous and belong to \(H^2\), since their second derivatives grow at most logarithmically at the rays. Smoothing with the heat kernel gives convergence in \(H^2\) and uniformly, justifying both the integrations by parts and the point evaluations.
+
+The difference of displacements has squared norm \(B_X\int_\lambda^\infty|\chi(r/L)|^2\,\dd r/r\) above a lower cut-off \(\lambda>0\). By Eqs.~\eqref{eq:disp} and~\eqref{eq:measure} its coefficient is
+\begin{equation}
+ \begin{aligned}
+ B_X&=\frac{\kappa^2}{8(2\pi)^3}\|S_X\|_2^2\\
+     &=\frac{2G}{\pi}\sum_{i,j}\eta_i\eta_j(p_i\cdot p_j)
+                  \log\frac{p_i\cdot p_j}{\mu^2}.
+ \end{aligned}
+ \label{eq:BX}
+\end{equation}
+For fixed \(j\) the coefficient of \(\log(E_j/\mu)\) vanishes by \(\sum_i\eta_i p_i\cdot p_j=0\). At right angles the two opposite pairs have scalar product \(2E^2\) and the four crossed pairs \(E^2\). Counting both orders gives \(B_X=16GE^2\log2/\pi\).
+
+Choose the stereographic chart of APRS with its pole off the particle rays. In our signature \(p_i\cdot p_j=2\omega_i\omega_j|z_i-z_j|^2\) for future null momenta. The terms in \(\log(2\omega_i\omega_j/\mu^2)\) again drop out by momentum conservation. To isolate the logarithm take sharp endpoints \(0<\lambda<L\) in the common rest frame and put \(\gamma=(G/\pi)\log(\lambda/L)\). Integrating \(\dd r/r\) in Eq.~\eqref{eq:overlap} gives the modulus
+\begin{equation}
+ \begin{aligned}
+ &\exp[-\tfrac12 B_X\log(L/\lambda)]\\
+ &\quad =\exp\left[
+  2\gamma\sum_{ij}\eta_i\eta_j\omega_i\omega_j
+                  |z_i-z_j|^2\log |z_i-z_j|^2\right].
+ \end{aligned}
+ \label{eq:IR}
+\end{equation}
+This is the real soft exponential of Eqs.~(3.12)--(3.15) of APRS~\cite{APRS} in the published version, with a dimensionless ratio of cut-offs. Replacing the sharp upper cut-off by \(\chi\) adds a finite constant to the exponent for all sufficiently small \(\lambda\). The difference of the two radial integrands vanishes near zero and is integrable at infinity.
+
+\emph{What can we vary at fixed logarithm?} At fixed momenta let \(F_1,F_2\) be the displacement differences for two smooth profiles \(\chi_1,\chi_2\). Once the common lower cut-off lies below the frequencies at which they differ,
+\[
+ \|F_2\|^2-\|F_1\|^2
+   =B_X\int_0^\infty
+       \left(|\chi_2(r/L)|^2-|\chi_1(r/L)|^2\right)\frac{\dd r}{r}.
+\]
+Obtain \(\chi_2\) by smoothly reducing \(|\chi_1|\) on a finite interval away from zero where it is non-zero, leaving the profile unchanged elsewhere. Since \(B_X>0\) for our collision, the right-hand side is strictly negative. The logarithm of the modulus in Eq.~\eqref{eq:overlap} changes by a finite non-zero constant independent of the lower cut-off. The squared distance \(B_X\int_0^\infty|\chi_2(r/L)-\chi_1(r/L)|^2\,\dd r/r\) between the two displacements is also finite.
+
+Now keep the profile fixed. How can we change the rest frame used in the prescription without changing the signed current at all? Add a massless spectator of momentum \(p\) to both sides. Its two contributions cancel in \(S_X\), yet the argument of \(\chi\) becomes
+\[
+            \frac{(P+p)\cdot k}{L\sqrt{(P+p)^2}} .
+\]
+Keep the right-angle collision fixed in its original frame \(\mathrm R\). Take \(k\) along the positive \(y\)-axis and \(p\) along the negative \(y\)-axis. In this direction the \(x\) and \(z\) beams have opposite trace-free tensors and enter \(S_X\) with opposite signs. Thus \(S_X\ne0\). Since \(P=(2E,\mathbf0)\), the argument increases from \(r/L\) to \((r/L)\sqrt{1+p^0/E}\), where \(r=k^0\) in \(\mathrm R\). Fix \(r\) with \(\chi(r/L)=1\) and choose \(p^0\) large enough to reduce the modulus of the profile. By continuity the squared norm of the difference decreases on a sufficiently small band and angular patch about this mode.
+
+The modulus of the overlap on these modes increases. Yet the spectator leaves the infrared logarithm unchanged, since both profiles are unity sufficiently close to zero in every direction. The logarithm cannot establish independent preparation. The modulus leaves the Coulomb phase undetermined. Nor have we established Eq.~\eqref{eq:intertwine}. Translations act on the radiation as well as on the hard packet.
+
+\subsection{Does a soft contraction define a scalar product?}
+
+Conservation allowed us to discard terms in the soft exponent. The total momentum of the incident ket alone, however, is non-zero. Does the remaining kernel define a scalar product on arbitrary sources?
+
+Suppose \(K(z,w)=|z-w|^2\log|z-w|^2\) in Eq.~\eqref{eq:IR} were the entire covariance of a field. By continuity \(K(z,z)=0\). Positivity would require
+\[
+                |K(z,w)|^2\le K(z,z)K(w,w) .
+\]
+The right-hand side vanishes and the left is generally positive. Smooth approximations to the two point masses give the same violation by continuity. We proved positivity in Eq.~\eqref{eq:BX} on conserved signed sources. Terms invisible there may matter for the scalar product.
+
+\emph{The Coulomb phase.} How can one operator per particle supply a phase depending on two momenta on the \emph{same} side of the collision?
+
+In the notation of Choi and Mitra~\cite{CM} write \(p_i=\omega_i\hat q_i\). On choosing the round section \(\hat q_i=(1,n_i)\), their \(\omega_i\) is \(E_i\), whereas in Eq.~\eqref{eq:APRS} we used the affine energy. In addition to the Goldstone field \(C_{\rm gr}\) they introduce a mode \(N_{\rm gr}^{\eta_i}\) for side \(\eta_i\). With colons denoting normal ordering, their Eq.~(81) gives the soft operator
+\begin{equation}
+ \mathcal U_i=e^{-i\eta_i\omega_i C_{\rm gr}(\hat q_i)}
+       {:}e^{-i\eta_i\omega_i N_{\rm gr}^{\eta_i}(\hat q_i)}{:}.
+ \label{eq:CM}
+\end{equation}
+The Goldstone contractions give the real infrared factor. The additional modes contract only for \(\eta_i=\eta_j\), supplying the Coulomb phase for pairs on the same side. Choi and Mitra derive the two-point function from an effective action in Eqs.~(68)--(72) and take the boundary limit in Eqs.~(79)--(80). In Sec.~VII they leave open the explicit identification of the new mode with the Faddeev--Kulish phase on an extended soft phase space. Equation~\eqref{eq:CM} alone does not prescribe the displacement at every positive frequency. The energy estimate~\eqref{eq:escape} need not apply.
+
+What if we tried to use the contraction itself to calculate a norm? Fix a side \(\eta\) and write \(N=N_{\rm gr}^{\eta}\). Suppose that their Eq.~(80) were the vacuum Wightman function of a Hermitian field. For every smooth real test \(g\) on the sphere the diagonal contraction would then be \(\|N(g)\Omega\|^2\), with \(\Omega\) the vacuum.
+
+Denote the four moments of the test by
+\[
+          Q^\mu(g)=\int_{S^2}g(n)q^\mu(n)\,\dd\Omega .
+\]
+The factor \(-\hat q\cdot\hat q'\) in their signature is \(q(n)\cdot q(n')\) in ours. Smearing their Eq.~(80) with real tests \(g,h\) at scales \(0<\mu<\Lambda\) gives
+\[
+ B_\eta(g,h)=-\frac{i\kappa^2}{16\pi}\log\!\left(\frac{\Lambda}{\mu}\right)
+                 Q(g)\cdot Q(h).
+\]
+Take \(g=1/(4\pi)\). Then \(Q(g)=(1,\mathbf0)\) and \(B_\eta(g,g)=-2iG\log(\Lambda/\mu)\). No vector has this squared norm.
+
+Could momentum conservation remove the offending term? The moments of \(1,n^1,n^2,n^3\) span four-momentum space. Hence \(B_\eta(g,h)\) vanishes for every \(h\) precisely when \(g\) is orthogonal to these four functions. Restricting the tests in this way would lose the entire contraction. Conservation equates the incident and final four-momenta. It sets neither to zero.
+
+This excludes only the Wightman interpretation just tested. Choi and Mitra need no such interpretation to obtain the phase. Neither an in/out contraction nor a time-ordered two-point function has to give a squared norm. If one takes a quotient or changes the adjoint one must specify the resulting physical scalar product.
+
+\subsection{The tensor product proposed by Choi and Mitra}
+
+Grant the phase calculation. In Eqs.~(5)--(8) of Ref.~\cite{CM} the \(\mathcal U_i\) supply the soft factors and the \(\widetilde O_i\) prepare the proposed Fock-like tensor product. Suppose also that the dressed packets have the ordinary scalar products~\eqref{eq:gram} on each side. Can we predict the quadrupole readings?
+
+With the smeared operators of Sec.~\ref{sec:primaries} prepare the incident ket \(B_1B_2\Omega\). Apply \(tf_\star\) to this ket alone. Suppose the vector has finite non-zero physical norm and the shifts act by a strongly continuous group of unitary operators with generator \(Q_-\). We need the overlap
+\[
+ \chi_-(t)=
+ \frac{\langle B_1B_2\Omega,e^{itQ_-} B_1 B_2\Omega\rangle}
+      {\|B_1B_2\Omega\|^2},\qquad t\in\RR .
+\]
+If the domains permit, the numerator can be written
+\[
+  \langle\Omega,B_2^\dagger B_1^\dagger e^{itQ_-} B_1 B_2\Omega\rangle
+\]
+with adjoints in the physical scalar product. The overlap itself requires no such assumption on the domains. Repeat the calculation on the prescribed final pair with generator \(Q_+\) to obtain \(\chi_+(t)\).
+
+At \(t=0\) both overlaps equal unity. If they agreed with the respective particle predictions of Sec.~\ref{sec:joint} for \emph{every} \(t\), Eq.~\eqref{eq:characteristic} would fix the full charge to be positive in the incident state and negative in the final state with certainty. A bounded scattering operator conserving this charge could not connect them. This tests only the quadrupole subgroup on these two packets. Even without Eq.~\eqref{eq:gram} the overlaps give the bound~\eqref{eq:signbound} for a charge-conserving contraction.
+
+Suppose the proposed tensor product has the stronger property~\eqref{eq:ind} on both sides. Under the one-graviton hypotheses of Theorem~\ref{th:main}, including the identification of packet momentum with the physical translation spectrum, Eq.~\eqref{eq:finitepair} then holds on all packets. For bounded charge-conserving scattering this excludes the Einstein coefficient after removal of the regulator.
+
+If only the unshifted scalar products factorise, the question remains open. The Coulomb phase determines neither overlap. Even granting Eq.~\eqref{eq:gram}, we need the scalar product with the \emph{shifted} ket in the physical Hilbert space.
+
+\subsection{Helicity subspaces of massless BMS representations}
+
+Suppose we begin with a BMS representation and look for gravitons in its restriction to the Poincar\'e group. Does smearing a mode of helicity \(+2\) or \(-2\) in momentum give a normalisable state? If so, could two such particles prepared independently scatter into new directions?
+
+\emph{A noncompact fibre.} In the first arXiv version of Ref.~\cite{BH}, Bekaert and Herfray list ordinary helicity summands alongside a direct integral of continuous-spin representations (Propositions~6.6 and 6.8). The inclusion of a Hilbert direct summand would be an isometry intertwining the Poincar\'e actions as in Eq.~\eqref{eq:intertwine}. For ordinary helicity, rotations about the momentum act by a phase and null rotations act trivially. Thus at fixed momentum we need a non-zero normalisable vector of the internal space, or fibre, invariant under null rotations.
+
+Why may we test this at a reference momentum \(p_0\)? An isometry \(J\) intertwining translations intertwines the momentum projections. With the same invariant measure on the future null cone, \(J\) therefore acts by a fibre isometry \(A(p)\) almost everywhere. We cannot simply evaluate it at \(p_0\).
+
+Keep the state and origin fixed and let \(g\) take components in \(\mathrm R\) to those in \(\mathrm R'\). Choose standard Lorentz transformations taking \(p_0\) to \(p\) measurably in \(p\). In the two induced representations let \(C_{\rm hel}(g,p)\) and \(C_{\rm BMS}(g,p)\) transport fibre components unitarily from \(p\) to \(gp\). For each \(g\) and almost every \(p\), covariance gives
+\[
+       A(gp)C_{\rm hel}(g,p)=C_{\rm BMS}(g,p)A(p).
+\]
+Bring the map at \(gp_0\) back to the reference fibres by putting
+\[
+       A_0(g)=C_{\rm BMS}(g,p_0)^* A(gp_0) C_{\rm hel}(g,p_0).
+\]
+By the composition law and the preceding equality, \(A_0(kg)=A_0(g)\) for each fixed Lorentz transformation \(k\) and almost every \(g\). Applying the Fubini argument of Sec.~\ref{sec:obstruction} to the matrix elements in countable bases gives a single isometry \(A_0\) almost everywhere. For each \(h\) fixing \(p_0\), the momenta \(ghp_0\) and \(gp_0\) coincide. Comparing \(A_0(gh)\) and \(A_0(g)\) therefore gives
+\[
+         C_{\rm BMS}(h,p_0)A_0=A_0 C_{\rm hel}(h,p_0).
+\]
+For a null rotation \(h\), \(C_{\rm hel}(h,p_0)=\one\). The image of \(A_0\) must therefore consist of invariant vectors.
+
+In Eqs.~(6.37) and (6.43) of Ref.~\cite{BH} the fibre includes a plane with Lebesgue measure. Write each little group element as a translation times a rotation. Left multiplication by a null rotation translates the plane coordinate \(\beta\in\RR^2\), also when the rotation is absorbed by equivariance in (6.43). In Fourier variables as in (6.57), a translation by \(b\) acts by \(e^{i\pi\cdot b}\), with \(\pi\) conjugate to \(\beta\).
+
+Take \(b\) with rational components to discard a single null set. Wherever an invariant wave function is non-zero we must have \(e^{i\pi\cdot b}=1\) for all such \(b\), hence for every \(b\) by continuity. Thus \(\pi=0\). Writing \(M_a\) for multiplication by \(a\), we obtain the projection onto invariant vectors
+\begin{equation}
+ M_{\one_{\{\pi=0\}}}=0\quad\hbox{on }L^2(\RR^2,\dd^2\pi).
+ \label{eq:noncompact}
+\end{equation}
+An extra compact angular variable leaves this projection zero. Smearing the momentum cannot restore square integrability in \(\beta\). The authors themselves note that their representative (6.71) is not normalisable. Equation~\eqref{eq:noncompact} allows a generalised mode at \(\pi=0\) but excludes its interpretation as a Hilbert direct summand for these measures.
+
+\emph{A compact fibre.} The example in Eqs.~(6.67)--(6.70) of Ref.~\cite{BH} gives a different answer. In their Eq.~(6.47) choose the plane vector \(\boldsymbol\pi_0\) labelling the null-rotation character to be zero. The remaining variable is an angle \(\alpha\) on a circle. Null rotations act trivially and the Fourier modes in \(\alpha\) are normalisable helicity modes.
+
+The authors obtain an effective memory by averaging in a packet in Eqs.~(9.12)--(9.14) and the calculation following them. Could the charge fluctuate sufficiently to permit deflection? We can answer this question before averaging, even though second derivatives of point masses lie outside the regularity class~\eqref{eq:regular}.
+
+Choose a stereographic chart containing the four caps. For a particle at \(\zeta\) with affine energy \(\omega\), the physical energy is \(E=\omega(1+|\zeta|^2)\). Write \(T(z,\bar z)=(1+|z|^2)f(n(z))\) for the planar representative of the supertranslation and \(\sigma\) for the orbit parameter. Their Eq.~(6.55) gives the reading
+\[
+ \begin{aligned}
+ \ell_{\omega,\zeta,\alpha}(f)
+  &=\omega T(\zeta,\bar\zeta)\\
+  &\quad+\frac{\sigma}{\omega}
+      \left(e^{2i\alpha}\partial_z^2 T
+           +e^{-2i\alpha}\partial_{\bar z}^2 T\right)_{z=\zeta}.
+ \end{aligned}
+\]
+If \(f\) is constant near the ray, \(T\) there is a constant multiple of \(1+|z|^2\). Both pure second derivatives vanish. The reading is exactly \(Ef(n(\zeta))\) for every \(\alpha\).
+
+For a finite configuration we can thus measure the energy on any one ray by taking \(f=1\) near it and zero near all the others. Applied to the union of two configurations, these tests distinguish any two different angular energy measures. For our packets a single smooth \(f\) suffices. Take it equal to \(+1\) near both incident caps and \(-1\) near both final caps. With separate action on the two factors the full charge is strictly positive throughout the first preparation and strictly negative throughout the second. Conservation by a bounded scattering operator forces the exclusive amplitude to vanish. Averaging over the internal angle cannot alter this separation.
+
+\subsection{A preferred direction and Lorentz orbits of memory}
+
+Can we make the total supermomentum depend only on \(P\), as in Sec.~\ref{sec:joint}, whilst dressing each particle separately?
+
+Bekaert, Donnay and Herfray~\cite{BDH} use four fixed distributions \(D_\mu\delta^{(2)}(z-\infty)\) supported at one point of the sphere. For the dressed state of Eq.~(44) of their Supplemental Material the \emph{total} supermomentum is, by their Eq.~(45),
+\[
+                  p^\mu D_\mu\delta^{(2)}(z-\infty).
+\]
+All particles use the same point. Summing therefore replaces \(p^\mu\) by \(P^\mu\), so four-momentum conservation suffices to conserve all the charges.
+
+As the authors emphasise, the choice of this point breaks Lorentz invariance. Let \(g\) take components in \(\mathrm R\) to components in \(\mathrm R'\), keeping the preparation and origin fixed. If \(g\) moves the distinguished ray, the transformed distribution is supported at \(g\infty\). Applying the prescription anew to \(gp\) at the original coordinate \(\infty\) gives a distribution supported elsewhere. To describe the same preparation we must transform the preferred direction as well. With that direction held fixed the preparation fails Eq.~\eqref{eq:intertwine}.
+
+Can we let the Lorentz group act on the additional data? Prabhu and Sa\-tish\-chan\-dran~\cite{PSrep,PSamp} form a direct integral of Hilbert spaces over a Lorentz orbit of memory. A change of frame transforms both the memory label and the momenta. Their generalised eigenstates and algebraic scattering amplitudes need not supply the isometry of Eq.~\eqref{eq:intertwine}. It would take a further argument to eliminate the memory label whilst preserving scalar products, the translation spectrum and Lorentz covariance. If we could do so independently for each graviton under Eqs.~\eqref{eq:regular} and~\eqref{eq:ind}, we would have eliminated precisely the freedom in the full charge needed for deflection.
+
+We can retain one celestial insertion per particle whilst allowing two insertions to act on a common gravitational field. Which state do they prepare? Cancellation of the infrared divergence leaves this question unanswered. For non-zero physical pair vectors the overlaps~\eqref{eq:characteristic} are defined whenever the quadrupole shifts act by strongly continuous groups of unitary operators. How often is the full charge non-positive in the incident pair or positive in the prescribed final pair? For charge-conserving contractions at all sufficiently small \(G>0\), recovery of the Einstein coefficient on our fixed normalised packets after removal of the regulator requires the sum of these probabilities to satisfy the lower bound~\eqref{eq:signlimit}. Even identical charge laws leave the amplitude to be calculated.
+
+\section{Conclusions}\label{sec:end}
+
+In the celestial four-point function we can redirect the second incident beam by changing a single smearing. Can we leave the first graviton and its gravitational field undisturbed? We can test one consequence of preparing all four gravitons independently without a collision.
+
+Prepare the incident state of Sec.~\ref{sec:intro} in one experiment and the state specified by the outgoing insertions in another. In the centre-of-momentum frame \(\mathrm R\) the beams are centred on the \(z\)-axis and the \(x\)-axis, respectively. In each experiment measure the full supertranslation charge for \(f_\star=z^2-x^2\). \emph{Is the reading strictly positive?} Suppose the answer is always yes in the first experiment and always no in the second. A bounded scattering operator conserving this charge then maps the incident state into the positive spectral subspace of the final charge. Since the prescribed final state is orthogonal to this subspace, the exclusive amplitude vanishes.
+
+The particle contribution is positive in the incident caps and negative in the final ones. At the central momenta it falls from \(2E\) to \(-2E\). Yet square-integrable memory can supply the missing \(4E\). Our solution of Eq.~\eqref{eq:balance} splits into four terms, each depending on a single momentum. Why not assign one to each graviton?
+
+In \(\mathrm R\) the full quadrupole then vanishes on both sides. Let a boost \(g\) along the first beam take momentum components in \(\mathrm R\) to those in \(\mathrm R'\). Keep the preparation and origin fixed and transform the weight as in Eq.~\eqref{eq:action} to describe the same supertranslation. Transforming the first graviton's charge density \(L_p\) of Eq.~\eqref{eq:L} produces a quadrupole to first order in the rapidity. Applying the prescription to the transformed momentum \(gp\) gives none. The difference \(gL_p-L_{gp}\) is linear in \(p\) even for a finite boost. Four-momentum conservation thus hides this failure of covariance in the complete collision.
+
+Why insist on a definite memory for each graviton? Quantum fluctuations might give the two charge distributions a common part. In the BMS representation of Theorem~\ref{th:main} let \(J\) map ordinary one-graviton packets linearly and isometrically into the physical Hilbert space. We require \(J\) to intertwine the Poincar\'e transformations. Translations identify the momentum selected by the smearing with that of the graviton \emph{together with its field}. In the equal mixture of helicities, Lorentz covariance implies that, conditional on almost every \(p=E(1,n)\), the null rotations fixing \(p\) preserve the law of the full supermomentum \(\ell\). An individual outcome need have no such invariance.
+
+Take a smooth weight vanishing near \(n\). Null rotations can move its support into a shrinking patch approaching \(n\). The transformed weights~\eqref{eq:probe} tend to zero in \(L^2\) whilst remaining bounded in \(H^2\), hence tend weakly to zero in \(H^2\). We require almost every \(\ell\) to be continuous in this norm, as it is when finite flux and square-integrable memory account for the full charge. The readings tend to zero whilst their law remains unchanged. The original reading must therefore vanish almost surely.
+
+A countable dense family of such tests confines almost every \(\ell\) to the particle ray. From any smooth real \(f\) subtract a translation weight with the same value and gradient at \(n\). The remainder vanishes quadratically. We can cut it off near \(n\) with arbitrarily small error in \(H^2\), so its charge vanishes too. Thus \(\ell(f)=Ef(n)\) for all such \(f\) with probability one in the equal mixture and hence, by positivity, in every polarisation. The field may still fluctuate in ways invisible to these charges.
+
+Only now do we use independent preparation. On each side Eq.~\eqref{eq:ind} requires a fixed isometric embedding of the tensor product of the dressed one-particle spaces and a separate action of supertranslations on the two factors. For a shift \(tf\) the phases \(e^{itEf(n)}\) of Eq.~\eqref{eq:phase} therefore multiply, so the full charge is the sum of the particle contributions. We have derived the opposite signs \emph{without assuming equal incident and final memories}.
+
+Conservation for all smooth weights fixes the particle energy in every angular region in the exclusive channel. The Mellin transform leaves the directions untouched. For distinct incident points the corresponding correlator can have support only at the direct and exchanged configurations~\eqref{eq:support}, with cross-ratio \(\xi=0\) or \(1\). Our collision has \(\xi=1/2\). In arbitrarily small caps about its four rays we can choose normalised packets \(u,v\) with Einstein tree amplitude \(Gc\), where \(c=c(v,u)\ne0\) (Sec.~\ref{sec:tree}). \emph{On these very packets the exclusive matrix element vanishes identically.}
+
+Arkani-Hamed, Pate, Raclariu and Strominger~\cite{APRS} identify the dressed correlator with the infrared-finite hard amplitude. Suppose the latter retains the Einstein coefficient \emph{after} removal of the infrared regulator. If Theorem~\ref{th:main} applies for all sufficiently small \(G>0\), this correlator cannot be the exclusive amplitude between the independently prepared states. Whether removal and expansion in \(G\) commute in Einstein gravity remains open. Deflection may still occur when we sum over unobserved radiation.
+
+Can we infer independence from the cancellation of the infrared divergence? In Eq.~\eqref{eq:IR} we recovered the real infrared logarithm of Ref.~\cite{APRS} with a frequency cut-off in the rest frame of the pair. Add a massless spectator with unchanged momentum. Its two contributions to the leading soft factor cancel. Yet the cut-off now refers to the rest frame of three particles. On a suitable frequency band and angular patch fixed in \(\mathrm R\) the modulus of the overlap of the incident and final coherent fields changes whilst the logarithm remains the same.
+
+Dispensing with the upper cut-off in the oscillator prescription of Ref.~\cite{APRS} presents a separate difficulty even for one graviton. Keep the packet and infrared cut-off of Sec.~\ref{sec:states} fixed. Choose \(D\) with \(0<B_{p,D}<\infty\) almost everywhere in the packet and fix \(\rho\) above all its energies. As we remove the upper cut-off, the probability of detecting at least one graviton in \(D\) in the band \([\rho,2\rho]\) tends to a strictly positive number independent of \(\rho\), even allowing for Bose exchange.
+
+Now raise \(\rho\). Suppose the modes in finite bands away from zero obey the Weyl relations and evolve freely under strongly continuous time translations with non-negative total energy. Extending the argument of Fr\"ohlich, Morchio and Strocchi~\cite{FMS} to gravity, we showed that a count requires at least \(\rho\) in total energy, even without a vacuum for the full field. In any fixed normalised state the probability of having this much energy tends to zero. No such state reproduces all the limiting probabilities. Passing to the conformal primary basis preserves these probabilities for packets. The upper cut-off retains its significance, contrary to what the discussion of photons and the analogy with gravity in the SAGEX review~\cite{SAGEX} might suggest.
+
+A prescription involving only zero modes escapes this energy argument. Can it escape the quadrupole test? Grant the Coulomb phase calculated by Choi and Mitra~\cite{CM} and suppose the dressed packets have the ordinary two-particle scalar products. For each pair we still need its overlap with \emph{that same pair} after a finite quadrupole supertranslation. For strongly continuous unitary representations of these shifts the normalised overlaps~\eqref{eq:characteristic} are the Fourier transforms of the respective charge laws. Agreement with the particle predictions on both sides for every real shift would fix both laws and again make the exclusive amplitude vanish.
+
+How often must the answer to our question about positivity differ from the particle prediction? We can dispense with independence here. Let \(\varepsilon_-\) be the probability of a non-positive incident charge and \(\varepsilon_+\) that of a positive final charge. Conservation allows only components giving the same answer to contribute. For a charge-conserving contraction Eq.~\eqref{eq:signbound} gives \(|\mathcal A_{\rm excl}|^2\le 2(\varepsilon_-+\varepsilon_+)\). If this holds for all sufficiently small \(G>0\), recovery of \(Gc+o(G)\) on the fixed packets after removal of the regulator requires
+\[
+ \liminf_{G\downarrow0}\frac{\varepsilon_-(G)+\varepsilon_+(G)}{G^2}
+      \ge \frac{|c|^2}{2}.
+\]
+
+Both probabilities may tend to zero. Their sum cannot be \(o(G^2)\).
+
+Even identical joint laws of all the charges leave the amplitude undetermined. In the two-scalar example of Sec.~\ref{sec:joint}, changing the phase of one partial wave turns a vanishing amplitude into a non-zero one without altering either preparation or violating BMS symmetry.
+
+Under the hypotheses of Theorem~\ref{th:main} the independent-particle interpretation excludes from the four-point function the very deflection it was to describe. We could retain one insertion per graviton whilst allowing two insertions to act on a common gravitational field. \emph{Which state of this field do the incident insertions prepare together? Does the transition to the state specified by the outgoing insertions reproduce the Einstein coefficient?} Cancelling the infrared divergence in a four-point function leaves both questions unanswered.
+
+\begin{thebibliography}{99}
+\interlinepenalty=10000
+\rightskip=0pt plus 2em\relax
+\bibitem{PSbasis} S.~Pasterski and S.-H.~Shao, \emph{A conformal basis for flat space amplitudes}, \doiurl{10.1103/PhysRevD.96.065022}{Phys.\ Rev.\ D \textbf{96}, 065022 (2017)}, \arxiv{1705.01027}.
+
+\bibitem{PasLect} S.~Pasterski, \emph{Lectures on celestial amplitudes},\hfil\break \arxiv{2108.04801}.
+
+\bibitem{Weinberg} S.~Weinberg, \emph{Infrared photons and gravitons}, \href{https://doi.org/10.1103/PhysRev.140.B516}{Phys. Rev. \textbf{140}, B516 (1965)}.
+
+\bibitem{KF} P.~P.~Kulish and L.~D.~Faddeev, \emph{Asymptotic conditions and infrared divergences in quantum electrodynamics}, \href{https://www.mathnet.ru/eng/tmf4141}{Theor. Math. Phys. \textbf{4}, 745 (1970)}.
+
+\bibitem{Ware} J.~Ware, R.~Saotome and R.~Akhoury, \emph{Construction of an asymptotic S matrix for perturbative quantum gravity}, \arxiv{1308.6285}.
+
+\bibitem{APRS} N.~Arkani-Hamed, M.~Pate, A.-M.~Raclariu and A.~Strominger, \emph{Celestial amplitudes from UV to IR}, \href{https://doi.org/10.1007/JHEP08(2021)062}{JHEP \textbf{08}, 062 (2021)}, \arxiv{2012.04208}.
+
+\bibitem{SAGEX} T.~McLoughlin, A.~Puhm and A.-M.~Raclariu, \emph{The SAGEX review on scattering amplitudes, Chapter 11. Soft theorems and celestial amplitudes}, J. Phys. A \textbf{55}, 443012 (2022), \arxiv{2203.13022}.
+
+\bibitem{CM} S.~Choi and P.~Mitra, \emph{Dressed Fock spaces in gauge theory and gravity}, \arxiv{2606.15988v2}.
+
+\bibitem{ACL} A.~Ashtekar, M.~Campiglia and A.~Laddha, \emph{Null infinity, the BMS group and infrared issues}, \arxiv{1808.07093}.
+
+% Balance the final two columns between complete entries.
+\newpage
+\bibitem{PSamp} K.~Prabhu and G.~Satishchandran, \emph{Infrared finite scattering theory. Amplitudes and soft theorems}, \arxiv{2402.18637}.
+
+\bibitem{FMS} J.~Fr\"ohlich, G.~Morchio and F.~Strocchi, \emph{Charged sectors and scattering states in quantum electrodynamics}, \href{https://doi.org/10.1016/0003-4916(79)90187-8}{Ann. Phys. \textbf{119}, 241 (1979)}.
+
+\bibitem{Mol} I.~Mol, \emph{Locality and the multiparticle spectrum in celestial CFT}, \arxiv{2612.35730v2}.
+
+\bibitem{ChoiFK} S.~Choi, U.~Kol and R.~Akhoury, \emph{Asymptotic dynamics in perturbative quantum gravity and BMS supertranslations}, \arxiv{1708.05717}.
+
+\bibitem{Strominger} A.~Strominger, \emph{On BMS invariance of gravitational scattering}, \doiurl{10.1007/JHEP07(2014)152}{JHEP \textbf{07}, 152 (2014)}, \arxiv{1312.2229v2}.
+
+\bibitem{PSrep} K.~Prabhu and G.~Satishchandran, \emph{Infrared finite scattering theory. Scattering states and representations of the BMS group}, JHEP \textbf{08}, 055 (2024), \arxiv{2402.00102}.
+
+\bibitem{Wigner} X.~Bekaert and N.~Boulanger, \emph{The unitary representations of the Poincar\'e group in any spacetime dimension}, \arxiv{hep-th/0611263}.
+
+\bibitem{Minlos} J.~Velhinho, \emph{Topics of measure theory on infinite dimensional spaces}, \arxiv{2312.04365}, Theorem~9.
+
+\bibitem{PSW} K.~Prabhu, G.~Satishchandran and R.~M.~Wald, \emph{Infrared finite scattering theory in quantum field theory and quantum gravity}, Phys. Rev. D \textbf{106}, 066005 (2022), \arxiv{2203.14334}.
+
+\bibitem{DT} J.~F.~Donoghue and T.~Torma, \emph{Infrared behavior of graviton-graviton scattering}, \arxiv{hep-th/9901156}.
+
+\bibitem{DH} L.~Donnay and Y.~Herfray, \emph{Infrared physics of QED and gravity from representation theory}, \href{https://doi.org/10.1007/JHEP11(2026)084}{JHEP \textbf{11}, 084 (2026)}, \arxiv{2603.06297}.
+
+\bibitem{BH} X.~Bekaert and Y.~Herfray, \emph{BMS representations for generic supermomentum}, \arxiv{2505.05368v1}.
+
+\bibitem{BDH} X.~Bekaert, L.~Donnay and Y.~Herfray, \emph{BMS particles}, \doiurl{10.1103/8376-fync}{Phys. Rev. Lett. \textbf{135}, 131602 (2025)}, including the Supplemental Material, \arxiv{2412.06002v2}.
+
+\end{thebibliography}
+\end{document}

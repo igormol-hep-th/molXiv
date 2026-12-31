@@ -12,6 +12,11 @@ Igor Mol · 31 December 2026 · **Working draft**
 Igor Mol · 28 December 2026  
 [PDF](0001.pdf) · [LaTeX](0001.tex) · [BibTeX](0001.bib)
 
+**[hep-th/2026.0005 · On a Supertranslation Obstruction in Celestial CFT](https://igormol-hep-th.github.io/molXiv/hep-th/2026.0005/)**  
+Igor Mol · 30 December 2026 · **Under review**  
+The first round of peer review has begun. The editor has forwarded the manuscript to a referee.  
+[PDF](hep-th/2026.0005/paper.pdf) · [LaTeX](hep-th/2026.0005/paper.tex) · [BibTeX](hep-th/2026.0005/citation.bib)
+
 **[hep-th/2026.0003 · Locality and the Multiparticle Spectrum in Celestial CFT](https://igormol-hep-th.github.io/molXiv/hep-th/2026.0003/)**  
 Igor Mol · 21 December 2026  
 [PDF](hep-th/2026.0003/paper.pdf) · [arXiv source](https://arxiv.org/src/2612.35730v2) · [BibTeX](hep-th/2026.0003/citation.bib) · [arXiv:2612.35730v2](https://arxiv.org/abs/2612.35730v2)

@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<link rel="canonical" href="https://igormol-hep-th.github.io/molXiv/hep-th/2024.0003/celestial-ads3.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comments on Celestial CFT and AdS₃ String Theory — Igor Mol</title>
+<meta name="author" content="Igor Mol">
+<meta name="description" content="How does a string in AdS₃ reproduce the tree-level MHV amplitudes of gluons and gravitons in four dimensions? An illustrated guide to the celestial CFT dictionary.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUzMjQ4IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMjEgMzIgMzIpIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyMy44IiBzdHJva2Utd2lkdGg9IjEuMjUiLz48cGF0aCBkPSJNMzIgM3Y1OE04LjIgMzJoNDcuNiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSI2LjYiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIxMy4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxlbGxpcHNlIGN4PSIzMiIgY3k9IjMyIiByeD0iMTguNjUiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIyMi4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxwYXRoIGQ9Ik04Ljg0IDM3LjUgUTMyIDM4Ljc3IDU1LjE2IDM3LjUiIHN0cm9rZS13aWR0aD0iLjcyIi8+PHBhdGggZD0iTTguODQgMjYuNSBRMzIgMjUuMjMgNTUuMTYgMjYuNSIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgNDIuNyBRMzIgNDUuMTYgNTMuMjYgNDIuNyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgMjEuMyBRMzIgMTguODQgNTMuMjYgMjEuMyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgNDcuNCBRMzIgNTAuOTQgNTAuMTUgNDcuNCIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgMTYuNiBRMzIgMTMuMDYgNTAuMTUgMTYuNiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgNTEuMiBRMzIgNTUuNjIgNDYuMDYgNTEuMiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgMTIuOCBRMzIgOC4zOCA0Ni4wNiAxMi44IiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiA1NC4wIFEzMiA1OS4wNiA0MS4wOCA1NC4wIiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiAxMC4wIFEzMiA0Ljk0IDQxLjA4IDEwLjAiIHN0cm9rZS13aWR0aD0iLjcyIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzLjIiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjYwLjgiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48L2c+CiAgICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtMzIgMzIgMzIpIj48cGF0aCBkPSJNOC41IDI2LjJDLTQgMzAgLjEgMzYgMTEgMzguN0MyMSA0MS4yIDQzIDQxLjIgNTMgMzguN0M2NSAzNS43IDY3IDI5LjUgNTUuNSAyNi4yIiBzdHJva2Utd2lkdGg9IjEuNzUiLz48cGF0aCBkPSJNMi4zIDMzLjFDNiAyNC4xIDU4IDIzLjEgNjEuNyAzMy4xIiBzdHJva2UtZGFzaGFycmF5PSIxLjEgMS41NSIgc3Ryb2tlLXdpZHRoPSIuODgiLz48Y2lyY2xlIGN4PSI0OSIgY3k9IjM5LjQiIHI9IjIuMyIgZmlsbD0iIzFlMzI0OCIvPjwvZz48L3N2Zz4=">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#fff;--surface:#f8f9fb;--stripe:#e5ebf2;--ink:#202429;--title:#14171b;--muted:#555f6b;--link:#24559c;--visited:#4b4f92;--edge:#a9b3bf;--rule:#cdd3db;--warm:#a73e24;--marked:#fff0aa;--size:17px;--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;--gap:clamp(34px,3.1vw,55px);--rail:clamp(182px,15.1vw,222px);--right:clamp(280px,22.9vw,340px)}
+:root[data-size=small]{--size:15px}
+:root[data-size=large]{--size:20px}
+:root[data-mode=paper]{--bg:#f9f4e8;--surface:#f4ecdc;--stripe:#eae0cc;--ink:#332c23;--muted:#625446;--title:#241c15;--edge:#b4a791;--rule:#d4c7af;--link:#24538c}
+:root[data-mode=dark]{color-scheme:dark;--bg:#171a1e;--surface:#20252b;--stripe:#303b49;--ink:#e2e6e9;--title:#fafafa;--muted:#b4bcc7;--edge:#5d6978;--rule:#424b57;--link:#93bbff;--warm:#ffac90;--marked:#5d4c0f}
+html{scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,blockquote,figure,dl,dd,ol,fieldset{margin:0}
+button,input{font:inherit;color:inherit}
+button{border:0;cursor:pointer;background:none;padding:0;display:inline-flex;align-items:center;gap:7px}
+a{color:var(--link);text-decoration:none}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:.16em}
+:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+[hidden]{display:none!important}
+svg.icon{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0;vertical-align:middle;pointer-events:none}
+svg.external{width:.9em;height:.9em;vertical-align:-.07em}
+.skip{position:absolute;z-index:200;left:16px;top:-80px;background:var(--bg);padding:8px 16px}
+.skip:focus{top:6px}
+.frame{width:calc(100% - clamp(60px,8.2vw,152px));max-width:1450px;margin-inline:auto}
+.mast{border-bottom:1px solid var(--rule)}
+.utility{min-height:89px;display:grid;grid-template-columns:var(--rail) minmax(240px,1fr) auto;align-items:center;column-gap:var(--gap);position:relative}
+.brand{display:flex;align-items:center;gap:11px;color:var(--title);width:fit-content}
+.brand:hover,.views a:hover,.downloads a:hover{text-decoration:none}
+.brand>svg{flex:none;width:58px;height:58px}
+.brand>span{font:normal 34px/.99 'Times New Roman',serif;letter-spacing:-1.55px}
+.brand small{display:block;font:normal 12px/1.1 var(--serif);letter-spacing:.08px;white-space:nowrap;margin-top:4px}
+.find{position:relative;width:min(100%,448px);z-index:75}
+.search-box{display:flex;align-items:center;gap:10px;border:1px solid var(--edge);border-radius:3px;height:39px;padding:0 11px}
+.search-box:focus-within{outline:1px solid var(--link);border-color:var(--link)}
+.search-box .icon{color:var(--muted);width:19px;height:19px}
+.search-box input{width:100%;min-width:0;border:none;background:transparent;font-size:15px;line-height:1.3;padding:4px 0;outline:0}
+.search-box input::placeholder{color:var(--muted);opacity:.92}
+.search-box kbd{font:14px/1 var(--sans);border:1px solid var(--rule);color:var(--muted);padding:3px 6px;background:var(--surface);border-radius:3px}
+.search-box:focus-within kbd{display:none}
+.settings,.results{border:1px solid var(--rule);box-shadow:0 4px 15px #0d25441e;background:var(--bg);position:absolute;top:calc(100% + 8px);font-size:14px;z-index:80}
+.results{left:0;width:100%;max-height:65vh;overflow:auto}
+.results button,.results p{display:block;padding:10px 13px;text-align:left;width:100%;line-height:1.4}
+.results button{border-bottom:1px solid var(--rule)}
+.results button:hover,.results button[aria-selected=true]{background:var(--stripe);text-decoration:none}
+.results b,.results span{display:block}
+.results b{color:var(--link)}
+.results span{font-size:13px;margin-top:3px}
+.tools,.tools button{display:flex;align-items:center}
+.tools{gap:25px;font-size:14px;line-height:1.2}
+.tools button{min-height:37px;gap:8px}
+#mobile-search{display:none}
+.aa{font:21px/1 var(--serif);letter-spacing:-.7px}
+.appear{position:relative}
+.chev.icon{width:14px;height:14px;stroke-width:2}
+button[aria-expanded=true] .chev{transform:rotate(180deg)}
+.settings{padding:18px 20px;width:198px;right:0}
+.settings fieldset{padding:0;border:0;display:flex;flex-direction:column;gap:10px}
+.settings fieldset+fieldset{margin-top:22px}
+.settings legend{border-bottom:1px solid var(--rule);width:100%;font-weight:600;padding:0 0 7px;margin-bottom:12px}
+.settings label{display:flex;align-items:center;gap:9px;cursor:pointer}
+.settings input{margin:0;accent-color:var(--link)}
+.layout{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);column-gap:var(--gap);margin-top:38px}
+#rail{min-width:0;align-self:stretch}
+#toc{position:sticky;top:2rem;padding-top:7px;max-height:calc(100vh - 3rem);overflow-y:auto;font-size:14px;line-height:1.38;scrollbar-width:thin}
+#toggle,.paperlinks h2{font-size:15px;color:var(--title);font-weight:650;padding:0 0 11px;border-bottom:1px solid var(--rule);width:100%}
+#toggle{gap:9px;text-align:left}
+#toggle:hover{color:var(--link);text-decoration:none}
+#toggle .chev{margin-left:auto;color:var(--muted)}
+#chapters{display:flex;flex-direction:column;padding-top:11px}
+#chapters a{padding:8px 0 8px 13px;border-left:2px solid transparent;color:var(--link)}
+#chapters a[aria-current]{font-weight:600;color:var(--title);border-color:var(--link)}
+.paperlinks{margin-top:38px}
+.paperlinks a{display:flex;justify-content:space-between;gap:6px;padding:7px 0}
+.paperlinks a:first-of-type{margin-top:8px}
+.paperlinks a span{color:var(--muted);font-size:13px;white-space:nowrap}
+main,.reading,.text{min-width:0}
+h1,.text h2{color:var(--title);font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(36px,3.05vw,48px);line-height:1.14;letter-spacing:-.026em;text-wrap:balance}
+.byline{display:flex;flex-wrap:wrap;gap:5px 11px;font:14px/1.45 var(--sans);align-items:baseline;color:var(--muted);margin-top:13px}
+.byline a:first-child{font-size:16px}
+.byline i{color:var(--muted);font-style:normal}
+.record{white-space:nowrap}
+.toolbar{display:flex;justify-content:space-between;align-items:stretch;border-bottom:1px solid var(--edge);border-top:1px solid var(--rule);margin:23px 0 24px;gap:10px;min-height:46px}
+.views,.downloads{display:flex;align-items:stretch;gap:23px;line-height:1.1}
+.toolbar a{display:flex;align-items:center;position:relative;white-space:nowrap;font-size:15px;padding:13px 0 12px}
+.views a[aria-current]{color:var(--title);font-weight:600}
+.views a:after,.downloads a:after{content:'';height:2px;position:absolute;bottom:-1px;left:0;right:0}
+.toolbar a:hover:after{background:var(--link)}
+.views a[aria-current]:after{background:var(--title)}
+.downloads a{font-size:14px}
+.downloads .icon{margin-right:6px;width:18px;height:18px}
+.downloads a:first-child .icon{color:var(--warm)}
+.downloads a span{margin-left:.24em}
+.reading{display:grid;grid-template-columns:minmax(0,1fr) var(--right);gap:clamp(27px,2.85vw,49px);align-items:start}
+.margin{grid-column:2;grid-row:1;margin-top:4px;border:1px solid var(--edge);padding:6px;font-size:14px;background:var(--surface)}
+.margin h2{font-weight:650;font-size:15px;line-height:1.4;text-align:center;color:var(--title);background:var(--stripe);padding:7px 3px}
+.drawing{background:#fff}
+.drawing svg{display:block;width:100%;height:auto;margin:auto;max-height:347px}
+.adjust{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 9px;border-block:1px solid var(--rule)}
+.adjust output{font:17px/1.25 var(--serif);min-width:67px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.adjust button{color:var(--link);min-height:24px;min-width:21px}
+.adjust input{flex:1;width:0;min-width:25px;margin:0;accent-color:var(--link);cursor:pointer;height:4px}
+figcaption{line-height:1.48;padding:12px 9px 15px;font-size:14px}
+.blue{color:var(--link)}.rust{color:var(--warm)}
+figcaption .blue,figcaption .rust{font-weight:600}
+.info dl{margin:13px 9px 9px;line-height:1.4;display:grid;grid-template-columns:auto 1fr;gap:9px 13px}
+.info dt{font-weight:600}
+.text{grid-column:1;grid-row:1;font-size:var(--size);line-height:1.63;overflow-wrap:break-word}
+.text p{margin-bottom:.94em}
+.text a{overflow-wrap:anywhere}
+.text h2{font-size:1.75em;line-height:1.25;letter-spacing:-.015em;border-bottom:1px solid var(--rule);padding-bottom:.2em;margin:1.32em 0 .56em;text-wrap:pretty}
+.text h3{font-weight:600;font-size:1.1em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.text strong{font-weight:650;color:var(--title)}
+.text sup:not(.equation sup){font-size:.69em;line-height:0;margin-left:.12em;vertical-align:super;white-space:nowrap}
+.text sup a{font-weight:500}
+var,.math,.equation{font-family:'Times New Roman','Cambria Math',serif}
+var,.math{font-size:1.1em;line-height:1}
+.equation{font-size:1.29em;line-height:1.5;text-align:center;margin:1.02em 0 1.15em;letter-spacing:.012em}
+.math var,.equation var{font-size:1em}
+.equation sub,.equation sup,.math sub{font-size:.65em;line-height:0}
+.equation sup{vertical-align:super}
+.pair{display:flex;gap:clamp(20px,4vw,66px);justify-content:center;flex-wrap:wrap;margin-top:1.25em}
+.pair>span,.compact>span{white-space:nowrap}
+.frac{display:inline-flex;vertical-align:middle;flex-direction:column;line-height:1.27;align-items:stretch;text-align:center}
+.frac>span{padding:0 .25em}
+.frac>span:first-child{border-bottom:1px solid;margin-bottom:.1em}
+details{margin:1.25em 0;border:1px solid var(--rule);background:var(--surface)}
+details summary{cursor:pointer;padding:.85em 1.05em;color:var(--link);font-size:.92em;font-weight:600;line-height:1.4}
+details summary:hover{text-decoration:underline}
+details summary::marker{font-size:.88em}
+details>div{padding:.2em 1.1em .3em;font-size:.96em}
+blockquote{margin:1.5em 0 1.4em .45em;border-left:3px solid var(--edge);font:italic 1.28em/1.52 var(--serif);padding:.08em .7em .08em 1.12em;color:var(--title)}
+blockquote cite{display:block;margin-top:.82em;font:normal .67em/1.4 var(--sans);color:var(--muted)}
+#references ol{padding-left:1.3em;font-size:.88em}
+#references li{padding-left:.24em;margin-bottom:.74em}
+#references li>a:first-child{font-weight:600;margin-right:.28em}
+#references li:target,sup:target,.locate{background:var(--marked);box-shadow:0 0 0 4px var(--marked)}
+.bibhead,.actions{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.bibhead{margin-top:1.75em}
+#copy,.actions{font-size:15px;color:var(--link)}
+#bib{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);background:var(--surface);padding:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+body>footer{border-top:1px solid var(--rule);padding:19px 0 26px;display:flex;gap:17px;align-items:center;color:var(--muted);font-size:14px;margin-top:60px}
+footer a:last-child{margin-left:auto}
+@media(min-width:1700px){:root{--size:18px}}
+@media(max-width:1190px){
+:root{--gap:27px;--rail:173px;--right:273px}
+.frame{width:94%}
+.layout{margin-top:30px}
+.brand{gap:7px}.brand>svg{width:51px;height:51px}
+.brand>span{font-size:31px}
+#toc{font-size:13.5px}
+#chapters a{padding-left:9px}
+.reading{gap:25px}
+}
+@media(max-width:1020px){
+.utility{grid-template-columns:175px 1fr auto;min-height:78px}
+.layout{display:block;margin-top:21px}
+#rail{position:relative;z-index:10}
+#toc{position:relative;top:0;overflow:visible;padding:0;max-height:none;margin:0 0 9px}
+.toc-head{display:flex}
+#toggle{width:auto;border:0;padding:4px 0;color:var(--link);font-size:14px;font-weight:550}
+#chapters{margin:4px 0 14px;border-block:1px solid var(--rule);padding:8px 0;display:grid;grid-template-columns:1fr 1fr}
+.paperlinks{display:none}
+h1{font-size:clamp(33px,4.05vw,41px)}
+.frame{width:92%}
+.margin{font-size:13px}
+.tools{gap:20px}
+}
+@media(max-width:840px){
+.tool-name{display:none}
+.utility{column-gap:25px}
+.reading{display:block}
+.margin{float:right;margin:5px 0 18px 24px;width:38%;min-width:251px}
+.reading:after{display:block;clear:both;content:''}
+.info dl{margin-inline:6px;column-gap:8px}
+.text h2{overflow:hidden}
+.text{font-size:calc(var(--size) - .5px)}
+.toolbar{margin:19px 0 20px}
+}
+@media(max-width:700px){
+.utility{min-height:70px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand>svg{width:45px;height:45px}.brand>span{font-size:28px}.brand small{font-size:11px;margin-top:3px}
+.tools{gap:19px}.tools button{gap:4px}
+.tools .icon:not(.chev){width:21px;height:21px}
+.find{display:none;order:3;width:100%;padding-bottom:12px}
+.find.active{display:block}
+.find .results{top:calc(100% - 7px)}
+.search-box input{font-size:16px}
+.search-box kbd{display:none}
+#mobile-search{display:inline-flex}
+#display .chev{display:none}
+.settings{right:-40px}
+.layout{margin-top:16px}
+#toc{margin-bottom:11px}
+.frame{width:calc(100% - 38px)}
+h1{font-size:clamp(30px,6.55vw,37px);line-height:1.12;letter-spacing:-.02em}
+.byline{font-size:13px;gap:4px 8px;margin-top:11px}
+.byline a:first-child{font-size:14px}
+.toolbar{margin:17px 0 18px;min-height:42px}
+.views,.downloads{gap:15px}
+.downloads .icon{width:16px;height:16px;margin-right:4px}
+.toolbar a{font-size:14px}
+.downloads a span{display:none}
+.margin{float:none;margin:0 auto 24px;width:min(100%,365px);min-width:0}
+.info{display:none}
+.text{font-size:var(--size);line-height:1.57}
+.text h2{font-size:1.58em;margin-top:1.1em}
+#lead p:last-child{margin-bottom:1.45em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.equation{font-size:1.16em}
+body>footer{font-size:13px;gap:10px;flex-wrap:wrap}
+footer span{display:none}
+.adjust{padding:13px}
+}
+@media(max-width:485px){
+.toolbar{flex-direction:column;gap:0;border:0}
+.views,.downloads{border-bottom:1px solid var(--rule);gap:24px}
+.views{border-color:var(--edge)}
+.downloads{justify-content:space-between;gap:8px}
+.downloads a span{display:inline}
+.toolbar a{padding:11px 0}
+.byline i:last-of-type{display:none}.record{width:100%}
+#chapters{grid-template-columns:1fr}
+}
+@media(max-width:355px){.downloads a span{display:none}.tools{gap:13px}.frame{width:92%}.tools button{gap:0}}
+@media print{
+:root,:root[data-mode]{--ink:#111;--title:#000;--link:#111;--muted:#333;--surface:white;--bg:white;--rule:#aaa;--size:11pt}
+@page{margin:17mm}
+.mast,#rail,.toolbar,.adjust,.info,.actions,#copy,body>footer,.skip{display:none!important}
+.layout,.reading{display:block!important;margin:0}
+.frame{width:100%}
+h1{font-size:23pt}
+.byline{margin-bottom:18pt;font-size:10pt}
+.text{font-size:11pt;line-height:1.38}
+.margin{float:right;width:33%;margin:3pt 0 9pt 15pt;break-inside:avoid}
+figcaption,.margin h2{font-size:9pt}
+.text h2{break-after:avoid}
+details,.equation,blockquote,li{break-inside:avoid}
+details summary{color:#111;padding:.6em 1em}
+#bib{font-size:9pt}
+p{widows:3;orphans:3}
+}
+
+.readout{display:flex;justify-content:space-between;align-items:baseline;padding:7px 9px;line-height:1.4;border-bottom:1px solid var(--rule)}
+.readout span+span{font:19px/1.3 var(--serif);font-variant-numeric:tabular-nums}
+.det{display:inline-grid;vertical-align:middle;grid-template-columns:1fr 1fr;border-inline:1px solid;gap:.12em .7em;line-height:1.18;padding:0 .38em}
+.info dd{min-width:0;overflow-wrap:anywhere}
+.text math{font-size:1.03em}
+.chooser{border-top:1px solid var(--rule);padding:10px;text-align:center}
+.pair{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:7px}
+.pair button{text-align:center;border:1px solid var(--rule);background:var(--bg);color:var(--link);border-radius:2px;padding:6px 0;font:16px var(--serif);min-height:32px;cursor:pointer}
+.pair button:hover{border-color:var(--link)}
+.pair button[aria-pressed=true]{background:#963d26;color:white;border-color:#963d26}
+.values{border-top:1px solid var(--rule)}
+.values sub{line-height:0}
+.values output{font-weight:600}
+@media print{.chooser{display:none}}
+
+.text sub{line-height:0}
+@media print{.readout{break-inside:avoid}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="i-search"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></g><g id="i-print"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></g><g id="i-chev"><path d="m5 9 7 7 7-7"/></g><g id="i-list"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></g><g id="i-reset"><path d="M3.5 4.5V10h5.6M4 9.5a8 8 0 1 1 .8 7"/></g><g id="i-external"><path d="M5 4h4M5 4H3v17h17v-6M13 3h8v8M21 3 9 15" stroke-width="1.85"/></g><g id="i-download"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></g><g id="i-code"><path d="m7 6-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></g><g id="i-quote"><path d="M4 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4H4zM14 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4h-3z" fill="currentColor" stroke-width="1.1"/></g><g id="i-copy"><rect x="8" y="8" width="13" height="13" rx="1.6"/><path d="M16 5V3H3v13h2"/></g><g id="i-pdf"><path d="M5 2h9l5.3 5.3V22H5zM14 2v6h5"/><path d="M8.2 18.4c2.2-2.5 4.7-9 3.7-9.7-1.6-.5-1.2 5.7 3.4 6.9 2.9.7 1.8-2.4-2.1-1.1-3.8 1.2-6.9 2.7-5 3.9Z" stroke-width="1.25"/></g></defs></svg>
+<a class="skip" href="#main">Skip to article</a>
+<header class="mast" id="top">
+  <div class="frame utility">
+    <a class="brand" href="../../encyclopedia.html" aria-label="molXiv Encyclopedia"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true"><g transform="rotate(21 32 32)"><circle cx="32" cy="32" r="23.8" stroke-width="1.25"/><path d="M32 3v58M8.2 32h47.6" stroke-width="1.05"/><ellipse cx="32" cy="32" rx="6.6" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="13.1" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="18.65" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="22.1" ry="23.8" stroke-width=".7"/><path d="M8.84 37.5 Q32 38.77 55.16 37.5" stroke-width=".72"/><path d="M8.84 26.5 Q32 25.23 55.16 26.5" stroke-width=".72"/><path d="M10.74 42.7 Q32 45.16 53.26 42.7" stroke-width=".72"/><path d="M10.74 21.3 Q32 18.84 53.26 21.3" stroke-width=".72"/><path d="M13.85 47.4 Q32 50.94 50.15 47.4" stroke-width=".72"/><path d="M13.85 16.6 Q32 13.06 50.15 16.6" stroke-width=".72"/><path d="M17.94 51.2 Q32 55.62 46.06 51.2" stroke-width=".72"/><path d="M17.94 12.8 Q32 8.38 46.06 12.8" stroke-width=".72"/><path d="M22.92 54.0 Q32 59.06 41.08 54.0" stroke-width=".72"/><path d="M22.92 10.0 Q32 4.94 41.08 10.0" stroke-width=".72"/><circle cx="32" cy="3.2" r="1.55" fill="currentColor"/><circle cx="32" cy="60.8" r="1.55" fill="currentColor"/></g>
+    <g transform="rotate(-32 32 32)"><path d="M8.5 26.2C-4 30 .1 36 11 38.7C21 41.2 43 41.2 53 38.7C65 35.7 67 29.5 55.5 26.2" stroke-width="1.75"/><path d="M2.3 33.1C6 24.1 58 23.1 61.7 33.1" stroke-dasharray="1.1 1.55" stroke-width=".88"/><circle cx="49" cy="39.4" r="2.3" fill="currentColor"/></g></svg><span>molXiv<small>Encyclopedia</small></span></a>
+    <div class="find" role="search">
+      <div class="search-box"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="search" placeholder="Search this article" aria-label="Search this article" autocomplete="off" autocapitalize="off" spellcheck="false" aria-controls="results" aria-expanded="false" role="combobox" aria-autocomplete="list"><kbd>/</kbd></div>
+      <div class="results" role="listbox" id="results" aria-label="Search results" hidden></div>
+    </div>
+    <div class="tools">
+      <button id="mobile-search" aria-label="Search this article" aria-expanded="false"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg></button>
+      <div class="appear">
+        <button id="display" aria-label="Appearance" aria-expanded="false" aria-controls="settings"><span class="aa">Aa</span><span class="tool-name">Appearance</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div id="settings" class="settings" hidden>
+          <fieldset><legend>Text size</legend>
+            <label><input type="radio" name="size" value="small">Small</label>
+            <label><input type="radio" name="size" value="standard" checked>Standard</label>
+            <label><input type="radio" name="size" value="large">Large</label>
+          </fieldset>
+          <fieldset><legend>Colour</legend>
+            <label><input type="radio" name="mode" value="light" checked>Light</label>
+            <label><input type="radio" name="mode" value="paper">Sepia</label>
+            <label><input type="radio" name="mode" value="dark">Dark</label>
+          </fieldset>
+        </div>
+      </div>
+      <button id="print" aria-label="Print this page"><svg class="icon print" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-print"/></svg><span class="tool-name">Print</span></button>
+    </div>
+  </div>
+</header>
+<div class="frame layout">
+  <aside id="rail">
+    <nav aria-label="Table of contents" id="toc">
+      <div class="toc-head"><button id="toggle" aria-expanded="true" aria-controls="chapters"><svg class="icon list" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-list"/></svg><span>Contents</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button></div>
+      <div id="chapters">
+<a href="#overview" aria-current="location">Overview</a>
+<a href="#leaves">The fourth dimension</a>
+<a href="#dictionary">Two points for each particle</a>
+<a href="#helicity">Which two gluons?</a>
+<a href="#gravity">From gluons to gravitons</a>
+<a href="#string">What remains of the string?</a>
+<a href="#references">Notes and references</a>
+</div>
+<div class="paperlinks"><h2>In the paper</h2>
+<a href="paper.pdf#page=3" target="_blank" rel="noopener">Introduction <span>p. 3</span></a>
+<a href="paper.pdf#page=12" target="_blank" rel="noopener">Dictionary <span>p. 12</span></a>
+<a href="paper.pdf#page=15" target="_blank" rel="noopener">Gluons <span>p. 15</span></a>
+<a href="paper.pdf#page=18" target="_blank" rel="noopener">Gravitons <span>p. 18</span></a>
+<a href="paper.pdf#page=36" target="_blank" rel="noopener">Discussion <span>p. 36</span></a>
+</div>
+</nav>
+  </aside>
+  <main id="main">
+    <header class="titleblock" id="overview">
+      <h1>Comments on Celestial CFT and AdS₃ String Theory</h1>
+      <p class="byline"><a href="../../" target="_blank" rel="noopener">Igor Mol</a><i>·</i><time datetime="2024-10-03">3 October 2024</time><i>·</i><a class="record" href="./" target="_blank" rel="noopener">molXiv:hep-th/2024.0003 <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+      <div class="toolbar">
+        <nav class="views" aria-label="Article views">
+          <a href="#overview" data-view="article" aria-current="page">Article</a>
+          <a href="#abstract" data-view="abstract">Abstract</a>
+          <a href="#citation" data-view="citation">Cite</a>
+        </nav>
+        <nav class="downloads" aria-label="Manuscript files">
+          <a href="paper.pdf" target="_blank" rel="noopener" title="Open the complete paper (62 pages)"><svg class="icon pdf" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pdf"/></svg>PDF</a>
+          <a href="https://arxiv.org/src/2410.02620v3" target="_blank" rel="noopener" title="Download the complete LaTeX source"><svg class="icon code" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg>LaTeX<span> source</span></a>
+          <a href="citation.bib" download="Mol_Celestial_AdS3.bib" title="Download the BibTeX citation"><svg class="icon quote" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</a>
+        </nav>
+      </div>
+    </header>
+    <div class="reading">
+      <aside class="margin" aria-label="Illustration and manuscript details">
+        <figure class="plate" id="four-points"><h2>Four celestial directions</h2>
+<div class="drawing"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300" role="img" aria-label="Four directions on the unit circle. Particles 1 and 2 have negative helicity."><rect width="350" height="300" fill="white"/><path stroke="#aab6c1" stroke-dasharray="3 4" d="M62 149H288 M175 36V262"/><circle cx="175" cy="149" r="96" fill="none" stroke="#303d4b" stroke-width="1.5"/><path stroke="#657583" d="M175 53v6" transform="rotate(0 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(7.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(15 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(22.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(30 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(37.5 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(45 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(52.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(60 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(67.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(75 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(82.5 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(90 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(97.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(105 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(112.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(120 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(127.5 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(135 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(142.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(150 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(157.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(165 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(172.5 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(180 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(187.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(195 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(202.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(210 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(217.5 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(225 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(232.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(240 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(247.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(255 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(262.5 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(270 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(277.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(285 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(292.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(300 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(307.5 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(315 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(322.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(330 175 149)"/><path stroke="#657583" d="M175 53v6" transform="rotate(337.5 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(345 175 149)"/><path stroke="#657583" d="M175 53v3" transform="rotate(352.5 175 149)"/><path d="M271 149 L175 53 79 149 175 245 Z" fill="#e6eef6" fill-opacity=".38" stroke="#8da1b4" stroke-width="1.2"/><circle cx="175" cy="149" r="2.2" fill="#505f70"/><path stroke="#a13c22" stroke-width="2.7" d="M271 149L175 53"/><g transform="translate(271 149)"><circle r="13.5" fill="#a13c22" stroke="#fff" stroke-width="2"/><path stroke="#fff" stroke-width="2" d="M-6 0H6"/></g><text x="293" y="154" text-anchor="start" font-family="Georgia,serif" font-size="15" fill="#182334">x₁ = 1</text><g transform="translate(175 53)"><circle r="13.5" fill="#a13c22" stroke="#fff" stroke-width="2"/><path stroke="#fff" stroke-width="2" d="M-6 0H6"/></g><text x="175" y="24" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#182334">x₂ = i</text><g transform="translate(79 149)"><circle r="13.5" fill="#154d80" stroke="#fff" stroke-width="2"/><path stroke="#fff" stroke-width="2" d="M-6 0H6 M0 -6V6"/></g><text x="57" y="154" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#182334">x₃ = −1</text><g transform="translate(175 245)"><circle r="13.5" fill="#154d80" stroke="#fff" stroke-width="2"/><path stroke="#fff" stroke-width="2" d="M-6 0H6 M0 -6V6"/></g><text x="175" y="283" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#182334">x₄ = −i</text></svg></div>
+<div class="chooser"><span id="choose">Choose the negative-helicity pair</span><div class="pair" role="group" aria-labelledby="choose"><button type="button" data-pair="12" aria-pressed="true">1, 2</button><button type="button" data-pair="13" aria-pressed="false">1, 3</button><button type="button" data-pair="14" aria-pressed="false">1, 4</button><button type="button" data-pair="23" aria-pressed="false">2, 3</button><button type="button" data-pair="24" aria-pressed="false">2, 4</button><button type="button" data-pair="34" aria-pressed="false">3, 4</button></div></div>
+<div class="values" aria-live="polite" aria-atomic="true">
+<div class="readout"><span>Gluons</span><span>(<var>x</var><sub class="r">1</sub> − <var>x</var><sub class="s">2</sub>)⁴ = <output id="gauge">−4</output></span></div>
+<div class="readout"><span>Gravitons</span><span>(<var>x</var><sub class="r">1</sub> − <var>x</var><sub class="s">2</sub>)⁸ = <output id="grav">16</output></span></div></div>
+<figcaption><b>Fig. 1.</b> Four points on the equator of the celestial sphere, drawn in the complex plane. Change the helicities whilst keeping the directions fixed. The two numbers give the helicity factors alone. <a href="#helicity">Calculation</a></figcaption>
+</figure>
+        <div class="info">
+          <h2>About the paper</h2>
+          <dl>
+            <dt>Author</dt><dd>Igor Mol</dd>
+            <dt>Journal</dt><dd><a href="https://doi.org/10.1140/epjc/s10052-026-16618-8">Eur. Phys. J. C <b>86</b>, 1353 (2026)</a></dd>
+            <dt>Version</dt><dd><a href="https://arxiv.org/abs/2410.02620v3">arXiv:2410.02620v3</a></dd>
+            <dt>Subject</dt><dd><a href="#dictionary">Celestial holography</a></dd>
+            <dt>Manuscript</dt><dd><a href="paper.pdf" target="_blank" rel="noopener">62 pages</a></dd>
+            <dt>Source</dt><dd><a href="https://arxiv.org/src/2410.02620v3" target="_blank" rel="noopener">LaTeX on arXiv</a></dd>
+            <dt>Citation</dt><dd><a href="#citation">View BibTeX</a></dd>
+          </dl>
+        </div>
+      </aside>
+      <div class="text">
+      <article data-pane="article" id="article">
+<section id="lead" aria-label="Overview">
+<p>Can a string propagating in three-dimensional anti-de Sitter space tell us how gluons and gravitons scatter in four-dimensional flat spacetime?</p>
+<p><strong>We shall show that it can.</strong> Curiously enough, in the limit in which we recover the tree amplitudes, the string behaves as a point particle.</p>
+<p>Let us be precise about which amplitudes we propose to calculate. Use the convention in which all external momenta are outgoing. Choose any two to have negative helicity and give all the others positive helicity. These are the <em>maximally helicity violating</em> (MHV) amplitudes. We consider them at tree level in pure Yang–Mills theory and in Einstein’s theory of gravitation.<sup><a href="#note1" id="ref1">[1]</a></sup></p>
+<p>Suppose we have calculated the amplitude for four gluons, the first two of negative helicity and the other two of positive helicity. Keeping their momenta fixed, interchange the helicities of the second and third gluons. What must we change in the string calculation?</p>
+</section>
+<section id="leaves">
+<h2>Where did the fourth dimension go?</h2>
+<p>Specify the momentum of a massless particle by its energy and its direction. Mark the direction by a point <var>x</var> on the celestial sphere. If we keep the direction fixed and take a Mellin transform with respect to the energy, we exchange the energy for a label Δ, the celestial conformal dimension. Repeating the operation for each particle gives the celestial amplitude.</p>
+<p>There is still a four-dimensional integral to perform. To see where it comes from, recall that a scattering amplitude contains a Dirac delta function enforcing conservation of four-momentum. Write this delta function as a Fourier integral. Its integration variable <var>Y</var> is a point in four-dimensional spacetime.<sup><a href="#note2" id="ref2">[2]</a></sup></p>
+<p>We analytically continue to Klein space, which has two time and two space directions. Away from the light cone we can write</p>
+<div class="equation"><var>Y</var> = <var>R</var> <var>ŷ</var>, &nbsp; <var>R</var> = √|<var>Y</var>²|, &nbsp; <var>ŷ</var>² = ±1.</div>
+<p>Hold <var>R</var> fixed. The remaining integration runs over a three-dimensional hyperboloid, or <em>leaf</em>. Each sign gives a copy of anti-de Sitter space with periodically identified time. A further analytic continuation takes the leaf calculation to Euclidean AdS₃, the hyperbolic space H₃⁺.</p>
+<p>Here we can compare the two calculations. To recover the distributional amplitude in Klein space we must return to the Lorentzian leaves with the prescribed contours and phases, integrate over <var>R</var> and add the contributions of the timelike and spacelike regions.<sup><a href="#note3" id="ref3">[3]</a></sup></p>
+</section>
+<section id="dictionary">
+<h2>Two points for each particle</h2>
+<p>As a string moves it sweeps out a two-dimensional surface, its <em>worldsheet</em>. A vertex operator inserted at a point <var>z</var> on this surface also carries a label <var>x</var> specifying a point on the boundary of H₃⁺. Which of the two points tells us the direction of the gluon?</p>
+<p>It is <var>x</var>. In the dictionary we propose, we hold each <var>x</var> fixed and integrate over the corresponding <var>z</var>. One can see why this distinction matters by calculating a three-point function. The integrations over the worldsheet supply factors of the gamma function which enter the coefficients of the celestial operator product expansion.<sup><a href="#note4" id="ref4">[4]</a></sup></p>
+<details><summary>Is the celestial dimension a worldsheet conformal weight?</summary><div>
+<p>Consider a scalar primary field Φ<sub><var>j</var></sub>(<var>x</var> ; <var>z</var>) of the H₃⁺ Wess–Zumino–Novikov–Witten (WZNW) model at level <var>k</var> &gt; 2. For isospin <var>j</var> = −½ + <var>is</var>, with <var>s</var> real, our dictionary gives</p>
+<div class="equation">Δ = −2<var>j</var> = 1 − 2<var>is</var>.</div>
+<p>The left and right worldsheet conformal weights are both (¼ + <var>s</var>²)/(<var>k</var> − 2). They are real and positive even when Δ is complex. The two scaling laws refer to transformations of different coordinates.<sup><a href="#note5" id="ref5">[5]</a></sup></p>
+</div></details>
+<p>Let us now take the level <var>k</var> of the H₃⁺ Wess–Zumino–Novikov–Witten (WZNW) model to infinity. In this <em>minisuperspace limit</em> only the string’s zero mode contributes to the scalar correlator. We integrate over a single point in H₃⁺ at which the wavefunctions associated with all the external particles are evaluated. On the Euclidean leaf, each Mellin transform gives a wavefunction of just this form. Integrating their product over the leaf gives the same integral.<sup><a href="#note6" id="ref6">[6]</a></sup></p>
+</section>
+<section id="helicity">
+<h2>Which two gluons?</h2>
+<p>Consider the four gluons in the cyclic colour order 1, 2, 3, 4. Denote the two negative-helicity gluons by <var>r</var> and <var>s</var>, and write <var>x</var><sub>ij</sub> = <var>x</var><sub>i</sub> − <var>x</var><sub>j</sub>. On separating the energy factors, the Parke–Taylor formula contains the following angular factor,</p>
+<div class="equation"><span class="frac"><span><var>x</var><sub>rs</sub>⁴</span><span><var>x</var><sub>12</sub> <var>x</var><sub>23</sub> <var>x</var><sub>34</sub> <var>x</var><sub>41</sub></span></span>.</div>
+<p>Multiply each scalar primary by a current on the boundary of H₃⁺. In the large-<var>N</var> limit, the leading single-trace term in the correlation function of these level-one SO(2<var>N</var>) currents supplies the cyclic denominator. It is the same whichever two gluons we choose.<sup><a href="#note7" id="ref7">[7]</a></sup></p>
+<p>How, then, are we to obtain the numerator? Following an observation of Nair, we attach auxiliary anticommuting variables to the two negative-helicity insertions. An integration over these variables selects the required helicity component. Each of four independent pairs of variables supplies one factor of <var>x</var><sub>rs</sub>.<sup><a href="#note8" id="ref8">[8]</a></sup></p>
+<details><summary>Why does each pair give one power of the separation?</summary><div>
+<p>Associate the two-component spinor (<var>x</var>, 1) with the point <var>x</var>. Integration over one pair of anticommuting variables picks out the antisymmetric contraction of the two spinors. In the convention of the paper this is</p>
+<div class="equation"><span class="det"><span><var>x</var><sub>r</sub></span><span>1</span><span><var>x</var><sub>s</sub></span><span>1</span></span> = <var>x</var><sub>r</sub> − <var>x</var><sub>s</sub>.</div>
+<p>Four such contractions give the fourth power. These variables serve to select helicities and introduce no additional physical fermions on the string worldsheet.</p>
+</div></details>
+<p>What must we change in the string calculation? Interchanging the helicities of gluons 2 and 3 replaces <var>x</var><sub>12</sub>⁴ by <var>x</var><sub>13</sub>⁴. There is a second change. Since the spinor brackets also contain the energies, we must interchange the helicity-dependent shifts of the Mellin dimensions of these two gluons. The colour order stays fixed.</p>
+<p>Try the interchange in <a href="#four-points">Fig. 1</a>. For the four points shown, the numerator changes from (1 − <var>i</var>)⁴ = −4 to (1 − (−1))⁴ = 16. The sign would have escaped us had we simply measured the distance between the points.</p>
+</section>
+<section id="gravity">
+<h2>From gluons to gravitons</h2>
+<p>For gravitons we use eight pairs of anticommuting variables. The helicity projection now gives <var>x</var><sub>rs</sub>⁸. One might be tempted to square the gluon numerator and declare the calculation finished.</p>
+<p>The graviton amplitude requires considerably more information. We employ two kinds of vertex operators, with a prescribed order of differentiation and of shifts of the conformal dimensions. We must also perform the auxiliary contractions and sum over the requisite permutations of the external particles.<sup><a href="#note9" id="ref9">[9]</a></sup></p>
+<p>With these ingredients, the helicity projection of the leading-trace, large-level correlators reproduces the kinematical and conformal dependence of the tree-level MHV leaf amplitudes in both theories. The Yang–Mills and gravitational coupling constants enter as independent inputs.</p>
+</section>
+<section id="string">
+<h2>What remains of the string?</h2>
+<p>There is a further use for the worldsheet description. The Knizhnik–Zamolodchikov equations and the worldsheet Ward identities constrain the correlation functions before we integrate over the insertion points. By an inverse Mellin transform we obtain differential equations involving the frequencies of the external particles.<sup><a href="#note10" id="ref10">[10]</a></sup></p>
+<p>The distinction between the two surfaces matters here too. The paper constructs a stress tensor on the boundary of AdS₃. Agreement of the scattering amplitudes in the sector we have examined does not by itself identify this operator with the physical celestial stress tensor of four-dimensional gravity.<sup><a href="#note11" id="ref11">[11]</a></sup></p>
+<p>In taking the limit of large <var>k</var> we have suppressed the oscillations of the string. What would we find were we to retain them? In particular, would the first correction at large but finite <var>k</var> reproduce a four-dimensional one-loop amplitude? <em>The tree-level result suggests this question and leaves it open.</em><sup><a href="#note12" id="ref12">[12]</a></sup></p>
+</section>
+<section id="references">
+<h2>Notes and references</h2>
+<p>Page and equation numbers refer to the <a href="paper.pdf">62-page manuscript</a>. The <a href="https://doi.org/10.1140/epjc/s10052-026-16618-8">published article</a> is open access.</p>
+<ol>
+<li id="note1"><a href="#ref1" aria-label="Return to text for note 1">↑</a> <a href="paper.pdf#page=5" target="_blank" rel="noopener">The scattering problem</a>, § I, pp. 5–7.</li>
+<li id="note2"><a href="#ref2" aria-label="Return to text for note 2">↑</a> <a href="paper.pdf#page=14" target="_blank" rel="noopener">Momentum conservation and the Mellin transform</a>, § II B 1, Eqs. (8)–(12).</li>
+<li id="note3"><a href="#ref3" aria-label="Return to text for note 3">↑</a> <a href="paper.pdf#page=6" target="_blank" rel="noopener">The two families of leaves</a>, p. 6 and <a href="paper.pdf#page=14">Eqs. (13)–(15)</a>.</li>
+<li id="note4"><a href="#ref4" aria-label="Return to text for note 4">↑</a> <a href="paper.pdf#page=12" target="_blank" rel="noopener">Integrated vertex operators</a>, Eq. (7). See also <a href="paper.pdf#page=27">§§ III B–C</a>, pp. 27–30.</li>
+<li id="note5"><a href="#ref5" aria-label="Return to text for note 5">↑</a> <a href="paper.pdf#page=37" target="_blank" rel="noopener">Boundary and worldsheet conformal dimensions</a>, § IV, p. 37.</li>
+<li id="note6"><a href="#ref6" aria-label="Return to text for note 6">↑</a> <a href="paper.pdf#page=46" target="_blank" rel="noopener">The minisuperspace limit</a>, Appendix A, Eqs. (A36)–(A38), and <a href="paper.pdf#page=16">Eq. (21)</a>.</li>
+<li id="note7"><a href="#ref7" aria-label="Return to text for note 7">↑</a> <a href="paper.pdf#page=15" target="_blank" rel="noopener">The current algebra and colour ordering</a>, Eqs. (18)–(22), pp. 15–16.</li>
+<li id="note8"><a href="#ref8" aria-label="Return to text for note 8">↑</a> <a href="paper.pdf#page=16" target="_blank" rel="noopener">The helicity projection for gluons</a>, Eqs. (23)–(29), pp. 16–17.</li>
+<li id="note9"><a href="#ref9" aria-label="Return to text for note 9">↑</a> <a href="paper.pdf#page=18" target="_blank" rel="noopener">The graviton vertex operators</a>, § II C, Eqs. (31)–(49), pp. 18–22.</li>
+<li id="note10"><a href="#ref10" aria-label="Return to text for note 10">↑</a> <a href="paper.pdf#page=30" target="_blank" rel="noopener">Differential equations for the amplitudes</a>, § III D, Eqs. (112)–(121), pp. 30–32.</li>
+<li id="note11"><a href="#ref11" aria-label="Return to text for note 11">↑</a> <a href="paper.pdf#page=9" target="_blank" rel="noopener">The two stress tensors</a>, pp. 9–11 and <a href="paper.pdf#page=33">§ III E</a>, pp. 33–36.</li>
+<li id="note12"><a href="#ref12" aria-label="Return to text for note 12">↑</a> <a href="paper.pdf#page=38" target="_blank" rel="noopener">Beyond tree level</a>, § IV, pp. 38–39.</li>
+</ol>
+<p>See also <a href="../2024.0001/">A Holographic Construction of MHV Graviton Amplitudes in Celestial CFT</a> and <a href="../2024.0002/">Partial Differential Equations for MHV Celestial Amplitudes in Liouville Theory</a>.</p>
+</section>
+</article>
+<section data-pane="abstract" id="abstract" aria-label="Original abstract">
+        <h2>Abstract</h2>
+<p>In a recent work, Ogawa et al. [1] proposed a model for celestial conformal field theory (CFT) based on the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mn>3</mn><mo>+</mo></msubsup><annotation encoding="application/x-tex">H_{3}^{+}</annotation></semantics></math>-Wess-Zumino-Novikov-Witten (WZNW) model. In this paper, we extend the model advanced by Ogawa et al. [1], demonstrating how it can holographically generate tree-level MHV scattering amplitudes for both gluons and gravitons when analytically continued to the ultra-hyperbolic four-dimensional Klein space <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">𝑲</mi><mo>≅</mo><msup><mi mathvariant="bold-italic">𝑹</mi><mrow><mn>2</mn><mo>,</mo><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\mathbf{K}\cong\mathbf{R}^{2,2}</annotation></semantics></math>, thereby offering an alternative to celestial Liouville theory.</p>
+<p>We construct a holographic dictionary in which vertex operators and conformal primaries in celestial CFT are derived from their worldsheet counterparts in Euclidean <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">d</mi><mi mathvariant="normal">S</mi></mrow><mn>3</mn></msub><annotation encoding="application/x-tex">\mathrm{AdS}_{3}</annotation></semantics></math> (bosonic) string theory. Within this dictionary, we derive the celestial stress-energy tensor, compute the two- and three-point functions, and determine the celestial operator product expansion (OPE).</p>
+<p>Additionally, we derive a system of partial differential equations that characterises the celestial amplitudes of our model, utilising the Knizhnik–Zamolodchikov (KZ) equations and worldsheet Ward identities. In the Appendix, we provide a concise introduction to the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mn>3</mn><mo>+</mo></msubsup><annotation encoding="application/x-tex">H_{3}^{+}</annotation></semantics></math>-WZNW model, with emphasis on its connection to Euclidean <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">d</mi><mi mathvariant="normal">S</mi></mrow><mn>3</mn></msub><annotation encoding="application/x-tex">\mathrm{AdS}_{3}</annotation></semantics></math> string theory.</p>
+<p class="actions"><a href="paper.pdf#page=1" target="_blank" rel="noopener">Read the paper <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="#overview">Return to the article</a></p>
+      </section>
+      <section data-pane="citation" id="citation" aria-label="Citation">
+        <h2>Citation</h2>
+<p>Igor Mol, <cite>Comments on Celestial CFT and AdS₃ String Theory</cite>, <a href="https://doi.org/10.1140/epjc/s10052-026-16618-8">The European Physical Journal C <b>86</b>, 1353 (2026)</a>.</p><p><a href="https://arxiv.org/abs/2410.02620v3">arXiv:2410.02620v3</a> · <a href="./">molXiv:hep-th/2024.0003</a></p>
+<div class="bibhead"><h3>BibTeX</h3><button id="copy" type="button"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Copy BibTeX</span></button></div>
+        <pre id="bib">@misc{Mol2024241002620,
+  author        = {Mol, Igor},
+  title         = {{Comments on Celestial CFT and $AdS_{3}$ String Theory}},
+  year          = {2024},
+  month         = oct,
+  archivePrefix = {arXiv},
+  eprint        = {2410.02620v3},
+  primaryClass  = {hep-th},
+  note          = {{arXiv}:2410.02620v3, {molXiv}:hep-th/2024.0003},
+  url           = {https://igormol-hep-th.github.io/molXiv/hep-th/2024.0003/}
+}
+</pre>
+        <p class="actions"><a href="citation.bib" download="Mol_Celestial_AdS3.bib"><svg class="icon download" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg> Download .bib</a><a href="#overview">Return to the article</a></p>
+      </section>
+      </div>
+    </div>
+  </main>
+</div>
+<footer class="frame"><a href="../../" target="_blank" rel="noopener">molXiv <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="../../encyclopedia.html">molXiv Encyclopedia</a><a href="#overview">Back to top ↑</a></footer>
+
+<script>
+function helicity(pair){
+ const pts=[[271,149],[175,53],[79,149],[175,245]], labels=[[293,154,'start','x₁ = 1'],[175,24,'middle','x₂ = i'],[57,154,'end','x₃ = −1'],[175,283,'middle','x₄ = −i']];
+ const p=pts[+pair[0]-1],q=pts[+pair[1]-1];
+ let s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300" role="img" aria-label="Four directions on the unit circle. Particles '+pair[0]+' and '+pair[1]+' have negative helicity."><rect width="350" height="300" fill="white"/><path stroke="#aab6c1" stroke-dasharray="3 4" d="M62 149H288 M175 36V262"/><circle cx="175" cy="149" r="96" fill="none" stroke="#303d4b" stroke-width="1.5"/>';
+ for(let i=0;i<48;i++)s+='<path stroke="#657583" d="M175 53v'+(i%3?3:6)+'" transform="rotate('+(i*7.5)+' 175 149)"/>';
+ s+='<path d="M271 149 L175 53 79 149 175 245 Z" fill="#e6eef6" fill-opacity=".38" stroke="#8da1b4" stroke-width="1.2"/><circle cx="175" cy="149" r="2.2" fill="#505f70"/><path stroke="#a13c22" stroke-width="2.7" d="M'+p.join(' ')+'L'+q.join(' ')+'"/>';
+ pts.forEach(([x,y],idx)=>{
+  const neg=pair.includes(String(idx+1)),[tx,ty,anchor,label]=labels[idx];
+  s+='<g transform="translate('+x+' '+y+')"><circle r="13.5" fill="'+(neg?'#a13c22':'#154d80')+'" stroke="#fff" stroke-width="2"/><path stroke="#fff" stroke-width="2" d="M-6 0H6'+(neg?'':' M0 -6V6')+'"/></g><text x="'+tx+'" y="'+ty+'" text-anchor="'+anchor+'" font-family="Georgia,serif" font-size="15" fill="#182334">'+label+'</text>';
+ });
+ return s+'</svg>';
+}
+if(typeof module!=='undefined')module.exports=helicity;
+
+(()=>{
+'use strict';
+const $=sel=>document.querySelector(sel), $$=sel=>Array.from(document.querySelectorAll(sel));
+const root=document.documentElement, mobile=matchMedia('(max-width:700px)'), drawer=matchMedia('(max-width:1020px)');
+const views=$$('[data-view]'),panes=$$('[data-pane]'),toc=$$('#chapters a'),rail=$('#chapters'),toggle=$('#toggle'),box=$('.margin'),reading=$('.reading');
+const files={};
+for(const script of $$('script[data-file]')){
+  try {
+    const src=atob(script.textContent.trim()), bytes=new Uint8Array(src.length);
+    for(let k=0;k<src.length;k++)bytes[k]=src.charCodeAt(k);
+    files[script.dataset.file]=URL.createObjectURL(new Blob([bytes],{type:script.dataset.type}));
+  }catch(_){}
+}
+for(const a of $$('a[data-path]')){
+  let [name,hash]=a.dataset.path.split('#');
+  if(files[name])a.href=files[name]+(hash?'#'+hash:'');
+}
+function contents(show){
+  rail.hidden=!show;
+  toggle.setAttribute('aria-expanded',show.toString());
+}
+contents(!drawer.matches);
+toggle.addEventListener('click',()=>contents(rail.hidden));
+drawer.addEventListener('change',()=>contents(!drawer.matches));
+let pane='article';
+function layout(){
+  if(mobile.matches){
+    if(pane==='article')$('#lead').after(box);
+    else box.remove();
+  }else reading.prepend(box);
+}
+mobile.addEventListener('change',layout);
+const anchored=toc.map(a=>$(a.hash));
+let scrollPending=false;
+function update(){
+  scrollPending=false;
+  let active=0;
+  if(pane==='article'){
+    for(let i=1;i<anchored.length;i++)if(anchored[i].getBoundingClientRect().top<=innerHeight*.25)active=i;
+    if(scrollY>100 && Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-3)active=toc.length-1;
+  }
+  toc.forEach((a,i)=>{if(pane==='article'&&i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+function scrollUpdate(){if(!scrollPending){scrollPending=true;requestAnimationFrame(update)}}
+addEventListener('scroll',scrollUpdate,{passive:true});
+addEventListener('resize',scrollUpdate);
+function showHash(first=false){
+  let id=location.hash.slice(1);
+  pane=['abstract','citation'].includes(id)?id:'article';
+  panes.forEach(s=>s.hidden=s.dataset.pane!==pane);
+  views.forEach(a=>{if(a.dataset.view===pane)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  layout();
+  if(drawer.matches)contents(false);
+  const target=document.getElementById(id);
+  if(!id||pane!=='article'||['overview','top','article'].includes(id)) {
+    if(!first||id)window.scrollTo(0,0);
+  }else if(target){
+    const detail=target.closest('details');if(detail)detail.open=true;
+    target.scrollIntoView({block:'start'});
+  }
+  update();
+}
+addEventListener('hashchange',()=>showHash());
+document.addEventListener('click',e=>{
+  let a=e.target.closest('a[href^="#"]');
+  if(a&&a.hash===location.hash&&!e.metaKey&&!e.ctrlKey){
+    e.preventDefault();showHash();
+  }
+});
+showHash(true);
+for(const button of $$('[data-pair]')){
+ button.onclick=()=>{
+  const pair=button.dataset.pair, fourth=(+pair[1]-pair[0]===2)?16:-4;
+  for(const b of $$('[data-pair]'))b.setAttribute('aria-pressed',String(b===button));
+  $('.drawing').innerHTML=helicity(pair);
+  for(const sub of $$('.values .r'))sub.textContent=pair[0];
+  for(const sub of $$('.values .s'))sub.textContent=pair[1];
+  $('#gauge').textContent=String(fourth).replace('-','−');
+  $('#grav').textContent=String(fourth**2);
+ };
+}
+const display=$('#display'),settings=$('#settings');
+function appearance(open){settings.hidden=!open;display.setAttribute('aria-expanded',String(open))}
+display.onclick=()=>appearance(settings.hidden);
+for(const el of $$('#settings input')){
+  try{if(localStorage.getItem('molxiv.ads3.'+el.name)===el.value)el.checked=true}catch(_){}
+  if(el.checked)root.dataset[el.name]=el.value;
+  el.onchange=()=>{
+    root.dataset[el.name]=el.value;
+    try{localStorage.setItem('molxiv.ads3.'+el.name,el.value)}catch(_){}
+    scrollUpdate();
+  }
+}
+$('#print').onclick=()=>window.print();
+let collapsed=[];
+addEventListener('beforeprint',()=>{collapsed=$$('details:not([open])');collapsed.forEach(el=>el.open=true)});
+addEventListener('afterprint',()=>{collapsed.forEach(el=>el.open=false);collapsed=[]});
+const copy=$('#copy');
+let timer;
+copy.onclick=async()=>{
+  const bib=$('#bib'),text=bib.textContent;
+  let success=false;
+  try{await navigator.clipboard.writeText(text);success=true}
+  catch(_){
+    const selection=getSelection(),range=document.createRange();
+    range.selectNodeContents(bib);selection.removeAllRanges();selection.addRange(range);
+    try{success=document.execCommand('copy')}catch(_){}
+    if(success)selection.removeAllRanges();
+  }
+  copy.querySelector('span').textContent=success?'Copied':'Selected for copying';
+  clearTimeout(timer);timer=setTimeout(()=>copy.querySelector('span').textContent='Copy BibTeX',2600);
+};
+const find=$('.find'),query=$('#search'),results=$('#results'),smallSearch=$('#mobile-search');
+const entries=$$('.text h2,.text p:not(.actions),.text li,.text summary, #bib').map((node)=>{
+  const sec=node.closest('section');
+  const title=sec.querySelector('h2')?.textContent||'Overview';
+  const txt=node.textContent.replace(/\s+/g,' ').replace(/\[\d+\]/g,'').trim();
+  const id=sec.id==='lead'?'overview':sec.id;
+  return {node,id,title,txt};
+});
+let matches=[],cursor=-1,flash;
+function showSearch(open){
+  find.classList.toggle('active',open);smallSearch.setAttribute('aria-expanded',String(open));
+  if(open)query.focus();else{closeSearch();query.blur()}
+}
+smallSearch.onclick=()=>showSearch(!find.classList.contains('active'));
+function closeSearch(){
+  results.hidden=true;cursor=-1;query.setAttribute('aria-expanded','false');query.removeAttribute('aria-activedescendant');
+}
+function go(i){
+  const item=matches[i];if(!item)return;
+  showSearch(false);
+  if(location.hash!=='#'+item.id)history.pushState(null,'','#'+item.id);
+  showHash();
+  if(item.node.closest('details'))item.node.closest('details').open=true;
+  item.node.scrollIntoView({block:'center'});
+  $$('.locate').forEach(t=>t.classList.remove('locate'));
+  item.node.classList.add('locate');
+  clearTimeout(flash);flash=setTimeout(()=>item.node.classList.remove('locate'),3000);
+}
+function search(){
+  const q=query.value.trim().toLocaleLowerCase();
+  results.replaceChildren();closeSearch();
+  matches=[];if(!q)return;
+  matches=entries.filter(x=>x.txt.toLocaleLowerCase().includes(q)).sort((a,b)=>Number(b.node.tagName==='H2')-Number(a.node.tagName==='H2'));
+  matches.forEach((m,i)=>{
+    const b=document.createElement('button'),t=document.createElement('b'),s=document.createElement('span');
+    const at=m.txt.toLocaleLowerCase().indexOf(q),start=Math.max(0,at-32),end=Math.min(m.txt.length,at+q.length+58);
+    b.type='button';b.id='match-'+i;b.setAttribute('role','option');b.setAttribute('aria-selected','false');
+    t.textContent=m.title;
+    s.textContent=(start?'…':'')+m.txt.slice(start,end)+(end<m.txt.length?'…':'');
+    b.append(t);if(m.txt!==m.title)b.append(s);b.onclick=()=>go(i);results.append(b);
+  });
+  if(!matches.length){const p=document.createElement('p');p.textContent='No matches in this article.';results.append(p)}
+  results.hidden=false;results.scrollTop=0;query.setAttribute('aria-expanded','true');
+}
+query.oninput=search;query.onfocus=search;query.onclick=search;
+query.onkeydown=e=>{
+  if(e.key==='Enter'&&matches.length){e.preventDefault();go(Math.max(0,cursor))}
+  if(['ArrowDown','ArrowUp'].includes(e.key)&&matches.length){
+    e.preventDefault();
+    if(cursor<0)cursor=e.key==='ArrowDown'?0:matches.length-1;
+    else cursor=(cursor+(e.key==='ArrowDown'?1:-1)+matches.length)%matches.length;
+    [...results.children].forEach((b,i)=>b.setAttribute('aria-selected',String(i===cursor)));
+    query.setAttribute('aria-activedescendant','match-'+cursor);
+    results.children[cursor].scrollIntoView({block:'nearest'});
+  }
+};
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,textarea,[contenteditable]')){
+    e.preventDefault();window.scrollTo(0,0);showSearch(true);query.select();
+  }
+  if(e.key==='Escape'){
+    if(!settings.hidden){appearance(false);display.focus()}
+    if(!results.hidden||document.activeElement===query||find.classList.contains('active'))showSearch(false)
+  }
+});
+function outside(e){
+  if(!find.contains(e.target)&&!smallSearch.contains(e.target))closeSearch();
+  if(!e.target.closest('.appear'))appearance(false)
+}
+document.addEventListener('click',outside);document.addEventListener('focusin',outside);
+})();
+
+</script>
+</body>
+</html>

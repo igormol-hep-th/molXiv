@@ -4,9 +4,9 @@
 
 ## Papers
 
-**[hep-th/2026.0004 · The Googly Problem for Kerr Spacetime from a Single Twistor Space](https://igormol-hep-th.github.io/molXiv/hep-th/2026.0004/)**  
-Igor Mol · 31 December 2026 · **Working draft**  
-[PDF](hep-th/2026.0004/paper.pdf) · [LaTeX](hep-th/2026.0004/paper.tex) · [BibTeX](hep-th/2026.0004/citation.bib)
+**[hep-th/2027.0001 · The Twistor Reconstruction of Kerr Spacetime](https://igormol-hep-th.github.io/molXiv/hep-th/2027.0001/)**  
+Igor Mol · 1 January 2027 · **Working draft**  
+[PDF](hep-th/2027.0001/paper.pdf) · [LaTeX](hep-th/2027.0001/paper.tex) · [BibTeX](hep-th/2027.0001/citation.bib) · [Zenodo](https://doi.org/10.5281/zenodo.25867194)
 
 **[hep-th/2026.0001 · Can the Celestial Stress Tensor Fail to Generate Rotations?](https://igormol-hep-th.github.io/molXiv/hep-th/2026.0001/)**  
 Igor Mol · 28 December 2026  

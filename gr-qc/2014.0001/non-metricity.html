@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<link rel="canonical" href="https://igormol-hep-th.github.io/molXiv/gr-qc/2014.0001/non-metricity.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Non-Metricity Formulation of General Relativity — Igor Mol</title>
+<meta name="author" content="Igor Mol">
+<meta name="description" content="Can we account for the tides raised by a black hole using a connection whose curvature and torsion vanish identically? An illustrated introduction to non-metricity in General Relativity.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUzMjQ4IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMjEgMzIgMzIpIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyMy44IiBzdHJva2Utd2lkdGg9IjEuMjUiLz48cGF0aCBkPSJNMzIgM3Y1OE04LjIgMzJoNDcuNiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSI2LjYiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIxMy4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxlbGxpcHNlIGN4PSIzMiIgY3k9IjMyIiByeD0iMTguNjUiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIyMi4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxwYXRoIGQ9Ik04Ljg0IDM3LjUgUTMyIDM4Ljc3IDU1LjE2IDM3LjUiIHN0cm9rZS13aWR0aD0iLjcyIi8+PHBhdGggZD0iTTguODQgMjYuNSBRMzIgMjUuMjMgNTUuMTYgMjYuNSIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgNDIuNyBRMzIgNDUuMTYgNTMuMjYgNDIuNyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgMjEuMyBRMzIgMTguODQgNTMuMjYgMjEuMyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgNDcuNCBRMzIgNTAuOTQgNTAuMTUgNDcuNCIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgMTYuNiBRMzIgMTMuMDYgNTAuMTUgMTYuNiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgNTEuMiBRMzIgNTUuNjIgNDYuMDYgNTEuMiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgMTIuOCBRMzIgOC4zOCA0Ni4wNiAxMi44IiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiA1NC4wIFEzMiA1OS4wNiA0MS4wOCA1NC4wIiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiAxMC4wIFEzMiA0Ljk0IDQxLjA4IDEwLjAiIHN0cm9rZS13aWR0aD0iLjcyIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzLjIiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjYwLjgiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48L2c+CiAgICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtMzIgMzIgMzIpIj48cGF0aCBkPSJNOC41IDI2LjJDLTQgMzAgLjEgMzYgMTEgMzguN0MyMSA0MS4yIDQzIDQxLjIgNTMgMzguN0M2NSAzNS43IDY3IDI5LjUgNTUuNSAyNi4yIiBzdHJva2Utd2lkdGg9IjEuNzUiLz48cGF0aCBkPSJNMi4zIDMzLjFDNiAyNC4xIDU4IDIzLjEgNjEuNyAzMy4xIiBzdHJva2UtZGFzaGFycmF5PSIxLjEgMS41NSIgc3Ryb2tlLXdpZHRoPSIuODgiLz48Y2lyY2xlIGN4PSI0OSIgY3k9IjM5LjQiIHI9IjIuMyIgZmlsbD0iIzFlMzI0OCIvPjwvZz48L3N2Zz4=">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#fff;--surface:#f8f9fb;--stripe:#e5ebf2;--ink:#202429;--title:#14171b;--muted:#555f6b;--link:#24559c;--visited:#4b4f92;--edge:#a9b3bf;--rule:#cdd3db;--warm:#a73e24;--marked:#fff0aa;--size:17px;--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;--gap:clamp(34px,3.1vw,55px);--rail:clamp(182px,15.1vw,222px);--right:clamp(280px,22.9vw,340px)}
+:root[data-size=small]{--size:15px}
+:root[data-size=large]{--size:20px}
+:root[data-mode=paper]{--bg:#f9f4e8;--surface:#f4ecdc;--stripe:#eae0cc;--ink:#332c23;--muted:#625446;--title:#241c15;--edge:#b4a791;--rule:#d4c7af;--link:#24538c}
+:root[data-mode=dark]{color-scheme:dark;--bg:#171a1e;--surface:#20252b;--stripe:#303b49;--ink:#e2e6e9;--title:#fafafa;--muted:#b4bcc7;--edge:#5d6978;--rule:#424b57;--link:#93bbff;--warm:#ffac90;--marked:#5d4c0f}
+html{scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,blockquote,figure,dl,dd,ol,fieldset{margin:0}
+button,input{font:inherit;color:inherit}
+button{border:0;cursor:pointer;background:none;padding:0;display:inline-flex;align-items:center;gap:7px}
+a{color:var(--link);text-decoration:none}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:.16em}
+:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+[hidden]{display:none!important}
+svg.icon{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0;vertical-align:middle;pointer-events:none}
+svg.external{width:.9em;height:.9em;vertical-align:-.07em}
+.skip{position:absolute;z-index:200;left:16px;top:-80px;background:var(--bg);padding:8px 16px}
+.skip:focus{top:6px}
+.frame{width:calc(100% - clamp(60px,8.2vw,152px));max-width:1450px;margin-inline:auto}
+.mast{border-bottom:1px solid var(--rule)}
+.utility{min-height:89px;display:grid;grid-template-columns:var(--rail) minmax(240px,1fr) auto;align-items:center;column-gap:var(--gap);position:relative}
+.brand{display:flex;align-items:center;gap:11px;color:var(--title);width:fit-content}
+.brand:hover,.views a:hover,.downloads a:hover{text-decoration:none}
+.brand>svg{flex:none;width:58px;height:58px}
+.brand>span{font:normal 34px/.99 'Times New Roman',serif;letter-spacing:-1.55px}
+.brand small{display:block;font:normal 12px/1.1 var(--serif);letter-spacing:.08px;white-space:nowrap;margin-top:4px}
+.find{position:relative;width:min(100%,448px);z-index:75}
+.search-box{display:flex;align-items:center;gap:10px;border:1px solid var(--edge);border-radius:3px;height:39px;padding:0 11px}
+.search-box:focus-within{outline:1px solid var(--link);border-color:var(--link)}
+.search-box .icon{color:var(--muted);width:19px;height:19px}
+.search-box input{width:100%;min-width:0;border:none;background:transparent;font-size:15px;line-height:1.3;padding:4px 0;outline:0}
+.search-box input::placeholder{color:var(--muted);opacity:.92}
+.search-box kbd{font:14px/1 var(--sans);border:1px solid var(--rule);color:var(--muted);padding:3px 6px;background:var(--surface);border-radius:3px}
+.search-box:focus-within kbd{display:none}
+.settings,.results{border:1px solid var(--rule);box-shadow:0 4px 15px #0d25441e;background:var(--bg);position:absolute;top:calc(100% + 8px);font-size:14px;z-index:80}
+.results{left:0;width:100%;max-height:65vh;overflow:auto}
+.results button,.results p{display:block;padding:10px 13px;text-align:left;width:100%;line-height:1.4}
+.results button{border-bottom:1px solid var(--rule)}
+.results button:hover,.results button[aria-selected=true]{background:var(--stripe);text-decoration:none}
+.results b,.results span{display:block}
+.results b{color:var(--link)}
+.results span{font-size:13px;margin-top:3px}
+.tools,.tools button{display:flex;align-items:center}
+.tools{gap:25px;font-size:14px;line-height:1.2}
+.tools button{min-height:37px;gap:8px}
+#mobile-search{display:none}
+.aa{font:21px/1 var(--serif);letter-spacing:-.7px}
+.appear{position:relative}
+.chev.icon{width:14px;height:14px;stroke-width:2}
+button[aria-expanded=true] .chev{transform:rotate(180deg)}
+.settings{padding:18px 20px;width:198px;right:0}
+.settings fieldset{padding:0;border:0;display:flex;flex-direction:column;gap:10px}
+.settings fieldset+fieldset{margin-top:22px}
+.settings legend{border-bottom:1px solid var(--rule);width:100%;font-weight:600;padding:0 0 7px;margin-bottom:12px}
+.settings label{display:flex;align-items:center;gap:9px;cursor:pointer}
+.settings input{margin:0;accent-color:var(--link)}
+.layout{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);column-gap:var(--gap);margin-top:38px}
+#rail{min-width:0;align-self:stretch}
+#toc{position:sticky;top:2rem;padding-top:7px;max-height:calc(100vh - 3rem);overflow-y:auto;font-size:14px;line-height:1.38;scrollbar-width:thin}
+#toggle,.paperlinks h2{font-size:15px;color:var(--title);font-weight:650;padding:0 0 11px;border-bottom:1px solid var(--rule);width:100%}
+#toggle{gap:9px;text-align:left}
+#toggle:hover{color:var(--link);text-decoration:none}
+#toggle .chev{margin-left:auto;color:var(--muted)}
+#chapters{display:flex;flex-direction:column;padding-top:11px}
+#chapters a{padding:8px 0 8px 13px;border-left:2px solid transparent;color:var(--link)}
+#chapters a[aria-current]{font-weight:600;color:var(--title);border-color:var(--link)}
+.paperlinks{margin-top:38px}
+.paperlinks a{display:flex;justify-content:space-between;gap:6px;padding:7px 0}
+.paperlinks a:first-of-type{margin-top:8px}
+.paperlinks a span{color:var(--muted);font-size:13px;white-space:nowrap}
+main,.reading,.text{min-width:0}
+h1,.text h2{color:var(--title);font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(36px,3.05vw,48px);line-height:1.14;letter-spacing:-.026em;text-wrap:balance}
+.byline{display:flex;flex-wrap:wrap;gap:5px 11px;font:14px/1.45 var(--sans);align-items:baseline;color:var(--muted);margin-top:13px}
+.byline a:first-child{font-size:16px}
+.byline i{color:var(--muted);font-style:normal}
+.record{white-space:nowrap}
+.toolbar{display:flex;justify-content:space-between;align-items:stretch;border-bottom:1px solid var(--edge);border-top:1px solid var(--rule);margin:23px 0 24px;gap:10px;min-height:46px}
+.views,.downloads{display:flex;align-items:stretch;gap:23px;line-height:1.1}
+.toolbar a{display:flex;align-items:center;position:relative;white-space:nowrap;font-size:15px;padding:13px 0 12px}
+.views a[aria-current]{color:var(--title);font-weight:600}
+.views a:after,.downloads a:after{content:'';height:2px;position:absolute;bottom:-1px;left:0;right:0}
+.toolbar a:hover:after{background:var(--link)}
+.views a[aria-current]:after{background:var(--title)}
+.downloads a{font-size:14px}
+.downloads .icon{margin-right:6px;width:18px;height:18px}
+.downloads a:first-child .icon{color:var(--warm)}
+.downloads a span{margin-left:.24em}
+.reading{display:grid;grid-template-columns:minmax(0,1fr) var(--right);gap:clamp(27px,2.85vw,49px);align-items:start}
+.margin{grid-column:2;grid-row:1;margin-top:4px;border:1px solid var(--edge);padding:6px;font-size:14px;background:var(--surface)}
+.margin h2{font-weight:650;font-size:15px;line-height:1.4;text-align:center;color:var(--title);background:var(--stripe);padding:7px 3px}
+.drawing{background:#fff}
+.drawing svg{display:block;width:100%;height:auto;margin:auto;max-height:347px}
+.adjust{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 9px;border-block:1px solid var(--rule)}
+.adjust output{font:17px/1.25 var(--serif);min-width:67px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.adjust button{color:var(--link);min-height:24px;min-width:21px}
+.adjust input{flex:1;width:0;min-width:25px;margin:0;accent-color:var(--link);cursor:pointer;height:4px}
+figcaption{line-height:1.48;padding:12px 9px 15px;font-size:14px}
+.blue{color:var(--link)}.rust{color:var(--warm)}
+figcaption .blue,figcaption .rust{font-weight:600}
+.info dl{margin:13px 9px 9px;line-height:1.4;display:grid;grid-template-columns:auto 1fr;gap:9px 13px}
+.info dt{font-weight:600}
+.text{grid-column:1;grid-row:1;font-size:var(--size);line-height:1.63;overflow-wrap:break-word}
+.text p{margin-bottom:.94em}
+.text a{overflow-wrap:anywhere}
+.text h2{font-size:1.75em;line-height:1.25;letter-spacing:-.015em;border-bottom:1px solid var(--rule);padding-bottom:.2em;margin:1.32em 0 .56em;text-wrap:pretty}
+.text h3{font-weight:600;font-size:1.1em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.text strong{font-weight:650;color:var(--title)}
+.text sup:not(.equation sup){font-size:.69em;line-height:0;margin-left:.12em;vertical-align:super;white-space:nowrap}
+.text sup a{font-weight:500}
+var,.math,.equation{font-family:'Times New Roman','Cambria Math',serif}
+var,.math{font-size:1.1em;line-height:1}
+.equation{font-size:1.29em;line-height:1.5;text-align:center;margin:1.02em 0 1.15em;letter-spacing:.012em}
+.math var,.equation var{font-size:1em}
+.equation sub,.equation sup,.math sub{font-size:.65em;line-height:0}
+.equation sup{vertical-align:super}
+.pair{display:flex;gap:clamp(20px,4vw,66px);justify-content:center;flex-wrap:wrap;margin-top:1.25em}
+.pair>span,.compact>span{white-space:nowrap}
+.frac{display:inline-flex;vertical-align:middle;flex-direction:column;line-height:1.27;align-items:stretch;text-align:center}
+.frac>span{padding:0 .25em}
+.frac>span:first-child{border-bottom:1px solid;margin-bottom:.1em}
+details{margin:1.25em 0;border:1px solid var(--rule);background:var(--surface)}
+details summary{cursor:pointer;padding:.85em 1.05em;color:var(--link);font-size:.92em;font-weight:600;line-height:1.4}
+details summary:hover{text-decoration:underline}
+details summary::marker{font-size:.88em}
+details>div{padding:.2em 1.1em .3em;font-size:.96em}
+blockquote{margin:1.5em 0 1.4em .45em;border-left:3px solid var(--edge);font:italic 1.28em/1.52 var(--serif);padding:.08em .7em .08em 1.12em;color:var(--title)}
+blockquote cite{display:block;margin-top:.82em;font:normal .67em/1.4 var(--sans);color:var(--muted)}
+#references ol{padding-left:1.3em;font-size:.88em}
+#references li{padding-left:.24em;margin-bottom:.74em}
+#references li>a:first-child{font-weight:600;margin-right:.28em}
+#references li:target,sup:target,.locate{background:var(--marked);box-shadow:0 0 0 4px var(--marked)}
+.bibhead,.actions{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.bibhead{margin-top:1.75em}
+#copy,.actions{font-size:15px;color:var(--link)}
+#bib{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);background:var(--surface);padding:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+body>footer{border-top:1px solid var(--rule);padding:19px 0 26px;display:flex;gap:17px;align-items:center;color:var(--muted);font-size:14px;margin-top:60px}
+footer a:last-child{margin-left:auto}
+@media(min-width:1700px){:root{--size:18px}}
+@media(max-width:1190px){
+:root{--gap:27px;--rail:173px;--right:273px}
+.frame{width:94%}
+.layout{margin-top:30px}
+.brand{gap:7px}.brand>svg{width:51px;height:51px}
+.brand>span{font-size:31px}
+#toc{font-size:13.5px}
+#chapters a{padding-left:9px}
+.reading{gap:25px}
+}
+@media(max-width:1020px){
+.utility{grid-template-columns:175px 1fr auto;min-height:78px}
+.layout{display:block;margin-top:21px}
+#rail{position:relative;z-index:10}
+#toc{position:relative;top:0;overflow:visible;padding:0;max-height:none;margin:0 0 9px}
+.toc-head{display:flex}
+#toggle{width:auto;border:0;padding:4px 0;color:var(--link);font-size:14px;font-weight:550}
+#chapters{margin:4px 0 14px;border-block:1px solid var(--rule);padding:8px 0;display:grid;grid-template-columns:1fr 1fr}
+.paperlinks{display:none}
+h1{font-size:clamp(33px,4.05vw,41px)}
+.frame{width:92%}
+.margin{font-size:13px}
+.tools{gap:20px}
+}
+@media(max-width:840px){
+.tool-name{display:none}
+.utility{column-gap:25px}
+.reading{display:block}
+.margin{float:right;margin:5px 0 18px 24px;width:38%;min-width:251px}
+.reading:after{display:block;clear:both;content:''}
+.info dl{margin-inline:6px;column-gap:8px}
+.text h2{overflow:hidden}
+.text{font-size:calc(var(--size) - .5px)}
+.toolbar{margin:19px 0 20px}
+}
+@media(max-width:700px){
+.utility{min-height:70px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand>svg{width:45px;height:45px}.brand>span{font-size:28px}.brand small{font-size:11px;margin-top:3px}
+.tools{gap:19px}.tools button{gap:4px}
+.tools .icon:not(.chev){width:21px;height:21px}
+.find{display:none;order:3;width:100%;padding-bottom:12px}
+.find.active{display:block}
+.find .results{top:calc(100% - 7px)}
+.search-box input{font-size:16px}
+.search-box kbd{display:none}
+#mobile-search{display:inline-flex}
+#display .chev{display:none}
+.settings{right:-40px}
+.layout{margin-top:16px}
+#toc{margin-bottom:11px}
+.frame{width:calc(100% - 38px)}
+h1{font-size:clamp(30px,6.55vw,37px);line-height:1.12;letter-spacing:-.02em}
+.byline{font-size:13px;gap:4px 8px;margin-top:11px}
+.byline a:first-child{font-size:14px}
+.toolbar{margin:17px 0 18px;min-height:42px}
+.views,.downloads{gap:15px}
+.downloads .icon{width:16px;height:16px;margin-right:4px}
+.toolbar a{font-size:14px}
+.downloads a span{display:none}
+.margin{float:none;margin:0 auto 24px;width:min(100%,365px);min-width:0}
+.info{display:none}
+.text{font-size:var(--size);line-height:1.57}
+.text h2{font-size:1.58em;margin-top:1.1em}
+#lead p:last-child{margin-bottom:1.45em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.equation{font-size:1.16em}
+body>footer{font-size:13px;gap:10px;flex-wrap:wrap}
+footer span{display:none}
+.adjust{padding:13px}
+}
+@media(max-width:485px){
+.toolbar{flex-direction:column;gap:0;border:0}
+.views,.downloads{border-bottom:1px solid var(--rule);gap:24px}
+.views{border-color:var(--edge)}
+.downloads{justify-content:space-between;gap:8px}
+.downloads a span{display:inline}
+.toolbar a{padding:11px 0}
+.byline i:last-of-type{display:none}.record{width:100%}
+#chapters{grid-template-columns:1fr}
+}
+@media(max-width:355px){.downloads a span{display:none}.tools{gap:13px}.frame{width:92%}.tools button{gap:0}}
+@media print{
+:root,:root[data-mode]{--ink:#111;--title:#000;--link:#111;--muted:#333;--surface:white;--bg:white;--rule:#aaa;--size:11pt}
+@page{margin:17mm}
+.mast,#rail,.toolbar,.adjust,.info,.actions,#copy,body>footer,.skip{display:none!important}
+.layout,.reading{display:block!important;margin:0}
+.frame{width:100%}
+h1{font-size:23pt}
+.byline{margin-bottom:18pt;font-size:10pt}
+.text{font-size:11pt;line-height:1.38}
+.margin{float:right;width:33%;margin:3pt 0 9pt 15pt;break-inside:avoid}
+figcaption,.margin h2{font-size:9pt}
+.text h2{break-after:avoid}
+details,.equation,blockquote,li{break-inside:avoid}
+details summary{color:#111;padding:.6em 1em}
+#bib{font-size:9pt}
+p{widows:3;orphans:3}
+}
+
+.readout{display:flex;justify-content:space-between;align-items:baseline;padding:7px 9px;line-height:1.4;border-bottom:1px solid var(--rule)}
+.readout span+span{font:19px/1.3 var(--serif);font-variant-numeric:tabular-nums}
+#strength{font:inherit}
+.tide{display:grid;grid-template-columns:repeat(3,auto);justify-content:center;gap:.35em .9em;align-items:baseline}
+.tide>div{display:contents}
+.tide span{white-space:nowrap;text-align:left}
+.tide span:first-child{font:500 .72em var(--sans);color:var(--muted)}
+@media(max-width:550px){.tide{font-size:1.1em;column-gap:.55em}}
+@media(max-width:395px){.tide{grid-template-columns:repeat(2,auto)}.tide span:first-child{grid-column:span 2;text-align:center}}
+.info dd{min-width:0;overflow-wrap:anywhere}
+.text .math{white-space:nowrap}
+.text math{font-size:1.03em}
+.adjust input{height:22px}
+.adjust output{min-width:60px}
+
+.text sub{line-height:0}
+@media print{.readout{break-inside:avoid}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="i-search"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></g><g id="i-print"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></g><g id="i-chev"><path d="m5 9 7 7 7-7"/></g><g id="i-list"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></g><g id="i-reset"><path d="M3.5 4.5V10h5.6M4 9.5a8 8 0 1 1 .8 7"/></g><g id="i-external"><path d="M5 4h4M5 4H3v17h17v-6M13 3h8v8M21 3 9 15" stroke-width="1.85"/></g><g id="i-download"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></g><g id="i-code"><path d="m7 6-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></g><g id="i-quote"><path d="M4 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4H4zM14 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4h-3z" fill="currentColor" stroke-width="1.1"/></g><g id="i-copy"><rect x="8" y="8" width="13" height="13" rx="1.6"/><path d="M16 5V3H3v13h2"/></g><g id="i-pdf"><path d="M5 2h9l5.3 5.3V22H5zM14 2v6h5"/><path d="M8.2 18.4c2.2-2.5 4.7-9 3.7-9.7-1.6-.5-1.2 5.7 3.4 6.9 2.9.7 1.8-2.4-2.1-1.1-3.8 1.2-6.9 2.7-5 3.9Z" stroke-width="1.25"/></g></defs></svg>
+<a class="skip" href="#main">Skip to article</a>
+<header class="mast" id="top">
+  <div class="frame utility">
+    <a class="brand" href="../../encyclopedia.html" aria-label="molXiv Encyclopedia"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true"><g transform="rotate(21 32 32)"><circle cx="32" cy="32" r="23.8" stroke-width="1.25"/><path d="M32 3v58M8.2 32h47.6" stroke-width="1.05"/><ellipse cx="32" cy="32" rx="6.6" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="13.1" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="18.65" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="22.1" ry="23.8" stroke-width=".7"/><path d="M8.84 37.5 Q32 38.77 55.16 37.5" stroke-width=".72"/><path d="M8.84 26.5 Q32 25.23 55.16 26.5" stroke-width=".72"/><path d="M10.74 42.7 Q32 45.16 53.26 42.7" stroke-width=".72"/><path d="M10.74 21.3 Q32 18.84 53.26 21.3" stroke-width=".72"/><path d="M13.85 47.4 Q32 50.94 50.15 47.4" stroke-width=".72"/><path d="M13.85 16.6 Q32 13.06 50.15 16.6" stroke-width=".72"/><path d="M17.94 51.2 Q32 55.62 46.06 51.2" stroke-width=".72"/><path d="M17.94 12.8 Q32 8.38 46.06 12.8" stroke-width=".72"/><path d="M22.92 54.0 Q32 59.06 41.08 54.0" stroke-width=".72"/><path d="M22.92 10.0 Q32 4.94 41.08 10.0" stroke-width=".72"/><circle cx="32" cy="3.2" r="1.55" fill="currentColor"/><circle cx="32" cy="60.8" r="1.55" fill="currentColor"/></g>
+    <g transform="rotate(-32 32 32)"><path d="M8.5 26.2C-4 30 .1 36 11 38.7C21 41.2 43 41.2 53 38.7C65 35.7 67 29.5 55.5 26.2" stroke-width="1.75"/><path d="M2.3 33.1C6 24.1 58 23.1 61.7 33.1" stroke-dasharray="1.1 1.55" stroke-width=".88"/><circle cx="49" cy="39.4" r="2.3" fill="currentColor"/></g></svg><span>molXiv<small>Encyclopedia</small></span></a>
+    <div class="find" role="search">
+      <div class="search-box"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="search" placeholder="Search this article" aria-label="Search this article" autocomplete="off" autocapitalize="off" spellcheck="false" aria-controls="results" aria-expanded="false" role="combobox" aria-autocomplete="list"><kbd>/</kbd></div>
+      <div class="results" role="listbox" id="results" aria-label="Search results" hidden></div>
+    </div>
+    <div class="tools">
+      <button id="mobile-search" aria-label="Search this article" aria-expanded="false"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg></button>
+      <div class="appear">
+        <button id="display" aria-label="Appearance" aria-expanded="false" aria-controls="settings"><span class="aa">Aa</span><span class="tool-name">Appearance</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div id="settings" class="settings" hidden>
+          <fieldset><legend>Text size</legend>
+            <label><input type="radio" name="size" value="small">Small</label>
+            <label><input type="radio" name="size" value="standard" checked>Standard</label>
+            <label><input type="radio" name="size" value="large">Large</label>
+          </fieldset>
+          <fieldset><legend>Colour</legend>
+            <label><input type="radio" name="mode" value="light" checked>Light</label>
+            <label><input type="radio" name="mode" value="paper">Sepia</label>
+            <label><input type="radio" name="mode" value="dark">Dark</label>
+          </fieldset>
+        </div>
+      </div>
+      <button id="print" aria-label="Print this page"><svg class="icon print" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-print"/></svg><span class="tool-name">Print</span></button>
+    </div>
+  </div>
+</header>
+<div class="frame layout">
+  <aside id="rail">
+    <nav aria-label="Table of contents" id="toc">
+      <div class="toc-head"><button id="toggle" aria-expanded="true" aria-controls="chapters"><svg class="icon list" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-list"/></svg><span>Contents</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button></div>
+      <div id="chapters">
+<a href="#overview" aria-current="location">Overview</a>
+<a href="#transport">Parallel transport</a>
+<a href="#coframe">The law of free fall</a>
+<a href="#equations">Gravity in a vacuum</a>
+<a href="#tides">The fate of the ring</a>
+<a href="#references">Notes and references</a>
+</div>
+<div class="paperlinks"><h2>In the paper</h2>
+<a href="paper.pdf#page=2" target="_blank" rel="noopener">Introduction <span>p. 2</span></a>
+<a href="paper.pdf#page=10" target="_blank" rel="noopener">NM connections <span>p. 10</span></a>
+<a href="paper.pdf#page=19" target="_blank" rel="noopener">Field equations <span>p. 19</span></a>
+<a href="paper.pdf#page=26" target="_blank" rel="noopener">Proposition 44 <span>p. 26</span></a>
+<a href="paper.pdf#page=27" target="_blank" rel="noopener">Discussion <span>p. 27</span></a>
+</div>
+</nav>
+  </aside>
+  <main id="main">
+    <header class="titleblock" id="overview">
+      <h1>The Non-Metricity Formulation of General Relativity</h1>
+      <p class="byline"><a href="../../" target="_blank" rel="noopener">Igor Mol</a><i>·</i><time datetime="2014-05-30">30 May 2014</time><i>·</i><a class="record" href="./" target="_blank" rel="noopener">molXiv:gr-qc/2014.0001 <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+      <div class="toolbar">
+        <nav class="views" aria-label="Article views">
+          <a href="#overview" data-view="article" aria-current="page">Article</a>
+          <a href="#abstract" data-view="abstract">Abstract</a>
+          <a href="#citation" data-view="citation">Cite</a>
+        </nav>
+        <nav class="downloads" aria-label="Manuscript files">
+          <a href="paper.pdf" target="_blank" rel="noopener" title="Open the complete paper (35 pages)"><svg class="icon pdf" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pdf"/></svg>PDF</a>
+          <a href="https://arxiv.org/src/1406.0737v3" target="_blank" rel="noopener" title="Download the complete LaTeX source"><svg class="icon code" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg>LaTeX<span> source</span></a>
+          <a href="citation.bib" download="Mol_NonMetricity.bib" title="Download the BibTeX citation"><svg class="icon quote" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</a>
+        </nav>
+      </div>
+    </header>
+    <div class="reading">
+      <aside class="margin" aria-label="Illustration and manuscript details">
+        <figure class="plate" id="ring"><h2>Tides in free fall</h2>
+<div class="drawing"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300" role="img" aria-labelledby="ringTitle ringDesc"><title id="ringTitle">Tidal accelerations in a freely falling ring</title><desc id="ringDesc">At radius 3 times the mass, particles on the horizontal diameter accelerate apart. Those on the vertical diameter accelerate towards one another at half that rate.</desc><g transform="translate(175 139)"><circle r="82" fill="#f6f8fb" stroke="#76889a" stroke-width="1.2"/><g stroke="#8e9eac" stroke-width=".85"><path transform="rotate(0)" d="M0 -85v-6"/><path transform="rotate(4.5)" d="M0 -85v-2.5"/><path transform="rotate(9)" d="M0 -85v-2.5"/><path transform="rotate(13.5)" d="M0 -85v-2.5"/><path transform="rotate(18)" d="M0 -85v-2.5"/><path transform="rotate(22.5)" d="M0 -85v-6"/><path transform="rotate(27)" d="M0 -85v-2.5"/><path transform="rotate(31.5)" d="M0 -85v-2.5"/><path transform="rotate(36)" d="M0 -85v-2.5"/><path transform="rotate(40.5)" d="M0 -85v-2.5"/><path transform="rotate(45)" d="M0 -85v-6"/><path transform="rotate(49.5)" d="M0 -85v-2.5"/><path transform="rotate(54)" d="M0 -85v-2.5"/><path transform="rotate(58.5)" d="M0 -85v-2.5"/><path transform="rotate(63)" d="M0 -85v-2.5"/><path transform="rotate(67.5)" d="M0 -85v-6"/><path transform="rotate(72)" d="M0 -85v-2.5"/><path transform="rotate(76.5)" d="M0 -85v-2.5"/><path transform="rotate(81)" d="M0 -85v-2.5"/><path transform="rotate(85.5)" d="M0 -85v-2.5"/><path transform="rotate(90)" d="M0 -85v-6"/><path transform="rotate(94.5)" d="M0 -85v-2.5"/><path transform="rotate(99)" d="M0 -85v-2.5"/><path transform="rotate(103.5)" d="M0 -85v-2.5"/><path transform="rotate(108)" d="M0 -85v-2.5"/><path transform="rotate(112.5)" d="M0 -85v-6"/><path transform="rotate(117)" d="M0 -85v-2.5"/><path transform="rotate(121.5)" d="M0 -85v-2.5"/><path transform="rotate(126)" d="M0 -85v-2.5"/><path transform="rotate(130.5)" d="M0 -85v-2.5"/><path transform="rotate(135)" d="M0 -85v-6"/><path transform="rotate(139.5)" d="M0 -85v-2.5"/><path transform="rotate(144)" d="M0 -85v-2.5"/><path transform="rotate(148.5)" d="M0 -85v-2.5"/><path transform="rotate(153)" d="M0 -85v-2.5"/><path transform="rotate(157.5)" d="M0 -85v-6"/><path transform="rotate(162)" d="M0 -85v-2.5"/><path transform="rotate(166.5)" d="M0 -85v-2.5"/><path transform="rotate(171)" d="M0 -85v-2.5"/><path transform="rotate(175.5)" d="M0 -85v-2.5"/><path transform="rotate(180)" d="M0 -85v-6"/><path transform="rotate(184.5)" d="M0 -85v-2.5"/><path transform="rotate(189)" d="M0 -85v-2.5"/><path transform="rotate(193.5)" d="M0 -85v-2.5"/><path transform="rotate(198)" d="M0 -85v-2.5"/><path transform="rotate(202.5)" d="M0 -85v-6"/><path transform="rotate(207)" d="M0 -85v-2.5"/><path transform="rotate(211.5)" d="M0 -85v-2.5"/><path transform="rotate(216)" d="M0 -85v-2.5"/><path transform="rotate(220.5)" d="M0 -85v-2.5"/><path transform="rotate(225)" d="M0 -85v-6"/><path transform="rotate(229.5)" d="M0 -85v-2.5"/><path transform="rotate(234)" d="M0 -85v-2.5"/><path transform="rotate(238.5)" d="M0 -85v-2.5"/><path transform="rotate(243)" d="M0 -85v-2.5"/><path transform="rotate(247.5)" d="M0 -85v-6"/><path transform="rotate(252)" d="M0 -85v-2.5"/><path transform="rotate(256.5)" d="M0 -85v-2.5"/><path transform="rotate(261)" d="M0 -85v-2.5"/><path transform="rotate(265.5)" d="M0 -85v-2.5"/><path transform="rotate(270)" d="M0 -85v-6"/><path transform="rotate(274.5)" d="M0 -85v-2.5"/><path transform="rotate(279)" d="M0 -85v-2.5"/><path transform="rotate(283.5)" d="M0 -85v-2.5"/><path transform="rotate(288)" d="M0 -85v-2.5"/><path transform="rotate(292.5)" d="M0 -85v-6"/><path transform="rotate(297)" d="M0 -85v-2.5"/><path transform="rotate(301.5)" d="M0 -85v-2.5"/><path transform="rotate(306)" d="M0 -85v-2.5"/><path transform="rotate(310.5)" d="M0 -85v-2.5"/><path transform="rotate(315)" d="M0 -85v-6"/><path transform="rotate(319.5)" d="M0 -85v-2.5"/><path transform="rotate(324)" d="M0 -85v-2.5"/><path transform="rotate(328.5)" d="M0 -85v-2.5"/><path transform="rotate(333)" d="M0 -85v-2.5"/><path transform="rotate(337.5)" d="M0 -85v-6"/><path transform="rotate(342)" d="M0 -85v-2.5"/><path transform="rotate(346.5)" d="M0 -85v-2.5"/><path transform="rotate(351)" d="M0 -85v-2.5"/><path transform="rotate(355.5)" d="M0 -85v-2.5"/></g><path fill="none" d="M-157 0H157M0 -96V96" stroke="#91a1af" stroke-dasharray="3.5 3.5"/><path d="M-5 0H5M0 -5V5" stroke="#263847" stroke-width="1.5"/><g transform="translate(82 0)" fill="#164e83"><g transform="rotate(0)"><path stroke="#164e83" stroke-width="2.6" d="M0 0H68.7"/><path d="M75 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="4.6" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(75.758 31.38)" fill="#586b7c"><g transform="rotate(-11.701)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H64.461"/><path d="M70.761 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(57.983 57.983)" fill="#586b7c"><g transform="rotate(-26.565)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H52.993"/><path d="M59.293 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(31.38 75.758)" fill="#586b7c"><g transform="rotate(-50.361)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H38.69"/><path d="M44.99 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(0 82)" fill="#a23d23"><g transform="rotate(-90)"><path stroke="#a23d23" stroke-width="2.6" d="M0 0H31.2"/><path d="M37.5 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="4.6" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(-31.38 75.758)" fill="#586b7c"><g transform="rotate(-129.639)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H38.69"/><path d="M44.99 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(-57.983 57.983)" fill="#586b7c"><g transform="rotate(-153.435)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H52.993"/><path d="M59.293 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(-75.758 31.38)" fill="#586b7c"><g transform="rotate(-168.299)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H64.461"/><path d="M70.761 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(-82 0)" fill="#164e83"><g transform="rotate(-180)"><path stroke="#164e83" stroke-width="2.6" d="M0 0H68.7"/><path d="M75 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="4.6" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(-75.758 -31.38)" fill="#586b7c"><g transform="rotate(168.299)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H64.461"/><path d="M70.761 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(-57.983 -57.983)" fill="#586b7c"><g transform="rotate(153.435)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H52.993"/><path d="M59.293 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(-31.38 -75.758)" fill="#586b7c"><g transform="rotate(129.639)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H38.69"/><path d="M44.99 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(0 -82)" fill="#a23d23"><g transform="rotate(90)"><path stroke="#a23d23" stroke-width="2.6" d="M0 0H31.2"/><path d="M37.5 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="4.6" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(31.38 -75.758)" fill="#586b7c"><g transform="rotate(50.361)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H38.69"/><path d="M44.99 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(57.983 -57.983)" fill="#586b7c"><g transform="rotate(26.565)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H52.993"/><path d="M59.293 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g><g transform="translate(75.758 -31.38)" fill="#586b7c"><g transform="rotate(11.701)"><path stroke="#586b7c" stroke-width="1.7" d="M0 0H64.461"/><path d="M70.761 0l-9 4.41 1.71 -4.41 -1.71 -4.41Z"/></g><circle r="3.7" stroke="#fff" stroke-width="0.9"/></g></g><g font-family="Georgia,serif" text-anchor="middle" font-size="18"><text x="175" y="27" fill="#a23d23">Transverse contraction</text><text x="175" y="262" fill="#164e83">Radial stretching</text><g stroke="#164e83" stroke-width="1.25" fill="none"><path d="M23 256h64M29 252l-6 4 6 4M263 256h64M321 252l6 4-6 4"/></g><text x="175" y="286" font-size="14" fill="#435467">Direction towards the black hole  →</text></g></svg></div>
+<div class="adjust">
+<button id="reset" title="Reset radius" aria-label="Reset radius to three times the mass"><svg class="icon reset" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reset"/></svg></button>
+<input aria-label="Radius in units of the mass" id="radius" type="range" min="3" max="6" value="3" step="0.1">
+<output for="radius" id="distance"><var>r</var> = 3<var>m</var></output>
+</div>
+<div class="readout"><span>Tide relative to 3<var>m</var></span><span><output for="radius" id="strength">100</output>%</span></div>
+<figcaption><b>Fig. 1.</b> The arrows give the initial accelerations relative to the centre of a small ring. Vary the radius <var>r</var> at which we release the particles. The <span class="blue">radial</span> arrows are always twice as long as the <span class="rust">transverse</span> ones. <a href="#tides">Calculation</a></figcaption>
+</figure>
+        <div class="info">
+          <h2>About the paper</h2>
+          <dl>
+            <dt>Author</dt><dd>Igor Mol</dd>
+            <dt>Journal</dt><dd><a href="https://doi.org/10.1007/s00006-016-0749-8">Adv. Appl. Clifford Algebras <b>27</b>, 2607–2638 (2017)</a></dd>
+            <dt>Version</dt><dd><a href="https://arxiv.org/abs/1406.0737v3">arXiv:1406.0737v3</a></dd>
+            <dt>Subject</dt><dd><a href="#equations">General Relativity</a></dd>
+            <dt>Manuscript</dt><dd><a href="paper.pdf" target="_blank" rel="noopener">35 pages</a></dd>
+            <dt>Source</dt><dd><a href="https://arxiv.org/src/1406.0737v3" target="_blank" rel="noopener">LaTeX on arXiv</a></dd>
+            <dt>Citation</dt><dd><a href="#citation">View BibTeX</a></dd>
+          </dl>
+        </div>
+      </aside>
+      <div class="text">
+      <article data-pane="article" id="article">
+<section id="lead" aria-label="Overview">
+<p>Can we account for the tides raised by a black hole using a connection whose curvature and torsion vanish identically?</p>
+<p><strong>We shall show that we can.</strong> There is, however, a question which we had better settle at once. If the tides measure the curvature of spacetime, <em>whose curvature have we set equal to zero?</em></p>
+<p>Let us release a small ring of test particles outside a Schwarzschild black hole. Let the centre of the ring fall radially, and let one of its diameters point towards the black hole. The particles are initially at rest relative to one another. The radial diameter begins to increase whilst the transverse diameter decreases.</p>
+<p>We shall calculate both accelerations. To do so we must first distinguish between measuring a vector and transporting it.</p>
+</section>
+<section id="transport">
+<h2>What does parallel transport preserve?</h2>
+<p>Given two vectors at the same point, we use the <em>metric</em> <var>g</var> to take their scalar product. Given a vector at one point and a curve leading to another, we use a <em>connection</em> to transport the vector parallel to itself along the curve.</p>
+<p>Suppose we transport both vectors. Must their scalar product at the end of the journey equal the one we calculated at the beginning?</p>
+<p>With the Levi-Civita connection <span class="math">∇</span> of <var>g</var>, the answer is yes. Let us choose a second connection <var>D</var>. If <var>U</var> and <var>V</var> are parallel along a curve with tangent vector <var>X</var> according to <var>D</var>, then</p>
+<div class="equation"><var>X</var> [<var>g</var>(<var>U</var>, <var>V</var>)] = (<var>D</var><sub><var>X</var></sub> <var>g</var>)(<var>U</var>, <var>V</var>).</div>
+<p>The tensor <var>Dg</var> measures precisely this failure of parallel transport to preserve scalar products. We call it the <strong>non-metricity</strong> of <var>D</var>, up to a conventional numerical factor.<sup><a href="#note1" id="ref1">[1]</a></sup></p>
+<p>In the symmetric teleparallel formulation of General Relativity we require <var>D</var> to have vanishing curvature and torsion. What becomes of the Levi-Civita connection which determines the motion of our freely falling particles?</p>
+</section>
+<section id="coframe">
+<h2>Recovering the law of free fall</h2>
+<p>At each point introduce four linearly independent one-forms <var>g</var><sup>0</sup>, …, <var>g</var><sup>3</sup>. Applied to a vector, they give its four components in an orthonormal frame. These one-forms constitute a <em>coframe</em>. We take them as the gravitational potentials. They determine the metric by</p>
+<div class="equation"><var>g</var> = <var>η</var><sub>αβ</sub> <var>g</var><sup>α</sup> ⊗ <var>g</var><sup>β</sup>,</div>
+<p>where <var>η</var> is the Minkowski metric and repeated indices are summed. For the global formulation we assume that spacetime admits such a coframe. A single system of coordinates covering the whole of spacetime is unnecessary.</p>
+<p>We choose a coframe in which the connection one-forms of the torsion-free connection <var>D</var>, with both indices lowered, are symmetric. This is the <strong>non-metricity gauge</strong> of the paper. Flatness of <var>D</var> is a separate condition.<sup><a href="#note2" id="ref2">[2]</a></sup></p>
+<p>In this gauge we can recover every connection one-form of <span class="math">∇</span> from the non-metricity of <var>D</var> and the coframe. We can therefore calculate the paths of freely falling particles and their relative accelerations.<sup><a href="#note3" id="ref3">[3]</a></sup></p>
+<details><summary>How does the reconstruction work?</summary><div>
+<p>Let <var>E</var><sub>α</sub> be the frame dual to <var>g</var><sup>α</sup>. In the conventions of the paper the non-metricity one-forms are</p>
+<div class="equation"><var>A</var><sub>αβ</sub>(<var>X</var>) = −½ (<var>D</var><sub><var>X</var></sub> <var>g</var>)(<var>E</var><sub>α</sub>, <var>E</var><sub>β</sub>).</div>
+<p>In the adapted coframe these are the connection one-forms of <var>D</var>. Write</p>
+<div class="equation"><var>Q</var><sub>αβγ</sub> = <var>A</var><sub>βγ</sub>(<var>E</var><sub>α</sub>) − <var>A</var><sub>αγ</sub>(<var>E</var><sub>β</sub>).</div>
+<p>Corollary 23 gives the Levi-Civita connection one-forms directly,</p>
+<div class="equation"><var>θ</var><sub>αβ</sub> = <var>Q</var><sub>αβγ</sub> <var>g</var><sup>γ</sup>.</div>
+<p>The right-hand side is antisymmetric in α and β. Substitution into the first Cartan structural equation gives the same exterior derivatives of the coframe as the torsion-free connection <var>D</var>. Metric compatibility and vanishing torsion characterise the Levi-Civita connection uniquely.</p>
+</div></details>
+</section>
+<section id="equations">
+<h2>What gravitates in a vacuum?</h2>
+<p>Thus far we could have chosen the metric quite arbitrarily. Where do Einstein’s equations enter the argument?</p>
+<p>We start with Wallner’s gravitational Lagrangian, which differs from the Einstein–Hilbert Lagrangian by an exact differential. The difference contributes a boundary term to the action. In the non-metricity gauge the Einstein equations take a form familiar from electrodynamics,<sup><a href="#note4" id="ref4">[4]</a></sup></p>
+<div class="equation">δ d<var>g</var><sub>α</sub> = 𝒯<sub>α</sub> + 𝒥<sub>α</sub>.</div>
+<p>Here d is the exterior derivative and δ the codifferential. The matter energy–momentum currents are denoted by 𝒥<sub>α</sub>. What, then, are the four currents 𝒯<sub>α</sub>?</p>
+<p>Consider the vacuum outside the black hole. The matter currents vanish there. Yet the right-hand side need not vanish. The gravitational potentials themselves enter the expressions for 𝒯<sub>α</sub>. In this form of the equations we can see explicitly how <strong>the gravitational field acts as a source for itself</strong>.</p>
+<p>Since δ² = 0, the sum of the two currents obeys a conservation law. This motivates the interpretation of 𝒯<sub>α</sub> as the gravitational energy–momentum currents in the chosen coframe.<sup><a href="#note5" id="ref5">[5]</a></sup></p>
+<p>Finally we use the reconstruction above on <em>both</em> sides of the equations. Proposition 44 expresses the Einstein equations in terms of the components of the non-metricity two-forms, their first derivatives along the frame and the matter currents.<sup><a href="#note6" id="ref6">[6]</a></sup></p>
+<details><summary>Does the Proca form of the equations give the graviton a mass?</summary><div>
+<p>No. If we impose also the gravitational Lorenz gauge, δ<var>g</var><sub>α</sub> = 0, the equations take the form of four coupled Proca equations. The coefficient which occupies the place of the squared mass depends on the gravitational field itself. No independent graviton mass has entered the theory.<sup><a href="#note7" id="ref7">[7]</a></sup></p>
+</div></details>
+</section>
+<section id="tides">
+<h2>The fate of the ring</h2>
+<p>Let us return to our particles. In the Schwarzschild exterior let <var>m</var> be the mass of the black hole and <var>r</var> the radius of a sphere of area 4π<var>r</var>². We use units in which <var>G</var> = <var>c</var> = 1. The time component of the metric in Schwarzschild coordinates is <var>g</var><sub>tt</sub> = −<var>f</var>(<var>r</var>), where</p>
+<div class="equation"><var>f</var>(<var>r</var>) = 1 − <span class="frac"><span>2<var>m</var></span><span><var>r</var></span></span>, &nbsp; <var>r</var> &gt; 2<var>m</var>.</div>
+<p>For this illustration we use the diagonal coframe of Example 46 and make a particularly simple local choice of <var>D</var>. On a Schwarzschild coordinate patch we set all its <em>coordinate</em> connection coefficients equal to zero. Thus <var>D</var> is flat and torsion-free. In the diagonal coframe its connection one-forms are diagonal, hence symmetric.<sup><a href="#note8" id="ref8">[8]</a></sup></p>
+<p>We have set all these coefficients equal to zero. Have we thereby lost the mass of the black hole? A single component of the non-metricity gives us</p>
+<div class="equation">(<var>D</var><sub>r</sub> <var>g</var>)<sub>tt</sub> = −<var>f</var>′(<var>r</var>) = −<span class="frac"><span>2<var>m</var></span><span><var>r</var><sup>2</sup></span></span>.</div>
+<p>Write <var>L</var> for either diameter and let dots denote derivatives with respect to proper time at the centre of the ring. In a radially falling orthonormal frame, the equation of geodesic deviation gives the following initial values of <span class="math">L̈/L</span>, to first order in the separation of the particles.<sup><a href="#note9" id="ref9">[9]</a></sup></p>
+<div class="equation tide"><div><span>Radial</span><span>−½ <var>f</var>″(<var>r</var>)</span><span>= &nbsp;2<var>m</var>/<var>r</var><sup>3</sup></span></div><div><span>Transverse</span><span>−<var>f</var>′(<var>r</var>)/(2<var>r</var>)</span><span>= −<var>m</var>/<var>r</var><sup>3</sup></span></div></div>
+<p>At the instant of release the radial stretching is twice as strong as the transverse compression. Halve the radius at which we perform the experiment and both accelerations increase in magnitude eightfold.</p>
+<p><strong>It was the curvature of <var>D</var> that we set equal to zero.</strong> The particles measure the curvature of the Levi-Civita connection. We have just calculated their relative accelerations from the non-metricity of a flat connection.</p>
+</section>
+<section id="references">
+<h2>Notes and references</h2>
+<ol>
+<li id="note1"><a href="#ref1" aria-label="Return to text for note 1">↑</a> <a href="paper.pdf#page=5" target="_blank" rel="noopener">Non-metricity one-forms and two-forms</a>, Definition 9 and Lemma 10, pp. 5–6.</li>
+<li id="note2"><a href="#ref2" aria-label="Return to text for note 2">↑</a> <a href="paper.pdf#page=10" target="_blank" rel="noopener">The adapted coframe</a>, Definition 18, p. 10, and Lemma 25, p. 13.</li>
+<li id="note3"><a href="#ref3" aria-label="Return to text for note 3">↑</a> <a href="paper.pdf#page=11" target="_blank" rel="noopener">The Levi-Civita connection</a>, Corollary 23, pp. 11–12.</li>
+<li id="note4"><a href="#ref4" aria-label="Return to text for note 4">↑</a> <a href="paper.pdf#page=19" target="_blank" rel="noopener">The field equations</a>, Proposition 33, Eq. (30), p. 19. For the boundary term see <a href="paper.pdf#page=30">Appendix A</a>, pp. 30–33.</li>
+<li id="note5"><a href="#ref5" aria-label="Return to text for note 5">↑</a> <a href="paper.pdf#page=15" target="_blank" rel="noopener">Gravitational energy–momentum currents</a>, Eq. (18), p. 15, and Remarks 32 and 34, pp. 18–20.</li>
+<li id="note6"><a href="#ref6" aria-label="Return to text for note 6">↑</a> <a href="paper.pdf#page=26" target="_blank" rel="noopener">Einstein’s equations in terms of non-metricity</a>, Proposition 44, Eq. (50), p. 26.</li>
+<li id="note7"><a href="#ref7" aria-label="Return to text for note 7">↑</a> <a href="paper.pdf#page=20" target="_blank" rel="noopener">The gravitational Lorenz gauge</a>, Example 35 and Remark 36, pp. 20–21.</li>
+<li id="note8"><a href="#ref8" aria-label="Return to text for note 8">↑</a> <a href="paper.pdf#page=26" target="_blank" rel="noopener">The Schwarzschild coframe</a>, Example 46, pp. 26–27. We use the same coframe with a different choice of connection for the local calculation here.</li>
+<li id="note9"><a href="#ref9" aria-label="Return to text for note 9">↑</a> For the geodesic deviation calculation see <a href="https://doi.org/10.1140/epjc/s10052-016-3972-5"><cite>Tidal forces in Reissner–Nordström spacetimes</cite></a>, Eqs. (14) and (15), with electric charge set equal to zero. The ring illustrates the reconstruction in this article.</li>
+</ol>
+<p>See also <a href="../../math-ph/2014.0001/">the paper on the Schwarzschild and Hilbert–Droste solutions</a>.</p>
+</section>
+</article>
+<section data-pane="abstract" id="abstract" aria-label="Original abstract">
+        <h2>Abstract</h2>
+<p>After recalling the differential geometry of non-metric connections in the formalism of differential forms, we introduce the idea of a Non-Metricity (NM) connection, whose connection 1–forms coincides with the non-metricity 1–forms for a class of cobase fields. Then we formulate a theory of gravitation (equivalent to General Relativity (GR)) which admits a geometrical interpretation in a flat torsionless space where the gravitational field is completely manifest in the non-metricity of a NM connection.</p>
+<p>We define and then apply the non-metricity gauge to a gravitational Lagrangian density discovered by Wallner [11] (proved in Appendix A to be equivalent to Einstein-Hilbert). The Einstein equations coupled to the matter currents <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi mathvariant="script">𝒥</mi><mi>α</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(\mathcal{J}_{\alpha})</annotation></semantics></math> thus becomes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mi>d</mi><msub><mi>g</mi><mi>α</mi></msub><mo>=</mo><msub><mi mathvariant="script">𝒯</mi><mi>α</mi></msub><mo>+</mo><msub><mi mathvariant="script">𝒥</mi><mi>α</mi></msub></mrow><annotation encoding="application/x-tex">\delta d g_{\alpha}=\mathcal{T}_{\alpha}+\mathcal{J}_{\alpha}</annotation></semantics></math>, where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi mathvariant="script">𝒯</mi><mi>α</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(\mathcal{T}_{\alpha})</annotation></semantics></math> is identified as the gravitational energy-momentum currents, to which we shall find a relatively simple and physically appealing form.</p>
+<p>It is also shown that in the gravitational analogue of the Lorenz gauge, our field equations can be written as a system of Proca equations, which may be of interest in the study of propagation of gravitational-electromagnetic waves.</p>
+<p class="actions"><a href="paper.pdf#page=1" target="_blank" rel="noopener">Read the paper <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="#overview">Return to the article</a></p>
+      </section>
+      <section data-pane="citation" id="citation" aria-label="Citation">
+        <h2>Citation</h2>
+<p>Igor Mol, <cite>The Non-Metricity Formulation of General Relativity</cite>, <a href="https://doi.org/10.1007/s00006-016-0749-8">Advances in Applied Clifford Algebras <b>27</b>, 2607–2638 (2017)</a>.</p><p><a href="https://arxiv.org/abs/1406.0737v3">arXiv:1406.0737v3</a> · <a href="./">molXiv:gr-qc/2014.0001</a></p>
+<div class="bibhead"><h3>BibTeX</h3><button id="copy" type="button"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Copy BibTeX</span></button></div>
+        <pre id="bib">@misc{Mol201414060737,
+  author        = {Mol, Igor},
+  title         = {{The Non-Metricity Formulation of General Relativity}},
+  year          = {2014},
+  month         = may,
+  archivePrefix = {arXiv},
+  eprint        = {1406.0737v3},
+  primaryClass  = {gr-qc},
+  doi           = {10.1007/s00006-016-0749-8},
+  note          = {{arXiv}:1406.0737v3, {molXiv}:gr-qc/2014.0001},
+  url           = {https://igormol-hep-th.github.io/molXiv/gr-qc/2014.0001/}
+}
+</pre>
+        <p class="actions"><a href="citation.bib" download="Mol_NonMetricity.bib"><svg class="icon download" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg> Download .bib</a><a href="#overview">Return to the article</a></p>
+      </section>
+      </div>
+    </div>
+  </main>
+</div>
+<footer class="frame"><a href="../../" target="_blank" rel="noopener">molXiv <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="../../encyclopedia.html">molXiv Encyclopedia</a><a href="#overview">Back to top ↑</a></footer>
+
+<script>
+function tides(r){
+ const s=(3/r)**3,blue='#164e83',red='#a23d23',ink='#263847';
+ const num=x=>+x.toFixed(3);
+ let globe='',ticks='',arrows='';
+ for(let i=0;i<80;i++){
+  const t=i*4.5;
+  ticks+='<path transform="rotate('+t+')" d="M0 -85v'+(i%5===0?-6:-2.5)+'"/>';
+ }
+ for(let i=0;i<16;i++){
+  const t=i*Math.PI/8,c=Math.cos(t),b=Math.sin(t),x=82*c,y=82*b;
+  const dx=75*c*s,dy=-37.5*b*s,alpha=Math.atan2(dy,dx)*180/Math.PI,L=Math.hypot(dx,dy),h=Math.min(9,L*.56),a=h*.49;
+  const col=i%8===0?blue:i%4===0?red:'#586b7c';
+  arrows+='<g transform="translate('+num(x)+' '+num(y)+')" fill="'+col+'"><g transform="rotate('+num(alpha)+')"><path stroke="'+col+'" stroke-width="'+(i%4?1.7:2.6)+'" d="M0 0H'+num(L-h*.7)+'"/><path d="M'+num(L)+' 0l-'+num(h)+' '+num(a)+' '+num(h*.19)+' -'+num(a)+' -'+num(h*.19)+' -'+num(a)+'Z"/></g><circle r="'+(i%4?3.7:4.6)+'" stroke="#fff" stroke-width="0.9"/></g>';
+ }
+ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300" role="img" aria-labelledby="ringTitle ringDesc">'+
+ '<title id="ringTitle">Tidal accelerations in a freely falling ring</title><desc id="ringDesc">At radius '+r+' times the mass, particles on the horizontal diameter accelerate apart. Those on the vertical diameter accelerate towards one another at half that rate.</desc>'+
+ '<g transform="translate(175 139)"><circle r="82" fill="#f6f8fb" stroke="#76889a" stroke-width="1.2"/><g stroke="#8e9eac" stroke-width=".85">'+ticks+'</g>'+
+ '<path fill="none" d="M-157 0H157M0 -96V96" stroke="#91a1af" stroke-dasharray="3.5 3.5"/><path d="M-5 0H5M0 -5V5" stroke="'+ink+'" stroke-width="1.5"/>'+arrows+'</g>'+
+ '<g font-family="Georgia,serif" text-anchor="middle" font-size="18"><text x="175" y="27" fill="'+red+'">Transverse contraction</text><text x="175" y="262" fill="'+blue+'">Radial stretching</text><g stroke="'+blue+'" stroke-width="1.25" fill="none"><path d="M23 256h64M29 252l-6 4 6 4M263 256h64M321 252l6 4-6 4"/></g>'+
+ '<text x="175" y="286" font-size="14" fill="#435467">Direction towards the black hole  →</text></g></svg>';
+}
+if(typeof module!=='undefined') module.exports=tides;
+
+(()=>{
+'use strict';
+const $=sel=>document.querySelector(sel), $$=sel=>Array.from(document.querySelectorAll(sel));
+const root=document.documentElement, mobile=matchMedia('(max-width:700px)'), drawer=matchMedia('(max-width:1020px)');
+const views=$$('[data-view]'),panes=$$('[data-pane]'),toc=$$('#chapters a'),rail=$('#chapters'),toggle=$('#toggle'),box=$('.margin'),reading=$('.reading');
+const files={};
+for(const script of $$('script[data-file]')){
+  try {
+    const src=atob(script.textContent.trim()), bytes=new Uint8Array(src.length);
+    for(let k=0;k<src.length;k++)bytes[k]=src.charCodeAt(k);
+    files[script.dataset.file]=URL.createObjectURL(new Blob([bytes],{type:script.dataset.type}));
+  }catch(_){}
+}
+for(const a of $$('a[data-path]')){
+  let [name,hash]=a.dataset.path.split('#');
+  if(files[name])a.href=files[name]+(hash?'#'+hash:'');
+}
+function contents(show){
+  rail.hidden=!show;
+  toggle.setAttribute('aria-expanded',show.toString());
+}
+contents(!drawer.matches);
+toggle.addEventListener('click',()=>contents(rail.hidden));
+drawer.addEventListener('change',()=>contents(!drawer.matches));
+let pane='article';
+function layout(){
+  if(mobile.matches){
+    if(pane==='article')$('#lead').after(box);
+    else box.remove();
+  }else reading.prepend(box);
+}
+mobile.addEventListener('change',layout);
+const anchored=toc.map(a=>$(a.hash));
+let scrollPending=false;
+function update(){
+  scrollPending=false;
+  let active=0;
+  if(pane==='article'){
+    for(let i=1;i<anchored.length;i++)if(anchored[i].getBoundingClientRect().top<=innerHeight*.25)active=i;
+    if(scrollY>100 && Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-3)active=toc.length-1;
+  }
+  toc.forEach((a,i)=>{if(pane==='article'&&i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+function scrollUpdate(){if(!scrollPending){scrollPending=true;requestAnimationFrame(update)}}
+addEventListener('scroll',scrollUpdate,{passive:true});
+addEventListener('resize',scrollUpdate);
+function showHash(first=false){
+  let id=location.hash.slice(1);
+  pane=['abstract','citation'].includes(id)?id:'article';
+  panes.forEach(s=>s.hidden=s.dataset.pane!==pane);
+  views.forEach(a=>{if(a.dataset.view===pane)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  layout();
+  if(drawer.matches)contents(false);
+  const target=document.getElementById(id);
+  if(!id||pane!=='article'||['overview','top','article'].includes(id)) {
+    if(!first||id)window.scrollTo(0,0);
+  }else if(target){
+    const detail=target.closest('details');if(detail)detail.open=true;
+    target.scrollIntoView({block:'start'});
+  }
+  update();
+}
+addEventListener('hashchange',()=>showHash());
+document.addEventListener('click',e=>{
+  let a=e.target.closest('a[href^="#"]');
+  if(a&&a.hash===location.hash&&!e.metaKey&&!e.ctrlKey){
+    e.preventDefault();showHash();
+  }
+});
+showHash(true);
+const radius=$('#radius');
+function draw(){
+ const r=Number(radius.value),strength=+(100*(3/r)**3).toFixed(1);
+ $('.drawing').innerHTML=tides(r);
+ $('#distance').innerHTML='<var>r</var> = '+r+'<var>m</var>';
+ $('#strength').textContent=String(strength);
+ radius.setAttribute('aria-valuetext',r+' times the mass, tidal strength '+strength+' percent');
+}
+radius.oninput=draw;
+$('#reset').onclick=()=>{radius.value=3;draw()};
+draw();
+const display=$('#display'),settings=$('#settings');
+function appearance(open){settings.hidden=!open;display.setAttribute('aria-expanded',String(open))}
+display.onclick=()=>appearance(settings.hidden);
+for(const el of $$('#settings input')){
+  try{if(localStorage.getItem('molxiv.nonmetricity.'+el.name)===el.value)el.checked=true}catch(_){}
+  if(el.checked)root.dataset[el.name]=el.value;
+  el.onchange=()=>{
+    root.dataset[el.name]=el.value;
+    try{localStorage.setItem('molxiv.nonmetricity.'+el.name,el.value)}catch(_){}
+    scrollUpdate();
+  }
+}
+$('#print').onclick=()=>window.print();
+let collapsed=[];
+addEventListener('beforeprint',()=>{collapsed=$$('details:not([open])');collapsed.forEach(el=>el.open=true)});
+addEventListener('afterprint',()=>{collapsed.forEach(el=>el.open=false);collapsed=[]});
+const copy=$('#copy');
+let timer;
+copy.onclick=async()=>{
+  const bib=$('#bib'),text=bib.textContent;
+  let success=false;
+  try{await navigator.clipboard.writeText(text);success=true}
+  catch(_){
+    const selection=getSelection(),range=document.createRange();
+    range.selectNodeContents(bib);selection.removeAllRanges();selection.addRange(range);
+    try{success=document.execCommand('copy')}catch(_){}
+    if(success)selection.removeAllRanges();
+  }
+  copy.querySelector('span').textContent=success?'Copied':'Selected for copying';
+  clearTimeout(timer);timer=setTimeout(()=>copy.querySelector('span').textContent='Copy BibTeX',2600);
+};
+const find=$('.find'),query=$('#search'),results=$('#results'),smallSearch=$('#mobile-search');
+const entries=$$('.text h2,.text p:not(.actions),.text li,.text summary, #bib').map((node)=>{
+  const sec=node.closest('section');
+  const title=sec.querySelector('h2')?.textContent||'Overview';
+  const txt=node.textContent.replace(/\s+/g,' ').replace(/\[\d+\]/g,'').trim();
+  const id=sec.id==='lead'?'overview':sec.id;
+  return {node,id,title,txt};
+});
+let matches=[],cursor=-1,flash;
+function showSearch(open){
+  find.classList.toggle('active',open);smallSearch.setAttribute('aria-expanded',String(open));
+  if(open)query.focus();else{closeSearch();query.blur()}
+}
+smallSearch.onclick=()=>showSearch(!find.classList.contains('active'));
+function closeSearch(){
+  results.hidden=true;cursor=-1;query.setAttribute('aria-expanded','false');query.removeAttribute('aria-activedescendant');
+}
+function go(i){
+  const item=matches[i];if(!item)return;
+  showSearch(false);
+  if(location.hash!=='#'+item.id)history.pushState(null,'','#'+item.id);
+  showHash();
+  if(item.node.closest('details'))item.node.closest('details').open=true;
+  item.node.scrollIntoView({block:'center'});
+  $$('.locate').forEach(t=>t.classList.remove('locate'));
+  item.node.classList.add('locate');
+  clearTimeout(flash);flash=setTimeout(()=>item.node.classList.remove('locate'),3000);
+}
+function search(){
+  const q=query.value.trim().toLocaleLowerCase();
+  results.replaceChildren();closeSearch();
+  matches=[];if(!q)return;
+  matches=entries.filter(x=>x.txt.toLocaleLowerCase().includes(q)).sort((a,b)=>Number(b.node.tagName==='H2')-Number(a.node.tagName==='H2'));
+  matches.forEach((m,i)=>{
+    const b=document.createElement('button'),t=document.createElement('b'),s=document.createElement('span');
+    const at=m.txt.toLocaleLowerCase().indexOf(q),start=Math.max(0,at-32),end=Math.min(m.txt.length,at+q.length+58);
+    b.type='button';b.id='match-'+i;b.setAttribute('role','option');b.setAttribute('aria-selected','false');
+    t.textContent=m.title;
+    s.textContent=(start?'…':'')+m.txt.slice(start,end)+(end<m.txt.length?'…':'');
+    b.append(t);if(m.txt!==m.title)b.append(s);b.onclick=()=>go(i);results.append(b);
+  });
+  if(!matches.length){const p=document.createElement('p');p.textContent='No matches in this article.';results.append(p)}
+  results.hidden=false;results.scrollTop=0;query.setAttribute('aria-expanded','true');
+}
+query.oninput=search;query.onfocus=search;query.onclick=search;
+query.onkeydown=e=>{
+  if(e.key==='Enter'&&matches.length){e.preventDefault();go(Math.max(0,cursor))}
+  if(['ArrowDown','ArrowUp'].includes(e.key)&&matches.length){
+    e.preventDefault();
+    if(cursor<0)cursor=e.key==='ArrowDown'?0:matches.length-1;
+    else cursor=(cursor+(e.key==='ArrowDown'?1:-1)+matches.length)%matches.length;
+    [...results.children].forEach((b,i)=>b.setAttribute('aria-selected',String(i===cursor)));
+    query.setAttribute('aria-activedescendant','match-'+cursor);
+    results.children[cursor].scrollIntoView({block:'nearest'});
+  }
+};
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,textarea,[contenteditable]')){
+    e.preventDefault();window.scrollTo(0,0);showSearch(true);query.select();
+  }
+  if(e.key==='Escape'){
+    if(!settings.hidden){appearance(false);display.focus()}
+    if(!results.hidden||document.activeElement===query||find.classList.contains('active'))showSearch(false)
+  }
+});
+function outside(e){
+  if(!find.contains(e.target)&&!smallSearch.contains(e.target))closeSearch();
+  if(!e.target.closest('.appear'))appearance(false)
+}
+document.addEventListener('click',outside);document.addEventListener('focusin',outside);
+})();
+
+</script>
+</body>
+</html>

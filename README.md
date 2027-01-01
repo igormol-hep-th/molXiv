@@ -15,7 +15,7 @@ Igor Mol · 28 December 2026
 **[hep-th/2026.0005 · On a Supertranslation Obstruction in Celestial CFT](https://igormol-hep-th.github.io/molXiv/hep-th/2026.0005/)**  
 Igor Mol · 30 December 2026 · **Under review**  
 The first round of peer review has begun. The editor has forwarded the manuscript to a referee.  
-[PDF](hep-th/2026.0005/paper.pdf) · [LaTeX](hep-th/2026.0005/paper.tex) · [BibTeX](hep-th/2026.0005/citation.bib)
+[Illustrated guide](https://igormol-hep-th.github.io/molXiv/hep-th/2026.0005/graviton-scattering.html) · [PDF](hep-th/2026.0005/paper.pdf) · [LaTeX](hep-th/2026.0005/paper.tex) · [BibTeX](hep-th/2026.0005/citation.bib)
 
 **[hep-th/2026.0003 · Locality and the Multiparticle Spectrum in Celestial CFT](https://igormol-hep-th.github.io/molXiv/hep-th/2026.0003/)**  
 Igor Mol · 21 December 2026  

@@ -230,7 +230,9 @@ footer .wrap span{margin-right:auto}
 .formats{display:flex;flex-wrap:wrap;gap:6px 0;margin:11px 0 19px}
 .formats span{color:#474c52;font-size:14px}
 .formats a{padding:0 13px;border-right:1px solid #b8bcc0;line-height:1.18}
-.formats a:first-child{padding-left:0}
+.formats>a:first-child{padding-left:0}
+.formats.with-guide{align-items:flex-start}
+.formats .pdf-guide{display:grid;row-gap:7px}
 .formats a:last-child{border:0;padding-right:0}
 .blurb{line-height:1.55}
 @media(max-width:840px){
@@ -251,3 +253,9 @@ footer .wrap{gap:8px}
 .menubar a{font-size:13px}
 }
 @media(max-width:370px){.menubar a{font-size:12px}.menubar nav{gap:0 4px}.wordmark{font-size:24px}.identity-mark{width:90px}.formats a{padding:0 6px}}
+
+/* Keep the guide directly under its PDF on small screens too. */
+@media screen and (max-width:840px){
+ .access.with-guide{display:grid;grid-template-rows:auto auto;grid-auto-flow:column;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:8px}
+ .access.with-guide .keycap{flex-shrink:0}
+}

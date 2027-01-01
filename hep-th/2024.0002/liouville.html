@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<link rel="canonical" href="https://igormol-hep-th.github.io/molXiv/hep-th/2024.0002/liouville.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partial Differential Equations for MHV Celestial Amplitudes in Liouville Theory — Igor Mol</title>
+<meta name="author" content="Igor Mol">
+<meta name="description" content="What becomes of a logarithm of the energy after a Mellin transform? Explore a proposed connection between Liouville theory and one-loop gluon scattering.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUzMjQ4IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMjEgMzIgMzIpIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyMy44IiBzdHJva2Utd2lkdGg9IjEuMjUiLz48cGF0aCBkPSJNMzIgM3Y1OE04LjIgMzJoNDcuNiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSI2LjYiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIxMy4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxlbGxpcHNlIGN4PSIzMiIgY3k9IjMyIiByeD0iMTguNjUiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIyMi4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxwYXRoIGQ9Ik04Ljg0IDM3LjUgUTMyIDM4Ljc3IDU1LjE2IDM3LjUiIHN0cm9rZS13aWR0aD0iLjcyIi8+PHBhdGggZD0iTTguODQgMjYuNSBRMzIgMjUuMjMgNTUuMTYgMjYuNSIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgNDIuNyBRMzIgNDUuMTYgNTMuMjYgNDIuNyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgMjEuMyBRMzIgMTguODQgNTMuMjYgMjEuMyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgNDcuNCBRMzIgNTAuOTQgNTAuMTUgNDcuNCIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgMTYuNiBRMzIgMTMuMDYgNTAuMTUgMTYuNiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgNTEuMiBRMzIgNTUuNjIgNDYuMDYgNTEuMiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgMTIuOCBRMzIgOC4zOCA0Ni4wNiAxMi44IiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiA1NC4wIFEzMiA1OS4wNiA0MS4wOCA1NC4wIiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiAxMC4wIFEzMiA0Ljk0IDQxLjA4IDEwLjAiIHN0cm9rZS13aWR0aD0iLjcyIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzLjIiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjYwLjgiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48L2c+CiAgICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtMzIgMzIgMzIpIj48cGF0aCBkPSJNOC41IDI2LjJDLTQgMzAgLjEgMzYgMTEgMzguN0MyMSA0MS4yIDQzIDQxLjIgNTMgMzguN0M2NSAzNS43IDY3IDI5LjUgNTUuNSAyNi4yIiBzdHJva2Utd2lkdGg9IjEuNzUiLz48cGF0aCBkPSJNMi4zIDMzLjFDNiAyNC4xIDU4IDIzLjEgNjEuNyAzMy4xIiBzdHJva2UtZGFzaGFycmF5PSIxLjEgMS41NSIgc3Ryb2tlLXdpZHRoPSIuODgiLz48Y2lyY2xlIGN4PSI0OSIgY3k9IjM5LjQiIHI9IjIuMyIgZmlsbD0iIzFlMzI0OCIvPjwvZz48L3N2Zz4=">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#fff;--surface:#f8f9fb;--stripe:#e5ebf2;--ink:#202429;--title:#14171b;--muted:#555f6b;--link:#24559c;--visited:#4b4f92;--edge:#a9b3bf;--rule:#cdd3db;--warm:#a73e24;--marked:#fff0aa;--size:17px;--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;--gap:clamp(34px,3.1vw,55px);--rail:clamp(182px,15.1vw,222px);--right:clamp(280px,22.9vw,340px)}
+:root[data-size=small]{--size:15px}
+:root[data-size=large]{--size:20px}
+:root[data-mode=paper]{--bg:#f9f4e8;--surface:#f4ecdc;--stripe:#eae0cc;--ink:#332c23;--muted:#625446;--title:#241c15;--edge:#b4a791;--rule:#d4c7af;--link:#24538c}
+:root[data-mode=dark]{color-scheme:dark;--bg:#171a1e;--surface:#20252b;--stripe:#303b49;--ink:#e2e6e9;--title:#fafafa;--muted:#b4bcc7;--edge:#5d6978;--rule:#424b57;--link:#93bbff;--warm:#ffac90;--marked:#5d4c0f}
+html{scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,blockquote,figure,dl,dd,ol,fieldset{margin:0}
+button,input{font:inherit;color:inherit}
+button{border:0;cursor:pointer;background:none;padding:0;display:inline-flex;align-items:center;gap:7px}
+a{color:var(--link);text-decoration:none}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:.16em}
+:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+[hidden]{display:none!important}
+svg.icon{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0;vertical-align:middle;pointer-events:none}
+svg.external{width:.9em;height:.9em;vertical-align:-.07em}
+.skip{position:absolute;z-index:200;left:16px;top:-80px;background:var(--bg);padding:8px 16px}
+.skip:focus{top:6px}
+.frame{width:calc(100% - clamp(60px,8.2vw,152px));max-width:1450px;margin-inline:auto}
+.mast{border-bottom:1px solid var(--rule)}
+.utility{min-height:89px;display:grid;grid-template-columns:var(--rail) minmax(240px,1fr) auto;align-items:center;column-gap:var(--gap);position:relative}
+.brand{display:flex;align-items:center;gap:11px;color:var(--title);width:fit-content}
+.brand:hover,.views a:hover,.downloads a:hover{text-decoration:none}
+.brand>svg{flex:none;width:58px;height:58px}
+.brand>span{font:normal 34px/.99 'Times New Roman',serif;letter-spacing:-1.55px}
+.brand small{display:block;font:normal 12px/1.1 var(--serif);letter-spacing:.08px;white-space:nowrap;margin-top:4px}
+.find{position:relative;width:min(100%,448px);z-index:75}
+.search-box{display:flex;align-items:center;gap:10px;border:1px solid var(--edge);border-radius:3px;height:39px;padding:0 11px}
+.search-box:focus-within{outline:1px solid var(--link);border-color:var(--link)}
+.search-box .icon{color:var(--muted);width:19px;height:19px}
+.search-box input{width:100%;min-width:0;border:none;background:transparent;font-size:15px;line-height:1.3;padding:4px 0;outline:0}
+.search-box input::placeholder{color:var(--muted);opacity:.92}
+.search-box kbd{font:14px/1 var(--sans);border:1px solid var(--rule);color:var(--muted);padding:3px 6px;background:var(--surface);border-radius:3px}
+.search-box:focus-within kbd{display:none}
+.settings,.results{border:1px solid var(--rule);box-shadow:0 4px 15px #0d25441e;background:var(--bg);position:absolute;top:calc(100% + 8px);font-size:14px;z-index:80}
+.results{left:0;width:100%;max-height:65vh;overflow:auto}
+.results button,.results p{display:block;padding:10px 13px;text-align:left;width:100%;line-height:1.4}
+.results button{border-bottom:1px solid var(--rule)}
+.results button:hover,.results button[aria-selected=true]{background:var(--stripe);text-decoration:none}
+.results b,.results span{display:block}
+.results b{color:var(--link)}
+.results span{font-size:13px;margin-top:3px}
+.tools,.tools button{display:flex;align-items:center}
+.tools{gap:25px;font-size:14px;line-height:1.2}
+.tools button{min-height:37px;gap:8px}
+#mobile-search{display:none}
+.aa{font:21px/1 var(--serif);letter-spacing:-.7px}
+.appear{position:relative}
+.chev.icon{width:14px;height:14px;stroke-width:2}
+button[aria-expanded=true] .chev{transform:rotate(180deg)}
+.settings{padding:18px 20px;width:198px;right:0}
+.settings fieldset{padding:0;border:0;display:flex;flex-direction:column;gap:10px}
+.settings fieldset+fieldset{margin-top:22px}
+.settings legend{border-bottom:1px solid var(--rule);width:100%;font-weight:600;padding:0 0 7px;margin-bottom:12px}
+.settings label{display:flex;align-items:center;gap:9px;cursor:pointer}
+.settings input{margin:0;accent-color:var(--link)}
+.layout{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);column-gap:var(--gap);margin-top:38px}
+#rail{min-width:0;align-self:stretch}
+#toc{position:sticky;top:2rem;padding-top:7px;max-height:calc(100vh - 3rem);overflow-y:auto;font-size:14px;line-height:1.38;scrollbar-width:thin}
+#toggle,.paperlinks h2{font-size:15px;color:var(--title);font-weight:650;padding:0 0 11px;border-bottom:1px solid var(--rule);width:100%}
+#toggle{gap:9px;text-align:left}
+#toggle:hover{color:var(--link);text-decoration:none}
+#toggle .chev{margin-left:auto;color:var(--muted)}
+#chapters{display:flex;flex-direction:column;padding-top:11px}
+#chapters a{padding:8px 0 8px 13px;border-left:2px solid transparent;color:var(--link)}
+#chapters a[aria-current]{font-weight:600;color:var(--title);border-color:var(--link)}
+.paperlinks{margin-top:38px}
+.paperlinks a{display:flex;justify-content:space-between;gap:6px;padding:7px 0}
+.paperlinks a:first-of-type{margin-top:8px}
+.paperlinks a span{color:var(--muted);font-size:13px;white-space:nowrap}
+main,.reading,.text{min-width:0}
+h1,.text h2{color:var(--title);font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(36px,3.05vw,48px);line-height:1.14;letter-spacing:-.026em;text-wrap:balance}
+.byline{display:flex;flex-wrap:wrap;gap:5px 11px;font:14px/1.45 var(--sans);align-items:baseline;color:var(--muted);margin-top:13px}
+.byline a:first-child{font-size:16px}
+.byline i{color:var(--muted);font-style:normal}
+.record{white-space:nowrap}
+.toolbar{display:flex;justify-content:space-between;align-items:stretch;border-bottom:1px solid var(--edge);border-top:1px solid var(--rule);margin:23px 0 24px;gap:10px;min-height:46px}
+.views,.downloads{display:flex;align-items:stretch;gap:23px;line-height:1.1}
+.toolbar a{display:flex;align-items:center;position:relative;white-space:nowrap;font-size:15px;padding:13px 0 12px}
+.views a[aria-current]{color:var(--title);font-weight:600}
+.views a:after,.downloads a:after{content:'';height:2px;position:absolute;bottom:-1px;left:0;right:0}
+.toolbar a:hover:after{background:var(--link)}
+.views a[aria-current]:after{background:var(--title)}
+.downloads a{font-size:14px}
+.downloads .icon{margin-right:6px;width:18px;height:18px}
+.downloads a:first-child .icon{color:var(--warm)}
+.downloads a span{margin-left:.24em}
+.reading{display:grid;grid-template-columns:minmax(0,1fr) var(--right);gap:clamp(27px,2.85vw,49px);align-items:start}
+.margin{grid-column:2;grid-row:1;margin-top:4px;border:1px solid var(--edge);padding:6px;font-size:14px;background:var(--surface)}
+.margin h2{font-weight:650;font-size:15px;line-height:1.4;text-align:center;color:var(--title);background:var(--stripe);padding:7px 3px}
+.drawing{background:#fff}
+.drawing svg{display:block;width:100%;height:auto;margin:auto;max-height:347px}
+.adjust{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 9px;border-block:1px solid var(--rule)}
+.adjust output{font:17px/1.25 var(--serif);min-width:67px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.adjust button{color:var(--link);min-height:24px;min-width:21px}
+.adjust input{flex:1;width:0;min-width:25px;margin:0;accent-color:var(--link);cursor:pointer;height:4px}
+figcaption{line-height:1.48;padding:12px 9px 15px;font-size:14px}
+.blue{color:var(--link)}.rust{color:var(--warm)}
+figcaption .blue,figcaption .rust{font-weight:600}
+.info dl{margin:13px 9px 9px;line-height:1.4;display:grid;grid-template-columns:auto 1fr;gap:9px 13px}
+.info dt{font-weight:600}
+.text{grid-column:1;grid-row:1;font-size:var(--size);line-height:1.63;overflow-wrap:break-word}
+.text p{margin-bottom:.94em}
+.text a{overflow-wrap:anywhere}
+.text h2{font-size:1.75em;line-height:1.25;letter-spacing:-.015em;border-bottom:1px solid var(--rule);padding-bottom:.2em;margin:1.32em 0 .56em;text-wrap:pretty}
+.text h3{font-weight:600;font-size:1.1em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.text strong{font-weight:650;color:var(--title)}
+.text sup:not(.equation sup){font-size:.69em;line-height:0;margin-left:.12em;vertical-align:super;white-space:nowrap}
+.text sup a{font-weight:500}
+var,.math,.equation{font-family:'Times New Roman','Cambria Math',serif}
+var,.math{font-size:1.1em;line-height:1}
+.equation{font-size:1.29em;line-height:1.5;text-align:center;margin:1.02em 0 1.15em;letter-spacing:.012em}
+.math var,.equation var{font-size:1em}
+.equation sub,.equation sup,.math sub{font-size:.65em;line-height:0}
+.equation sup{vertical-align:super}
+.pair{display:flex;gap:clamp(20px,4vw,66px);justify-content:center;flex-wrap:wrap;margin-top:1.25em}
+.pair>span,.compact>span{white-space:nowrap}
+.frac{display:inline-flex;vertical-align:middle;flex-direction:column;line-height:1.27;align-items:stretch;text-align:center}
+.frac>span{padding:0 .25em}
+.frac>span:first-child{border-bottom:1px solid;margin-bottom:.1em}
+details{margin:1.25em 0;border:1px solid var(--rule);background:var(--surface)}
+details summary{cursor:pointer;padding:.85em 1.05em;color:var(--link);font-size:.92em;font-weight:600;line-height:1.4}
+details summary:hover{text-decoration:underline}
+details summary::marker{font-size:.88em}
+details>div{padding:.2em 1.1em .3em;font-size:.96em}
+blockquote{margin:1.5em 0 1.4em .45em;border-left:3px solid var(--edge);font:italic 1.28em/1.52 var(--serif);padding:.08em .7em .08em 1.12em;color:var(--title)}
+blockquote cite{display:block;margin-top:.82em;font:normal .67em/1.4 var(--sans);color:var(--muted)}
+#references ol{padding-left:1.3em;font-size:.88em}
+#references li{padding-left:.24em;margin-bottom:.74em}
+#references li>a:first-child{font-weight:600;margin-right:.28em}
+#references li:target,sup:target,.locate{background:var(--marked);box-shadow:0 0 0 4px var(--marked)}
+.bibhead,.actions{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.bibhead{margin-top:1.75em}
+#copy,.actions{font-size:15px;color:var(--link)}
+#bib{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);background:var(--surface);padding:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+body>footer{border-top:1px solid var(--rule);padding:19px 0 26px;display:flex;gap:17px;align-items:center;color:var(--muted);font-size:14px;margin-top:60px}
+footer a:last-child{margin-left:auto}
+@media(min-width:1700px){:root{--size:18px}}
+@media(max-width:1190px){
+:root{--gap:27px;--rail:173px;--right:273px}
+.frame{width:94%}
+.layout{margin-top:30px}
+.brand{gap:7px}.brand>svg{width:51px;height:51px}
+.brand>span{font-size:31px}
+#toc{font-size:13.5px}
+#chapters a{padding-left:9px}
+.reading{gap:25px}
+}
+@media(max-width:1020px){
+.utility{grid-template-columns:175px 1fr auto;min-height:78px}
+.layout{display:block;margin-top:21px}
+#rail{position:relative;z-index:10}
+#toc{position:relative;top:0;overflow:visible;padding:0;max-height:none;margin:0 0 9px}
+.toc-head{display:flex}
+#toggle{width:auto;border:0;padding:4px 0;color:var(--link);font-size:14px;font-weight:550}
+#chapters{margin:4px 0 14px;border-block:1px solid var(--rule);padding:8px 0;display:grid;grid-template-columns:1fr 1fr}
+.paperlinks{display:none}
+h1{font-size:clamp(33px,4.05vw,41px)}
+.frame{width:92%}
+.margin{font-size:13px}
+.tools{gap:20px}
+}
+@media(max-width:840px){
+.tool-name{display:none}
+.utility{column-gap:25px}
+.reading{display:block}
+.margin{float:right;margin:5px 0 18px 24px;width:38%;min-width:251px}
+.reading:after{display:block;clear:both;content:''}
+.info dl{margin-inline:6px;column-gap:8px}
+.text h2{overflow:hidden}
+.text{font-size:calc(var(--size) - .5px)}
+.toolbar{margin:19px 0 20px}
+}
+@media(max-width:700px){
+.utility{min-height:70px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand>svg{width:45px;height:45px}.brand>span{font-size:28px}.brand small{font-size:11px;margin-top:3px}
+.tools{gap:19px}.tools button{gap:4px}
+.tools .icon:not(.chev){width:21px;height:21px}
+.find{display:none;order:3;width:100%;padding-bottom:12px}
+.find.active{display:block}
+.find .results{top:calc(100% - 7px)}
+.search-box input{font-size:16px}
+.search-box kbd{display:none}
+#mobile-search{display:inline-flex}
+#display .chev{display:none}
+.settings{right:-40px}
+.layout{margin-top:16px}
+#toc{margin-bottom:11px}
+.frame{width:calc(100% - 38px)}
+h1{font-size:clamp(30px,6.55vw,37px);line-height:1.12;letter-spacing:-.02em}
+.byline{font-size:13px;gap:4px 8px;margin-top:11px}
+.byline a:first-child{font-size:14px}
+.toolbar{margin:17px 0 18px;min-height:42px}
+.views,.downloads{gap:15px}
+.downloads .icon{width:16px;height:16px;margin-right:4px}
+.toolbar a{font-size:14px}
+.downloads a span{display:none}
+.margin{float:none;margin:0 auto 24px;width:min(100%,365px);min-width:0}
+.info{display:none}
+.text{font-size:var(--size);line-height:1.57}
+.text h2{font-size:1.58em;margin-top:1.1em}
+#lead p:last-child{margin-bottom:1.45em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.equation{font-size:1.16em}
+body>footer{font-size:13px;gap:10px;flex-wrap:wrap}
+footer span{display:none}
+.adjust{padding:13px}
+}
+@media(max-width:485px){
+.toolbar{flex-direction:column;gap:0;border:0}
+.views,.downloads{border-bottom:1px solid var(--rule);gap:24px}
+.views{border-color:var(--edge)}
+.downloads{justify-content:space-between;gap:8px}
+.downloads a span{display:inline}
+.toolbar a{padding:11px 0}
+.byline i:last-of-type{display:none}.record{width:100%}
+#chapters{grid-template-columns:1fr}
+}
+@media(max-width:355px){.downloads a span{display:none}.tools{gap:13px}.frame{width:92%}.tools button{gap:0}}
+@media print{
+:root,:root[data-mode]{--ink:#111;--title:#000;--link:#111;--muted:#333;--surface:white;--bg:white;--rule:#aaa;--size:11pt}
+@page{margin:17mm}
+.mast,#rail,.toolbar,.adjust,.info,.actions,#copy,body>footer,.skip{display:none!important}
+.layout,.reading{display:block!important;margin:0}
+.frame{width:100%}
+h1{font-size:23pt}
+.byline{margin-bottom:18pt;font-size:10pt}
+.text{font-size:11pt;line-height:1.38}
+.margin{float:right;width:33%;margin:3pt 0 9pt 15pt;break-inside:avoid}
+figcaption,.margin h2{font-size:9pt}
+.text h2{break-after:avoid}
+details,.equation,blockquote,li{break-inside:avoid}
+details summary{color:#111;padding:.6em 1em}
+#bib{font-size:9pt}
+p{widows:3;orphans:3}
+}
+
+.readout{display:flex;justify-content:space-between;align-items:baseline;padding:7px 9px;line-height:1.4;border-bottom:1px solid var(--rule)}
+.readout span+span{font:19px/1.3 var(--serif);font-variant-numeric:tabular-nums}
+.info dd{min-width:0;overflow-wrap:anywhere}
+.text math{font-size:1.03em}
+.adjust{flex-wrap:wrap;justify-content:space-between;gap:5px 8px}
+.adjust label{font-weight:600}
+.adjust input{flex:1 0 100%;width:100%;height:22px;margin:0}
+.snap{display:flex;gap:7px;padding:0 9px 9px}
+.snap button{flex:1 1 auto;cursor:pointer;border:1px solid var(--edge);text-align:center;border-radius:2px;min-height:34px;background:var(--bg);color:var(--link);font:500 .97em var(--sans)}
+.snap button:hover{border-color:var(--link);text-decoration:underline}
+#diff{color:var(--warm)}
+.equation{overflow-wrap:anywhere}
+#share{font-size:16px}
+#article>section{scroll-margin-top:16px}
+.readout{gap:6px;flex-wrap:wrap}
+@media print{.snap,.adjust input{display:none}}
+
+.text sub{line-height:0}
+@media print{.readout{break-inside:avoid}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="i-search"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></g><g id="i-print"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></g><g id="i-chev"><path d="m5 9 7 7 7-7"/></g><g id="i-list"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></g><g id="i-reset"><path d="M3.5 4.5V10h5.6M4 9.5a8 8 0 1 1 .8 7"/></g><g id="i-external"><path d="M5 4h4M5 4H3v17h17v-6M13 3h8v8M21 3 9 15" stroke-width="1.85"/></g><g id="i-download"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></g><g id="i-code"><path d="m7 6-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></g><g id="i-quote"><path d="M4 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4H4zM14 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4h-3z" fill="currentColor" stroke-width="1.1"/></g><g id="i-copy"><rect x="8" y="8" width="13" height="13" rx="1.6"/><path d="M16 5V3H3v13h2"/></g><g id="i-pdf"><path d="M5 2h9l5.3 5.3V22H5zM14 2v6h5"/><path d="M8.2 18.4c2.2-2.5 4.7-9 3.7-9.7-1.6-.5-1.2 5.7 3.4 6.9 2.9.7 1.8-2.4-2.1-1.1-3.8 1.2-6.9 2.7-5 3.9Z" stroke-width="1.25"/></g></defs></svg>
+<a class="skip" href="#main">Skip to article</a>
+<header class="mast" id="top">
+  <div class="frame utility">
+    <a class="brand" href="../../encyclopedia.html" aria-label="molXiv Encyclopedia"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true"><g transform="rotate(21 32 32)"><circle cx="32" cy="32" r="23.8" stroke-width="1.25"/><path d="M32 3v58M8.2 32h47.6" stroke-width="1.05"/><ellipse cx="32" cy="32" rx="6.6" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="13.1" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="18.65" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="22.1" ry="23.8" stroke-width=".7"/><path d="M8.84 37.5 Q32 38.77 55.16 37.5" stroke-width=".72"/><path d="M8.84 26.5 Q32 25.23 55.16 26.5" stroke-width=".72"/><path d="M10.74 42.7 Q32 45.16 53.26 42.7" stroke-width=".72"/><path d="M10.74 21.3 Q32 18.84 53.26 21.3" stroke-width=".72"/><path d="M13.85 47.4 Q32 50.94 50.15 47.4" stroke-width=".72"/><path d="M13.85 16.6 Q32 13.06 50.15 16.6" stroke-width=".72"/><path d="M17.94 51.2 Q32 55.62 46.06 51.2" stroke-width=".72"/><path d="M17.94 12.8 Q32 8.38 46.06 12.8" stroke-width=".72"/><path d="M22.92 54.0 Q32 59.06 41.08 54.0" stroke-width=".72"/><path d="M22.92 10.0 Q32 4.94 41.08 10.0" stroke-width=".72"/><circle cx="32" cy="3.2" r="1.55" fill="currentColor"/><circle cx="32" cy="60.8" r="1.55" fill="currentColor"/></g>
+    <g transform="rotate(-32 32 32)"><path d="M8.5 26.2C-4 30 .1 36 11 38.7C21 41.2 43 41.2 53 38.7C65 35.7 67 29.5 55.5 26.2" stroke-width="1.75"/><path d="M2.3 33.1C6 24.1 58 23.1 61.7 33.1" stroke-dasharray="1.1 1.55" stroke-width=".88"/><circle cx="49" cy="39.4" r="2.3" fill="currentColor"/></g></svg><span>molXiv<small>Encyclopedia</small></span></a>
+    <div class="find" role="search">
+      <div class="search-box"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="search" placeholder="Search this article" aria-label="Search this article" autocomplete="off" autocapitalize="off" spellcheck="false" aria-controls="results" aria-expanded="false" role="combobox" aria-autocomplete="list"><kbd>/</kbd></div>
+      <div class="results" role="listbox" id="results" aria-label="Search results" hidden></div>
+    </div>
+    <div class="tools">
+      <button id="mobile-search" aria-label="Search this article" aria-expanded="false"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg></button>
+      <div class="appear">
+        <button id="display" aria-label="Appearance" aria-expanded="false" aria-controls="settings"><span class="aa">Aa</span><span class="tool-name">Appearance</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div id="settings" class="settings" hidden>
+          <fieldset><legend>Text size</legend>
+            <label><input type="radio" name="size" value="small">Small</label>
+            <label><input type="radio" name="size" value="standard" checked>Standard</label>
+            <label><input type="radio" name="size" value="large">Large</label>
+          </fieldset>
+          <fieldset><legend>Colour</legend>
+            <label><input type="radio" name="mode" value="light" checked>Light</label>
+            <label><input type="radio" name="mode" value="paper">Sepia</label>
+            <label><input type="radio" name="mode" value="dark">Dark</label>
+          </fieldset>
+        </div>
+      </div>
+      <button id="print" aria-label="Print this page"><svg class="icon print" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-print"/></svg><span class="tool-name">Print</span></button>
+    </div>
+  </div>
+</header>
+<div class="frame layout">
+  <aside id="rail">
+    <nav aria-label="Table of contents" id="toc">
+      <div class="toc-head"><button id="toggle" aria-expanded="true" aria-controls="chapters"><svg class="icon list" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-list"/></svg><span>Contents</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button></div>
+      <div id="chapters">
+<a href="#overview" aria-current="location">Overview</a>
+<a href="#energy">The Mellin transform</a>
+<a href="#liouville">Two expansions</a>
+<a href="#equations">The differential equations</a>
+<a href="#sharing">Sharing the energy</a>
+<a href="#product">Which derivative?</a>
+<a href="#loops">The one-loop question</a>
+<a href="#references">Notes and references</a>
+</div>
+<div class="paperlinks"><h2>In the paper</h2>
+<a href="paper.pdf#page=2" target="_blank" rel="noopener">Introduction <span>p. 2</span></a>
+<a href="paper.pdf#page=9" target="_blank" rel="noopener">Gravitons <span>p. 9</span></a>
+<a href="paper.pdf#page=12" target="_blank" rel="noopener">Coupled equations <span>p. 12</span></a>
+<a href="paper.pdf#page=16" target="_blank" rel="noopener">Gluons <span>p. 16</span></a>
+<a href="paper.pdf#page=21" target="_blank" rel="noopener">Graviton OPE <span>p. 21</span></a>
+<a href="paper.pdf#page=26" target="_blank" rel="noopener">Gluon OPE <span>p. 26</span></a>
+<a href="paper.pdf#page=29" target="_blank" rel="noopener">Discussion <span>p. 29</span></a>
+</div>
+</nav>
+  </aside>
+  <main id="main">
+    <header class="titleblock" id="overview">
+      <h1>Partial Differential Equations for MHV Celestial Amplitudes in Liouville Theory</h1>
+      <p class="byline"><a href="../../" target="_blank" rel="noopener">Igor Mol</a><i>·</i><time datetime="2024-09-09">9 September 2024</time><i>·</i><a class="record" href="./" target="_blank" rel="noopener">molXiv:hep-th/2024.0002 <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+      <div class="toolbar">
+        <nav class="views" aria-label="Article views">
+          <a href="#overview" data-view="article" aria-current="page">Article</a>
+          <a href="#abstract" data-view="abstract">Abstract</a>
+          <a href="#citation" data-view="citation">Cite</a>
+        </nav>
+        <nav class="downloads" aria-label="Manuscript files">
+          <a href="paper.pdf" target="_blank" rel="noopener" title="Open the complete paper (33 pages)"><svg class="icon pdf" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pdf"/></svg>PDF</a>
+          <a href="https://arxiv.org/src/2409.05936v3" target="_blank" rel="noopener" title="Download the complete LaTeX source"><svg class="icon code" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg>LaTeX<span> source</span></a>
+          <a href="citation.bib" download="Mol_Liouville.bib" title="Download the BibTeX citation"><svg class="icon quote" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</a>
+        </nav>
+      </div>
+    </header>
+    <div class="reading">
+      <aside class="margin" aria-label="Illustration and manuscript details">
+        <figure class="plate" id="split"><h2>Sharing the energy</h2>
+<div class="drawing"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 294" role="img" aria-label="The first gluon carries 20 per cent and the second 80 per cent of the total energy. Relative to equal sharing the logarithm changes by −0.446."><rect width="350" height="294" fill="#fff"/><text font-family="Georgia,serif" x="44" y="24" fill="#174f7d" font-size="17" text-anchor="start" >ω₁  ·  20%</text><text font-family="Georgia,serif" x="316" y="24" fill="#a04524" font-size="17" text-anchor="end" >ω₂  ·  80%</text><rect x="44" y="35" width="54.400000000000006" height="11" fill="#174f7d"/><rect x="98.4" y="35" width="217.6" height="11" fill="#a04524"/><rect x="97.4" y="34" width="2" height="13" fill="#fff"/><path d="M44 51v5h272v-5" stroke="#263b4d" fill="none" stroke-width="1.1" /><text font-family="Georgia,serif" x="180" y="76" fill="#263b4d" font-size="16" text-anchor="middle" >Ω = ω₁ + ω₂</text><path d="M112 100V226" stroke="#d6e0e6" fill="none" stroke-width="1" /><path d="M180 100V226" stroke="#d6e0e6" fill="none" stroke-width="1" stroke-dasharray="3 3"/><path d="M248 100V226" stroke="#d6e0e6" fill="none" stroke-width="1" /><path d="M316 100V226" stroke="#d6e0e6" fill="none" stroke-width="1" /><path d="M44 100H316" stroke="#263b4d" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="35" y="105" fill="#263b4d" font-size="14" text-anchor="end" >0</text><path d="M44 131.5H316" stroke="#d6e0e6" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="35" y="136.5" fill="#263b4d" font-size="14" text-anchor="end" >−0.5</text><path d="M44 163H316" stroke="#d6e0e6" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="35" y="168" fill="#263b4d" font-size="14" text-anchor="end" >−1</text><path d="M44 194.5H316" stroke="#d6e0e6" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="35" y="199.5" fill="#263b4d" font-size="14" text-anchor="end" >−1.5</text><path d="M44 226H316" stroke="#d6e0e6" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="35" y="231" fill="#263b4d" font-size="14" text-anchor="end" >−2</text><path d="M44 94V226H316" stroke="#263b4d" fill="none" stroke-width="1.1" /><path d="M54.88 218.02L57.60 204.63L60.32 193.81L63.04 184.77L65.76 177.04L68.48 170.31L71.20 164.36L73.92 159.06L76.64 154.29L79.36 149.97L82.08 146.03L84.80 142.42L87.52 139.10L90.24 136.04L92.96 133.20L95.68 130.56L98.40 128.12L101.12 125.83L103.84 123.71L106.56 121.72L109.28 119.86L112.00 118.12L114.72 116.50L117.44 114.98L120.16 113.56L122.88 112.23L125.60 110.98L128.32 109.82L131.04 108.74L133.76 107.74L136.48 106.81L139.20 105.94L141.92 105.14L144.64 104.41L147.36 103.74L150.08 103.13L152.80 102.57L155.52 102.07L158.24 101.63L160.96 101.25L163.68 100.91L166.40 100.63L169.12 100.40L171.84 100.23L174.56 100.10L177.28 100.03L180.00 100.00L182.72 100.03L185.44 100.10L188.16 100.23L190.88 100.40L193.60 100.63L196.32 100.91L199.04 101.25L201.76 101.63L204.48 102.07L207.20 102.57L209.92 103.13L212.64 103.74L215.36 104.41L218.08 105.14L220.80 105.94L223.52 106.81L226.24 107.74L228.96 108.74L231.68 109.82L234.40 110.98L237.12 112.23L239.84 113.56L242.56 114.98L245.28 116.50L248.00 118.12L250.72 119.86L253.44 121.72L256.16 123.71L258.88 125.83L261.60 128.12L264.32 130.56L267.04 133.20L269.76 136.04L272.48 139.10L275.20 142.42L277.92 146.03L280.64 149.97L283.36 154.29L286.08 159.06L288.80 164.36L291.52 170.31L294.24 177.04L296.96 184.77L299.68 193.81L302.40 204.63L305.12 218.02" stroke="#174f7d" fill="none" stroke-width="2.6" /><path d="M44 128.11608746559043H98.4V226" stroke="#a04524" fill="none" stroke-width="1.4" stroke-dasharray="4 3"/><circle cx="98.4" cy="128.11608746559043" r="6.8" fill="#a04524" stroke="white" stroke-width="1.8"/><path d="M44 226v5" stroke="#263b4d" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="44" y="248" fill="#263b4d" font-size="16" text-anchor="middle" >0</text><path d="M112 226v5" stroke="#263b4d" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="112" y="248" fill="#263b4d" font-size="16" text-anchor="middle" >¼</text><path d="M180 226v5" stroke="#263b4d" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="180" y="248" fill="#263b4d" font-size="16" text-anchor="middle" >½</text><path d="M248 226v5" stroke="#263b4d" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="248" y="248" fill="#263b4d" font-size="16" text-anchor="middle" >¾</text><path d="M316 226v5" stroke="#263b4d" fill="none" stroke-width="1" /><text font-family="Georgia,serif" x="316" y="248" fill="#263b4d" font-size="16" text-anchor="middle" >1</text><text font-family="Georgia,serif" x="180" y="203" fill="#174f7d" font-size="17" text-anchor="middle" >log [4t (1 − t)]</text><text font-family="Georgia,serif" x="180" y="278" fill="#263b4d" font-size="17" text-anchor="middle" >Energy fraction  t</text></svg></div>
+<div class="adjust">
+<label for="fraction">First gluon’s share</label><output for="fraction" id="share">20%</output>
+<input id="fraction" type="range" min="5" max="95" step="1" value="20" aria-valuetext="20 per cent">
+</div>
+<div class="readout" aria-live="polite" aria-atomic="true"><span>Change in the logarithm</span><span id="diff">−0.446</span></div>
+<figcaption><b>Fig. 1.</b> Vary the division of a fixed energy Ω between two gluons. The curve gives the change in the logarithm in <a href="paper.pdf#page=27">Eq. (189)</a> relative to equal sharing. <a href="#sharing">Calculation</a></figcaption>
+<div class="snap"><button id="swap" type="button">Swap shares</button><button id="equal" type="button">Equal shares</button><button id="reset" type="button">Reset</button></div>
+</figure>
+        <div class="info">
+          <h2>About the paper</h2>
+          <dl>
+            <dt>Author</dt><dd>Igor Mol</dd>
+            <dt>Version</dt><dd><a href="https://arxiv.org/abs/2409.05936v3">arXiv:2409.05936v3</a></dd>
+            <dt>Subject</dt><dd><a href="#liouville">Celestial holography</a></dd>
+            <dt>Manuscript</dt><dd><a href="paper.pdf" target="_blank" rel="noopener">33 pages</a></dd>
+            <dt>Source</dt><dd><a href="https://arxiv.org/src/2409.05936v3" target="_blank" rel="noopener">LaTeX on arXiv</a></dd>
+            <dt>Citation</dt><dd><a href="#citation">View BibTeX</a></dd>
+          </dl>
+        </div>
+      </aside>
+      <div class="text">
+      <article data-pane="article" id="article">
+<section id="lead" aria-label="Overview">
+<p>Suppose that a quantum correction to a scattering amplitude contains the logarithm of the energy of a gluon. In computing the celestial amplitude we have integrated over that very energy. Could we still recognise the logarithm?</p>
+<p><strong>We could. It would reappear as a derivative with respect to the conformal dimension of the gluon.</strong></p>
+<p>Let us now reverse the question. Suppose we found such a derivative in a calculation performed entirely on a two-dimensional sphere. What reason would we have to suspect that we had calculated a quantum correction to the scattering of gluons in four-dimensional spacetime?</p>
+<p>The paper proposes a test. We shall single out two of the gluons taking part in the scattering and ask how they share their energy.<sup><a href="#note1" id="ref1">[1]</a></sup></p>
+</section>
+<section id="energy">
+<h2>Where has the energy gone?</h2>
+<p>A point on the celestial sphere specifies the direction of a massless particle. To specify its momentum we also need an energy. Keep the direction fixed and measure the energy ω in units of a fixed energy <var>m</var>. Write <var>x</var> = ω/<var>m</var>.</p>
+<p>Let <var>f</var>(<var>x</var>) denote the dependence of the amplitude on this variable. Integrate over all positive energies, assigning to each the weight <var>x</var><sup>Δ−1</sup>. We obtain the <em>Mellin transform</em><sup><a href="#note2" id="ref2">[2]</a></sup></p>
+<div class="equation"><var>F</var>(Δ) = ∫<sub>0</sub><sup>∞</sup> <var>x</var><sup>Δ−1</sup> <var>f</var>(<var>x</var>) d<var>x</var>.</div>
+<p>We are free to vary Δ. In the celestial description this label is the conformal dimension of the operator associated with the particle. Differentiate the weight with respect to Δ. We find</p>
+<div class="equation"><span class="frac"><span>∂</span><span>∂Δ</span></span> <var>x</var><sup>Δ−1</sup> = <var>x</var><sup>Δ−1</sup> log <var>x</var>.</div>
+<p>Thus, wherever we may differentiate under the integral, the transform of <var>f</var>(<var>x</var>) log <var>x</var> is precisely <var>F</var>′(Δ). This answers our first question. It also tells us why the second is more difficult. The identity holds whatever the origin of the logarithm.</p>
+</section>
+<section id="liouville">
+<h2>Two perturbation expansions</h2>
+<p>In four dimensions we may calculate a scattering amplitude by summing Feynman diagrams. At tree level the diagrams have no closed loops. At the next order we encounter diagrams with one loop.</p>
+<p>Consider amplitudes in which, with all momenta taken as outgoing, two particles have negative helicity and the remaining particles have positive helicity. These are the <em>maximally helicity violating</em> (MHV) amplitudes. For gluons and gravitons there is a second way of obtaining the tree result.</p>
+<p>Liouville theory describes a scalar field on a two-dimensional surface. Insert a suitable operator at each of the prescribed points on the sphere. In the semiclassical limit, in which the Liouville coupling <var>b</var> tends to zero, the correlation functions of these operators, supplied with the appropriate helicity factors, reproduce the tree-level celestial amplitudes. For gravitons there is a further operation which shifts the conformal dimensions.<sup><a href="#note3" id="ref3">[3]</a></sup></p>
+<p>What if we refrain from taking the limit? The paper adopts the expressions at non-zero <var>b</var> as a model and calls them <em>celestial Liouville amplitudes</em>. We may now expand in <var>b</var>². The two calculations agree at the first term. Must the next terms have anything to do with one another?</p>
+</section>
+<section id="equations">
+<h2>What the differential equations tell us</h2>
+<p>Choose a complex coordinate <var>z</var> on the sphere. How does a correlation function change if we rescale all the <var>z</var> coordinates together, holding the antiholomorphic coordinates fixed? A conformal Ward identity answers this question in terms of the weights of the inserted operators.</p>
+<p>To see how the energies enter, observe that the inverse Mellin transform contains <var>x</var><sup>−Δ</sup>. Hence</p>
+<div class="equation">−<var>x</var> <span class="frac"><span>∂</span><span>∂<var>x</var></span></span> <var>x</var><sup>−Δ</sup> = Δ<var>x</var><sup>−Δ</sup>.</div>
+<p>A factor of Δ in the Ward identity becomes a differential operator in the energy. A factor of Δ² gives the square of that operator. In this way the paper obtains a partial differential equation for gluons and a coupled system for the graviton amplitude and its generating function.<sup><a href="#note4" id="ref4">[4]</a></sup></p>
+<p>We shall examine a particular term in the proposed correction of order <var>b</var>². When two gluons become collinear, which derivative should we expect to find, and what should it act upon?</p>
+</section>
+<section id="sharing">
+<h2>How two gluons share their energy</h2>
+<p>Take two adjacent positive-helicity gluons in a colour-ordered amplitude. Write <var>z</var><sub>12</sub> = <var>z</var><sub>1</sub> − <var>z</var><sub>2</sub>. In the <em>holomorphic collinear limit</em> we let <var>z</var><sub>12</sub> tend to zero whilst keeping the antiholomorphic difference fixed. This requires treating the two coordinates as independent. Bringing two directions together on the real sky would change both.</p>
+<p>At tree level the leading singular term is a product. One factor is an amplitude with a single gluon of energy Ω = ω<sub>1</sub> + ω<sub>2</sub> in place of the pair. The other, the <em>splitting function</em>, retains the information about the division of that energy.<sup><a href="#note5" id="ref5">[5]</a></sup></p>
+<p>Give the first gluon a fraction <var>t</var> of Ω and the second the remaining fraction 1 − <var>t</var>. The logarithm in <a href="paper.pdf#page=27">Eq. (189)</a> then takes the form</p>
+<div class="equation"><var>L</var>(<var>t</var>) = log [<var>t</var>(1 − <var>t</var>) Ω |<var>z</var><sub>12</sub>| / <var>m</var>].</div>
+<p>Compare two divisions of the same energy at the same small, non-zero separation. Subtract the value for equal sharing. The separation, the total energy and the reference scale all disappear.</p>
+<div class="equation"><var>L</var>(<var>t</var>) − <var>L</var>(½) = log [4<var>t</var>(1 − <var>t</var>)].</div>
+<p>Give the first gluon a fifth of the energy. The difference is log(16/25), or about −0.446. Give it four fifths instead. The answer is exactly the same. Try interchanging the two shares in <a href="#split">Fig. 1</a>.</p>
+</section>
+<section id="product">
+<h2>Which derivative?</h2>
+<p>The single gluon which replaces the pair knows only their total energy. What becomes of the information about the division of the energy when we perform the Mellin integrals?</p>
+<p>For the two positive helicities the integral over the fraction <var>t</var> gives Euler’s beta function. Put <var>a</var> = Δ<sub>1</sub> − 1 and <var>c</var> = Δ<sub>2</sub> − 1. For positive real parts of <var>a</var> and <var>c</var>,<sup><a href="#note6" id="ref6">[6]</a></sup></p>
+<div class="equation"><var>B</var>(<var>a</var>, <var>c</var>) = ∫<sub>0</sub><sup>1</sup> <var>t</var><sup><var>a</var>−1</sup> (1 − <var>t</var>)<sup><var>c</var>−1</sup> d<var>t</var>.</div>
+<p>We recognise the trick with which we began. The factor log <var>t</var> differentiates the beta function with respect to <var>a</var>. The factor log(1 − <var>t</var>) differentiates it with respect to <var>c</var>. The logarithm of Ω/<var>m</var>, on the other hand, belongs to the remaining energy integral. It differentiates the amplitude with respect to the conformal dimension assigned to the <em>single</em> gluon.</p>
+<details><summary>Why does the single gluon have dimension Δ₁ + Δ₂ − 1?</summary><div>
+<p>Under the change of variables (ω<sub>1</sub>, ω<sub>2</sub>) = (<var>t</var>Ω, (1 − <var>t</var>)Ω), the Jacobian supplies a factor Ω. The two Mellin weights supply Ω<sup>Δ₁+Δ₂−2</sup>. The energy factor in the gluon splitting function is Ω/(ω<sub>1</sub>ω<sub>2</sub>), which supplies Ω<sup>−1</sup>. Thus the power of Ω is Δ<sub>1</sub> + Δ<sub>2</sub> − 2. Equating this to Δ − 1 gives the stated dimension.</p>
+<p>For two positive-helicity gravitons the energy factor is Ω²/(ω<sub>1</sub>ω<sub>2</sub>). The extra power of Ω raises the dimension of the resulting operator by one, to Δ<sub>1</sub> + Δ<sub>2</sub>.<sup><a href="#note7" id="ref7">[7]</a></sup></p>
+</div></details>
+<p>The rule for expanding a product of two nearby celestial operators in terms of operators at a single point is the <em>operator product expansion</em> (OPE). Our example distinguishes a derivative of a coefficient from a derivative of the operator it multiplies. Even after the integration over energies, we can tell which part of the logarithm came from sharing the energy.</p>
+</section>
+<section id="loops">
+<h2>What would count as evidence for a loop?</h2>
+<p>A logarithm by itself could hardly settle the matter. We can ask whether its angular dependence, the dimensions of the operators and the derivatives of the OPE coefficients agree with those obtained independently in a four-dimensional one-loop calculation.</p>
+<p>For gluons the paper identifies a correspondence between the deformation of the celestial OPE at order <var>b</var>² and the one-loop OPE in pure Yang–Mills theory. This is the evidence offered for the conjecture. Equality of the complete scattering amplitudes at arbitrary angles would be a stronger statement.<sup><a href="#note8" id="ref8">[8]</a></sup></p>
+<p>The graviton calculation also produces logarithms and derivatives. The <a href="https://arxiv.org/abs/2409.05936v3">arXiv abstract</a> leaves their interpretation in Einstein gravity open. To decide the question we would have to establish precisely which terms survive the holomorphic collinear limit of the loop amplitude in gravity.</p>
+</section>
+<section id="references">
+<h2>Notes and references</h2>
+<p>Page and equation numbers refer to the <a href="paper.pdf">33-page manuscript</a>. The <a href="#abstract">Abstract</a> tab reproduces the text printed on its first page. The arXiv record qualifies the interpretation of the gravitational result.</p>
+<ol>
+<li id="note1"><a href="#ref1" aria-label="Return to text for note 1">↑</a> <a href="paper.pdf#page=2" target="_blank" rel="noopener">The proposal</a>, § I and <a href="paper.pdf#page=29">§ VI</a>.</li>
+<li id="note2"><a href="#ref2" aria-label="Return to text for note 2">↑</a> <a href="paper.pdf#page=5" target="_blank" rel="noopener">The celestial transform</a>, Eq. (11) and <a href="paper.pdf#page=15">Eq. (90)</a>. For the logarithm see <a href="paper.pdf#page=23">Eq. (151)</a> and <a href="paper.pdf#page=28">Eq. (194)</a>.</li>
+<li id="note3"><a href="#ref3" aria-label="Return to text for note 3">↑</a> <a href="paper.pdf#page=8" target="_blank" rel="noopener">From a spacetime integral to Liouville theory</a>, Eqs. (30)–(37). See the <a href="paper.pdf#page=9">graviton prescription</a> in Eqs. (38)–(43) and the <a href="paper.pdf#page=16">gluon prescription</a> in Eqs. (96)–(97).</li>
+<li id="note4"><a href="#ref4" aria-label="Return to text for note 4">↑</a> <a href="paper.pdf#page=10" target="_blank" rel="noopener">The dilation Ward identity</a>, Eqs. (48)–(49), <a href="paper.pdf#page=11">Eqs. (59)–(61)</a>, <a href="paper.pdf#page=12">Eq. (68)</a> and <a href="paper.pdf#page=17">Eqs. (101)–(107)</a>.</li>
+<li id="note5"><a href="#ref5" aria-label="Return to text for note 5">↑</a> <a href="paper.pdf#page=26" target="_blank" rel="noopener">The holomorphic collinear limit</a>, § V B and <a href="paper.pdf#page=27">Eqs. (178)–(189)</a>. The graph isolates the logarithm in (189), without its splitting function or the overall coupling.</li>
+<li id="note6"><a href="#ref6" aria-label="Return to text for note 6">↑</a> <a href="paper.pdf#page=28" target="_blank" rel="noopener">The gluon operator product</a>, Eqs. (194)–(202). The energy powers in the calculation above follow directly from the splitting function in <a href="paper.pdf#page=27">Eq. (178)</a> and the Jacobian.</li>
+<li id="note7"><a href="#ref7" aria-label="Return to text for note 7">↑</a> <a href="paper.pdf#page=22" target="_blank" rel="noopener">The graviton splitting function</a>, Eq. (131), <a href="paper.pdf#page=23">Eq. (150)</a> and <a href="paper.pdf#page=24">Eqs. (156)–(159)</a>. The perturbative argument in § IV A uses a <a href="paper.pdf#page=19">large number of gravitons</a>.</li>
+<li id="note8"><a href="#ref8" aria-label="Return to text for note 8">↑</a> <a href="paper.pdf#page=29" target="_blank" rel="noopener">The one-loop conjecture</a>, § VI. Compare the <a href="paper.pdf#page=1">printed abstract</a> with the <a href="https://arxiv.org/abs/2409.05936v3">abstract in the arXiv record</a> for the same version.</li>
+</ol>
+<p>See also <a href="../2024.0001/">A Holographic Construction of MHV Graviton Amplitudes in Celestial CFT</a> and <a href="../2024.0003/celestial-ads3.html">Comments on Celestial CFT and AdS₃ String Theory</a>.</p>
+</section>
+</article>
+<section data-pane="abstract" id="abstract" aria-label="Original abstract">
+        <h2>Abstract</h2>
+<p>In this note, we continue our study of Liouville theory and celestial amplitudes by deriving a set of partial differential equations governing the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-point MHV celestial amplitudes for gluons and gravitons, parametrised by the Liouville coupling constant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>. These equations provide a systematic framework for computing the perturbative expansion in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> of the celestial amplitudes, which are known to reproduce the tree-level MHV <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-point functions for pure Yang-Mills and Einstein gravity in the semiclassical <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\to 0</annotation></semantics></math> limit. We demonstrate that the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">𝒪</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{O}(b^{2})</annotation></semantics></math> corrections are logarithmic for both gluons and gravitons. Additionally, we compute the correction to the celestial operator product expansion (OPE) parametrised by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>b</mi><mn>2</mn></msup><annotation encoding="application/x-tex">b^{2}</annotation></semantics></math> and show that it is isomorphic to the one-loop correction to the celestial OPEs of gluons and gravitons. We propose that celestial Liouville theory, extended beyond its semiclassical limit, encodes the one-loop corrections to Yang-Mills theory and perturbative gravity in flat spacetime.</p>
+<p class="actions"><a href="paper.pdf#page=1" target="_blank" rel="noopener">Read the paper <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="#overview">Return to the article</a></p>
+      </section>
+      <section data-pane="citation" id="citation" aria-label="Citation">
+        <h2>Citation</h2>
+<p>Igor Mol, <cite>Partial Differential Equations for MHV Celestial Amplitudes in Liouville Theory</cite>, 2024.</p><p><a href="https://arxiv.org/abs/2409.05936v3">arXiv:2409.05936v3</a> · <a href="./">molXiv:hep-th/2024.0002</a></p>
+<div class="bibhead"><h3>BibTeX</h3><button id="copy" type="button"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Copy BibTeX</span></button></div>
+        <pre id="bib">@misc{Mol2024240905936,
+  author        = {Mol, Igor},
+  title         = {{Partial Differential Equations for MHV Celestial Amplitudes in Liouville Theory}},
+  year          = {2024},
+  month         = sep,
+  archivePrefix = {arXiv},
+  eprint        = {2409.05936v3},
+  primaryClass  = {hep-th},
+  note          = {{arXiv}:2409.05936v3, {molXiv}:hep-th/2024.0002},
+  url           = {https://igormol-hep-th.github.io/molXiv/hep-th/2024.0002/}
+}
+</pre>
+        <p class="actions"><a href="citation.bib" download="Mol_Liouville.bib"><svg class="icon download" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg> Download .bib</a><a href="#overview">Return to the article</a></p>
+      </section>
+      </div>
+    </div>
+  </main>
+</div>
+<footer class="frame"><a href="../../" target="_blank" rel="noopener">molXiv <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="../../encyclopedia.html">molXiv Encyclopedia</a><a href="#overview">Back to top ↑</a></footer>
+
+<script>
+function difference(n){return Math.log(n*(100-n)/2500)}
+function changeLabel(n){return difference(n).toFixed(3).replace('-','−')}
+function chart(n){
+ const ink='#263b4d',blue='#174f7d',rust='#a04524',grid='#d6e0e6',x=t=>44+272*t,y=v=>100-63*v;
+ let s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 294" role="img" aria-label="The first gluon carries '+n+' per cent and the second '+(100-n)+' per cent of the total energy. Relative to equal sharing the logarithm changes by '+changeLabel(n)+'."><rect width="350" height="294" fill="#fff"/>';
+ function path(d,c,w=1,opt=''){s+='<path d="'+d+'" stroke="'+c+'" fill="none" stroke-width="'+w+'" '+opt+'/>'}
+ function text(a,b,t,c=ink,size=15,anchor='middle',opt=''){s+='<text font-family="Georgia,serif" x="'+a+'" y="'+b+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'" '+opt+'>'+t+'</text>'}
+ function bar(a,b,w,h,c){s+='<rect x="'+a+'" y="'+b+'" width="'+w+'" height="'+h+'" fill="'+c+'"/>'}
+ text(44,24,'ω₁  ·  '+n+'%',blue,17,'start');text(316,24,'ω₂  ·  '+(100-n)+'%',rust,17,'end');
+ const a=x(n/100),b=y(difference(n));
+ bar(44,35,a-44,11,blue);bar(a,35,316-a,11,rust);bar(a-1,34,2,13,'#fff');
+ path('M44 51v5h272v-5',ink,1.1);text(180,76,'Ω = ω₁ + ω₂',ink,16);
+ for(const i of [0.25,0.5,0.75,1])path('M'+x(i)+' 100V226',grid,1,i===0.5?'stroke-dasharray="3 3"':'');
+ for(let i=0;i<=4;i++){let yi=y(-i/2);path('M44 '+yi+'H316',i===0?ink:grid);text(35,yi+5,i?'−'+i/2:'0',ink,14,'end')}
+ path('M44 94V226H316',ink,1.1);
+ let d='';for(let i=4;i<=96;i++){d+=(d?'L':'M')+x(i/100).toFixed(2)+' '+y(difference(i)).toFixed(2)}
+ path(d,blue,2.6);
+ path('M44 '+b+'H'+a+'V226',rust,1.4,'stroke-dasharray="4 3"');
+ s+='<circle cx="'+a+'" cy="'+b+'" r="6.8" fill="'+rust+'" stroke="white" stroke-width="1.8"/>';
+ for(let i=0;i<=4;i++){let xi=x(i/4);path('M'+xi+' 226v5',ink);text(xi,248,['0','¼','½','¾','1'][i],ink,16)}
+ text(180,203,'log [4t (1 − t)]',blue,17);text(180,278,'Energy fraction  t',ink,17);
+ return s+'</svg>'
+}
+
+(()=>{
+'use strict';
+const $=sel=>document.querySelector(sel), $$=sel=>Array.from(document.querySelectorAll(sel));
+const root=document.documentElement, mobile=matchMedia('(max-width:700px)'), drawer=matchMedia('(max-width:1020px)');
+const views=$$('[data-view]'),panes=$$('[data-pane]'),toc=$$('#chapters a'),rail=$('#chapters'),toggle=$('#toggle'),box=$('.margin'),reading=$('.reading');
+const files={};
+for(const script of $$('script[data-file]')){
+  try {
+    const src=atob(script.textContent.trim()), bytes=new Uint8Array(src.length);
+    for(let k=0;k<src.length;k++)bytes[k]=src.charCodeAt(k);
+    files[script.dataset.file]=URL.createObjectURL(new Blob([bytes],{type:script.dataset.type}));
+  }catch(_){}
+}
+for(const a of $$('a[data-path]')){
+  let [name,hash]=a.dataset.path.split('#');
+  if(files[name])a.href=files[name]+(hash?'#'+hash:'');
+}
+function contents(show){
+  rail.hidden=!show;
+  toggle.setAttribute('aria-expanded',show.toString());
+}
+contents(!drawer.matches);
+toggle.addEventListener('click',()=>contents(rail.hidden));
+drawer.addEventListener('change',()=>contents(!drawer.matches));
+let pane='article';
+function layout(){
+  if(mobile.matches){
+    if(pane==='article')$('#lead').after(box);
+    else box.remove();
+  }else reading.prepend(box);
+}
+mobile.addEventListener('change',layout);
+const anchored=toc.map(a=>$(a.hash));
+let scrollPending=false;
+function update(){
+  scrollPending=false;
+  let active=0;
+  if(pane==='article'){
+    for(let i=1;i<anchored.length;i++)if(anchored[i].getBoundingClientRect().top<=innerHeight*.25)active=i;
+    if(scrollY>100 && Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-3)active=toc.length-1;
+  }
+  toc.forEach((a,i)=>{if(pane==='article'&&i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+function scrollUpdate(){if(!scrollPending){scrollPending=true;requestAnimationFrame(update)}}
+addEventListener('scroll',scrollUpdate,{passive:true});
+addEventListener('resize',scrollUpdate);
+function showHash(first=false){
+  let id=location.hash.slice(1);
+  pane=['abstract','citation'].includes(id)?id:'article';
+  panes.forEach(s=>s.hidden=s.dataset.pane!==pane);
+  views.forEach(a=>{if(a.dataset.view===pane)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  layout();
+  if(drawer.matches)contents(false);
+  const target=document.getElementById(id);
+  if(!id||pane!=='article'||['overview','top','article'].includes(id)) {
+    if(!first||id)window.scrollTo(0,0);
+  }else if(target){
+    const detail=target.closest('details');if(detail)detail.open=true;
+    target.scrollIntoView({block:'start'});
+  }
+  update();
+}
+addEventListener('hashchange',()=>showHash());
+document.addEventListener('click',e=>{
+  let a=e.target.closest('a[href^="#"]');
+  if(a&&a.hash===location.hash&&!e.metaKey&&!e.ctrlKey){
+    e.preventDefault();showHash();
+  }
+});
+showHash(true);
+const slider=$('#fraction');
+function render(){
+ const n=Number(slider.value);
+ $('.drawing').innerHTML=chart(n);
+ $('#share').textContent=n+'%';
+ $('#diff').textContent=changeLabel(n);
+ slider.setAttribute('aria-valuetext',n+' per cent');
+}
+slider.oninput=render;
+$('#swap').onclick=()=>{slider.value=100-Number(slider.value);render()};
+$('#equal').onclick=()=>{slider.value=50;render()};
+$('#reset').onclick=()=>{slider.value=20;render()};
+render();
+const display=$('#display'),settings=$('#settings');
+function appearance(open){settings.hidden=!open;display.setAttribute('aria-expanded',String(open))}
+display.onclick=()=>appearance(settings.hidden);
+for(const el of $$('#settings input')){
+  try{if(localStorage.getItem('molxiv.pde.'+el.name)===el.value)el.checked=true}catch(_){}
+  if(el.checked)root.dataset[el.name]=el.value;
+  el.onchange=()=>{
+    root.dataset[el.name]=el.value;
+    try{localStorage.setItem('molxiv.pde.'+el.name,el.value)}catch(_){}
+    scrollUpdate();
+  }
+}
+$('#print').onclick=()=>window.print();
+let collapsed=[];
+addEventListener('beforeprint',()=>{collapsed=$$('details:not([open])');collapsed.forEach(el=>el.open=true)});
+addEventListener('afterprint',()=>{collapsed.forEach(el=>el.open=false);collapsed=[]});
+const copy=$('#copy');
+let timer;
+copy.onclick=async()=>{
+  const bib=$('#bib'),text=bib.textContent;
+  let success=false;
+  try{await navigator.clipboard.writeText(text);success=true}
+  catch(_){
+    const selection=getSelection(),range=document.createRange();
+    range.selectNodeContents(bib);selection.removeAllRanges();selection.addRange(range);
+    try{success=document.execCommand('copy')}catch(_){}
+    if(success)selection.removeAllRanges();
+  }
+  copy.querySelector('span').textContent=success?'Copied':'Selected for copying';
+  clearTimeout(timer);timer=setTimeout(()=>copy.querySelector('span').textContent='Copy BibTeX',2600);
+};
+const find=$('.find'),query=$('#search'),results=$('#results'),smallSearch=$('#mobile-search');
+const entries=$$('.text h2,.text p:not(.actions),.text li,.text summary, #bib').map((node)=>{
+  const sec=node.closest('section');
+  const title=sec.querySelector('h2')?.textContent||'Overview';
+  const txt=node.textContent.replace(/\s+/g,' ').replace(/\[\d+\]/g,'').trim();
+  const id=sec.id==='lead'?'overview':sec.id;
+  return {node,id,title,txt};
+});
+let matches=[],cursor=-1,flash;
+function showSearch(open){
+  find.classList.toggle('active',open);smallSearch.setAttribute('aria-expanded',String(open));
+  if(open)query.focus();else{closeSearch();query.blur()}
+}
+smallSearch.onclick=()=>showSearch(!find.classList.contains('active'));
+function closeSearch(){
+  results.hidden=true;cursor=-1;query.setAttribute('aria-expanded','false');query.removeAttribute('aria-activedescendant');
+}
+function go(i){
+  const item=matches[i];if(!item)return;
+  showSearch(false);
+  if(location.hash!=='#'+item.id)history.pushState(null,'','#'+item.id);
+  showHash();
+  if(item.node.closest('details'))item.node.closest('details').open=true;
+  item.node.scrollIntoView({block:'center'});
+  $$('.locate').forEach(t=>t.classList.remove('locate'));
+  item.node.classList.add('locate');
+  clearTimeout(flash);flash=setTimeout(()=>item.node.classList.remove('locate'),3000);
+}
+function search(){
+  const q=query.value.trim().toLocaleLowerCase();
+  results.replaceChildren();closeSearch();
+  matches=[];if(!q)return;
+  matches=entries.filter(x=>x.txt.toLocaleLowerCase().includes(q)).sort((a,b)=>Number(b.node.tagName==='H2')-Number(a.node.tagName==='H2'));
+  matches.forEach((m,i)=>{
+    const b=document.createElement('button'),t=document.createElement('b'),s=document.createElement('span');
+    const at=m.txt.toLocaleLowerCase().indexOf(q),start=Math.max(0,at-32),end=Math.min(m.txt.length,at+q.length+58);
+    b.type='button';b.id='match-'+i;b.setAttribute('role','option');b.setAttribute('aria-selected','false');
+    t.textContent=m.title;
+    s.textContent=(start?'…':'')+m.txt.slice(start,end)+(end<m.txt.length?'…':'');
+    b.append(t);if(m.txt!==m.title)b.append(s);b.onclick=()=>go(i);results.append(b);
+  });
+  if(!matches.length){const p=document.createElement('p');p.textContent='No matches in this article.';results.append(p)}
+  results.hidden=false;results.scrollTop=0;query.setAttribute('aria-expanded','true');
+}
+query.oninput=search;query.onfocus=search;query.onclick=search;
+query.onkeydown=e=>{
+  if(e.key==='Enter'&&matches.length){e.preventDefault();go(Math.max(0,cursor))}
+  if(['ArrowDown','ArrowUp'].includes(e.key)&&matches.length){
+    e.preventDefault();
+    if(cursor<0)cursor=e.key==='ArrowDown'?0:matches.length-1;
+    else cursor=(cursor+(e.key==='ArrowDown'?1:-1)+matches.length)%matches.length;
+    [...results.children].forEach((b,i)=>b.setAttribute('aria-selected',String(i===cursor)));
+    query.setAttribute('aria-activedescendant','match-'+cursor);
+    results.children[cursor].scrollIntoView({block:'nearest'});
+  }
+};
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,textarea,[contenteditable]')){
+    e.preventDefault();window.scrollTo(0,0);showSearch(true);query.select();
+  }
+  if(e.key==='Escape'){
+    if(!settings.hidden){appearance(false);display.focus()}
+    if(!results.hidden||document.activeElement===query||find.classList.contains('active'))showSearch(false)
+  }
+});
+function outside(e){
+  if(!find.contains(e.target)&&!smallSearch.contains(e.target))closeSearch();
+  if(!e.target.closest('.appear'))appearance(false)
+}
+document.addEventListener('click',outside);document.addEventListener('focusin',outside);
+})();
+
+</script>
+</body>
+</html>

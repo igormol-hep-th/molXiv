@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<link rel="canonical" href="https://igormol-hep-th.github.io/molXiv/hep-th/2026.0001/celestial-rotations.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can the Celestial Stress Tensor Fail to Generate Rotations? — Igor Mol</title>
+<meta name="author" content="Igor Mol">
+<meta name="description" content="Can two preparations of gravitational radiation agree on every measurement of the shear and Bondi news, yet give different distributions of angular momentum? An illustrated account of Igor Mol’s paper.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUzMjQ4IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMjEgMzIgMzIpIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyMy44IiBzdHJva2Utd2lkdGg9IjEuMjUiLz48cGF0aCBkPSJNMzIgM3Y1OE04LjIgMzJoNDcuNiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSI2LjYiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIxMy4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxlbGxpcHNlIGN4PSIzMiIgY3k9IjMyIiByeD0iMTguNjUiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIyMi4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxwYXRoIGQ9Ik04Ljg0IDM3LjUgUTMyIDM4Ljc3IDU1LjE2IDM3LjUiIHN0cm9rZS13aWR0aD0iLjcyIi8+PHBhdGggZD0iTTguODQgMjYuNSBRMzIgMjUuMjMgNTUuMTYgMjYuNSIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgNDIuNyBRMzIgNDUuMTYgNTMuMjYgNDIuNyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgMjEuMyBRMzIgMTguODQgNTMuMjYgMjEuMyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgNDcuNCBRMzIgNTAuOTQgNTAuMTUgNDcuNCIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgMTYuNiBRMzIgMTMuMDYgNTAuMTUgMTYuNiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgNTEuMiBRMzIgNTUuNjIgNDYuMDYgNTEuMiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgMTIuOCBRMzIgOC4zOCA0Ni4wNiAxMi44IiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiA1NC4wIFEzMiA1OS4wNiA0MS4wOCA1NC4wIiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiAxMC4wIFEzMiA0Ljk0IDQxLjA4IDEwLjAiIHN0cm9rZS13aWR0aD0iLjcyIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzLjIiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjYwLjgiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48L2c+CiAgICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtMzIgMzIgMzIpIj48cGF0aCBkPSJNOC41IDI2LjJDLTQgMzAgLjEgMzYgMTEgMzguN0MyMSA0MS4yIDQzIDQxLjIgNTMgMzguN0M2NSAzNS43IDY3IDI5LjUgNTUuNSAyNi4yIiBzdHJva2Utd2lkdGg9IjEuNzUiLz48cGF0aCBkPSJNMi4zIDMzLjFDNiAyNC4xIDU4IDIzLjEgNjEuNyAzMy4xIiBzdHJva2UtZGFzaGFycmF5PSIxLjEgMS41NSIgc3Ryb2tlLXdpZHRoPSIuODgiLz48Y2lyY2xlIGN4PSI0OSIgY3k9IjM5LjQiIHI9IjIuMyIgZmlsbD0iIzFlMzI0OCIvPjwvZz48L3N2Zz4=">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#fff;--surface:#f8f9fb;--stripe:#e5ebf2;--ink:#202429;--title:#14171b;--muted:#555f6b;--link:#24559c;--visited:#4b4f92;--edge:#a9b3bf;--rule:#cdd3db;--warm:#a73e24;--marked:#fff0aa;--size:17px;--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;--gap:clamp(34px,3.1vw,55px);--rail:clamp(182px,15.1vw,222px);--right:clamp(280px,22.9vw,340px)}
+:root[data-size=small]{--size:15px}
+:root[data-size=large]{--size:20px}
+:root[data-mode=paper]{--bg:#f9f4e8;--surface:#f4ecdc;--stripe:#eae0cc;--ink:#332c23;--muted:#625446;--title:#241c15;--edge:#b4a791;--rule:#d4c7af;--link:#24538c}
+:root[data-mode=dark]{color-scheme:dark;--bg:#171a1e;--surface:#20252b;--stripe:#303b49;--ink:#e2e6e9;--title:#fafafa;--muted:#b4bcc7;--edge:#5d6978;--rule:#424b57;--link:#93bbff;--warm:#ffac90;--marked:#5d4c0f}
+html{scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,blockquote,figure,dl,dd,ol,fieldset{margin:0}
+button,input{font:inherit;color:inherit}
+button{border:0;cursor:pointer;background:none;padding:0;display:inline-flex;align-items:center;gap:7px}
+a{color:var(--link);text-decoration:none}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:.16em}
+:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+[hidden]{display:none!important}
+svg.icon{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0;vertical-align:middle;pointer-events:none}
+svg.external{width:.9em;height:.9em;vertical-align:-.07em}
+.skip{position:absolute;z-index:200;left:16px;top:-80px;background:var(--bg);padding:8px 16px}
+.skip:focus{top:6px}
+.frame{width:calc(100% - clamp(60px,8.2vw,152px));max-width:1450px;margin-inline:auto}
+.mast{border-bottom:1px solid var(--rule)}
+.utility{min-height:89px;display:grid;grid-template-columns:var(--rail) minmax(240px,1fr) auto;align-items:center;column-gap:var(--gap);position:relative}
+.brand{display:flex;align-items:center;gap:11px;color:var(--title);width:fit-content}
+.brand:hover,.views a:hover,.downloads a:hover{text-decoration:none}
+.brand>svg{flex:none;width:58px;height:58px}
+.brand>span{font:normal 34px/.99 'Times New Roman',serif;letter-spacing:-1.55px}
+.brand small{display:block;font:normal 12px/1.1 var(--serif);letter-spacing:.08px;white-space:nowrap;margin-top:4px}
+.find{position:relative;width:min(100%,448px);z-index:75}
+.search-box{display:flex;align-items:center;gap:10px;border:1px solid var(--edge);border-radius:3px;height:39px;padding:0 11px}
+.search-box:focus-within{outline:1px solid var(--link);border-color:var(--link)}
+.search-box .icon{color:var(--muted);width:19px;height:19px}
+.search-box input{width:100%;min-width:0;border:none;background:transparent;font-size:15px;line-height:1.3;padding:4px 0;outline:0}
+.search-box input::placeholder{color:var(--muted);opacity:.92}
+.search-box kbd{font:14px/1 var(--sans);border:1px solid var(--rule);color:var(--muted);padding:3px 6px;background:var(--surface);border-radius:3px}
+.search-box:focus-within kbd{display:none}
+.settings,.results{border:1px solid var(--rule);box-shadow:0 4px 15px #0d25441e;background:var(--bg);position:absolute;top:calc(100% + 8px);font-size:14px;z-index:80}
+.results{left:0;width:100%;max-height:65vh;overflow:auto}
+.results button,.results p{display:block;padding:10px 13px;text-align:left;width:100%;line-height:1.4}
+.results button{border-bottom:1px solid var(--rule)}
+.results button:hover,.results button[aria-selected=true]{background:var(--stripe);text-decoration:none}
+.results b,.results span{display:block}
+.results b{color:var(--link)}
+.results span{font-size:13px;margin-top:3px}
+.tools,.tools button{display:flex;align-items:center}
+.tools{gap:25px;font-size:14px;line-height:1.2}
+.tools button{min-height:37px;gap:8px}
+#mobile-search{display:none}
+.aa{font:21px/1 var(--serif);letter-spacing:-.7px}
+.appear{position:relative}
+.chev.icon{width:14px;height:14px;stroke-width:2}
+button[aria-expanded=true] .chev{transform:rotate(180deg)}
+.settings{padding:18px 20px;width:198px;right:0}
+.settings fieldset{padding:0;border:0;display:flex;flex-direction:column;gap:10px}
+.settings fieldset+fieldset{margin-top:22px}
+.settings legend{border-bottom:1px solid var(--rule);width:100%;font-weight:600;padding:0 0 7px;margin-bottom:12px}
+.settings label{display:flex;align-items:center;gap:9px;cursor:pointer}
+.settings input{margin:0;accent-color:var(--link)}
+.layout{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);column-gap:var(--gap);margin-top:38px}
+#rail{min-width:0;align-self:stretch}
+#toc{position:sticky;top:2rem;padding-top:7px;max-height:calc(100vh - 3rem);overflow-y:auto;font-size:14px;line-height:1.38;scrollbar-width:thin}
+#toggle,.paperlinks h2{font-size:15px;color:var(--title);font-weight:650;padding:0 0 11px;border-bottom:1px solid var(--rule);width:100%}
+#toggle{gap:9px;text-align:left}
+#toggle:hover{color:var(--link);text-decoration:none}
+#toggle .chev{margin-left:auto;color:var(--muted)}
+#chapters{display:flex;flex-direction:column;padding-top:11px}
+#chapters a{padding:8px 0 8px 13px;border-left:2px solid transparent;color:var(--link)}
+#chapters a[aria-current]{font-weight:600;color:var(--title);border-color:var(--link)}
+.paperlinks{margin-top:38px}
+.paperlinks a{display:flex;justify-content:space-between;gap:6px;padding:7px 0}
+.paperlinks a:first-of-type{margin-top:8px}
+.paperlinks a span{color:var(--muted);font-size:13px;white-space:nowrap}
+main,.reading,.text{min-width:0}
+h1,.text h2{color:var(--title);font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(36px,3.05vw,48px);line-height:1.14;letter-spacing:-.026em;text-wrap:balance}
+.byline{display:flex;flex-wrap:wrap;gap:5px 11px;font:14px/1.45 var(--sans);align-items:baseline;color:var(--muted);margin-top:13px}
+.byline a:first-child{font-size:16px}
+.byline i{color:var(--muted);font-style:normal}
+.record{white-space:nowrap}
+.toolbar{display:flex;justify-content:space-between;align-items:stretch;border-bottom:1px solid var(--edge);border-top:1px solid var(--rule);margin:23px 0 24px;gap:10px;min-height:46px}
+.views,.downloads{display:flex;align-items:stretch;gap:23px;line-height:1.1}
+.toolbar a{display:flex;align-items:center;position:relative;white-space:nowrap;font-size:15px;padding:13px 0 12px}
+.views a[aria-current]{color:var(--title);font-weight:600}
+.views a:after,.downloads a:after{content:'';height:2px;position:absolute;bottom:-1px;left:0;right:0}
+.toolbar a:hover:after{background:var(--link)}
+.views a[aria-current]:after{background:var(--title)}
+.downloads a{font-size:14px}
+.downloads .icon{margin-right:6px;width:18px;height:18px}
+.downloads a:first-child .icon{color:var(--warm)}
+.downloads a span{margin-left:.24em}
+.reading{display:grid;grid-template-columns:minmax(0,1fr) var(--right);gap:clamp(27px,2.85vw,49px);align-items:start}
+.margin{grid-column:2;grid-row:1;margin-top:4px;border:1px solid var(--edge);padding:6px;font-size:14px;background:var(--surface)}
+.margin h2{font-weight:650;font-size:15px;line-height:1.4;text-align:center;color:var(--title);background:var(--stripe);padding:7px 3px}
+.drawing{background:#fff}
+.drawing svg{display:block;width:100%;height:auto;margin:auto;max-height:347px}
+.adjust{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 9px;border-block:1px solid var(--rule)}
+.adjust output{font:17px/1.25 var(--serif);min-width:67px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.adjust button{color:var(--link);min-height:24px;min-width:21px}
+.adjust input{flex:1;width:0;min-width:25px;margin:0;accent-color:var(--link);cursor:pointer;height:4px}
+figcaption{line-height:1.48;padding:12px 9px 15px;font-size:14px}
+.blue{color:var(--link)}.rust{color:var(--warm)}
+figcaption .blue,figcaption .rust{font-weight:600}
+.info dl{margin:13px 9px 9px;line-height:1.4;display:grid;grid-template-columns:auto 1fr;gap:9px 13px}
+.info dt{font-weight:600}
+.text{grid-column:1;grid-row:1;font-size:var(--size);line-height:1.63;overflow-wrap:break-word}
+.text p{margin-bottom:.94em}
+.text a{overflow-wrap:anywhere}
+.text h2{font-size:1.75em;line-height:1.25;letter-spacing:-.015em;border-bottom:1px solid var(--rule);padding-bottom:.2em;margin:1.32em 0 .56em;text-wrap:pretty}
+.text h3{font-weight:600;font-size:1.1em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.text strong{font-weight:650;color:var(--title)}
+.text sup:not(.equation sup){font-size:.69em;line-height:0;margin-left:.12em;vertical-align:super;white-space:nowrap}
+.text sup a{font-weight:500}
+var,.math,.equation{font-family:'Times New Roman','Cambria Math',serif}
+var,.math{font-size:1.1em;line-height:1}
+.equation{font-size:1.29em;line-height:1.5;text-align:center;margin:1.02em 0 1.15em;letter-spacing:.012em}
+.math var,.equation var{font-size:1em}
+.equation sub,.equation sup,.math sub{font-size:.65em;line-height:0}
+.equation sup{vertical-align:super}
+.pair{display:flex;gap:clamp(20px,4vw,66px);justify-content:center;flex-wrap:wrap;margin-top:1.25em}
+.pair>span,.compact>span{white-space:nowrap}
+.frac{display:inline-flex;vertical-align:middle;flex-direction:column;line-height:1.27;align-items:stretch;text-align:center}
+.frac>span{padding:0 .25em}
+.frac>span:first-child{border-bottom:1px solid;margin-bottom:.1em}
+details{margin:1.25em 0;border:1px solid var(--rule);background:var(--surface)}
+details summary{cursor:pointer;padding:.85em 1.05em;color:var(--link);font-size:.92em;font-weight:600;line-height:1.4}
+details summary:hover{text-decoration:underline}
+details summary::marker{font-size:.88em}
+details>div{padding:.2em 1.1em .3em;font-size:.96em}
+blockquote{margin:1.5em 0 1.4em .45em;border-left:3px solid var(--edge);font:italic 1.28em/1.52 var(--serif);padding:.08em .7em .08em 1.12em;color:var(--title)}
+blockquote cite{display:block;margin-top:.82em;font:normal .67em/1.4 var(--sans);color:var(--muted)}
+#references ol{padding-left:1.3em;font-size:.88em}
+#references li{padding-left:.24em;margin-bottom:.74em}
+#references li>a:first-child{font-weight:600;margin-right:.28em}
+#references li:target,sup:target,.locate{background:var(--marked);box-shadow:0 0 0 4px var(--marked)}
+.bibhead,.actions{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.bibhead{margin-top:1.75em}
+#copy,.actions{font-size:15px;color:var(--link)}
+#bib{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);background:var(--surface);padding:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+body>footer{border-top:1px solid var(--rule);padding:19px 0 26px;display:flex;gap:17px;align-items:center;color:var(--muted);font-size:14px;margin-top:60px}
+footer a:last-child{margin-left:auto}
+@media(min-width:1700px){:root{--size:18px}}
+@media(max-width:1190px){
+:root{--gap:27px;--rail:173px;--right:273px}
+.frame{width:94%}
+.layout{margin-top:30px}
+.brand{gap:7px}.brand>svg{width:51px;height:51px}
+.brand>span{font-size:31px}
+#toc{font-size:13.5px}
+#chapters a{padding-left:9px}
+.reading{gap:25px}
+}
+@media(max-width:1020px){
+.utility{grid-template-columns:175px 1fr auto;min-height:78px}
+.layout{display:block;margin-top:21px}
+#rail{position:relative;z-index:10}
+#toc{position:relative;top:0;overflow:visible;padding:0;max-height:none;margin:0 0 9px}
+.toc-head{display:flex}
+#toggle{width:auto;border:0;padding:4px 0;color:var(--link);font-size:14px;font-weight:550}
+#chapters{margin:4px 0 14px;border-block:1px solid var(--rule);padding:8px 0;display:grid;grid-template-columns:1fr 1fr}
+.paperlinks{display:none}
+h1{font-size:clamp(33px,4.05vw,41px)}
+.frame{width:92%}
+.margin{font-size:13px}
+.tools{gap:20px}
+}
+@media(max-width:840px){
+.tool-name{display:none}
+.utility{column-gap:25px}
+.reading{display:block}
+.margin{float:right;margin:5px 0 18px 24px;width:38%;min-width:251px}
+.reading:after{display:block;clear:both;content:''}
+.info dl{margin-inline:6px;column-gap:8px}
+.text h2{overflow:hidden}
+.text{font-size:calc(var(--size) - .5px)}
+.toolbar{margin:19px 0 20px}
+}
+@media(max-width:700px){
+.utility{min-height:70px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand>svg{width:45px;height:45px}.brand>span{font-size:28px}.brand small{font-size:11px;margin-top:3px}
+.tools{gap:19px}.tools button{gap:4px}
+.tools .icon:not(.chev){width:21px;height:21px}
+.find{display:none;order:3;width:100%;padding-bottom:12px}
+.find.active{display:block}
+.find .results{top:calc(100% - 7px)}
+.search-box input{font-size:16px}
+.search-box kbd{display:none}
+#mobile-search{display:inline-flex}
+#display .chev{display:none}
+.settings{right:-40px}
+.layout{margin-top:16px}
+#toc{margin-bottom:11px}
+.frame{width:calc(100% - 38px)}
+h1{font-size:clamp(30px,6.55vw,37px);line-height:1.12;letter-spacing:-.02em}
+.byline{font-size:13px;gap:4px 8px;margin-top:11px}
+.byline a:first-child{font-size:14px}
+.toolbar{margin:17px 0 18px;min-height:42px}
+.views,.downloads{gap:15px}
+.downloads .icon{width:16px;height:16px;margin-right:4px}
+.toolbar a{font-size:14px}
+.downloads a span{display:none}
+.margin{float:none;margin:0 auto 24px;width:min(100%,365px);min-width:0}
+.info{display:none}
+.text{font-size:var(--size);line-height:1.57}
+.text h2{font-size:1.58em;margin-top:1.1em}
+#lead p:last-child{margin-bottom:1.45em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.equation{font-size:1.16em}
+body>footer{font-size:13px;gap:10px;flex-wrap:wrap}
+footer span{display:none}
+.adjust{padding:13px}
+}
+@media(max-width:485px){
+.toolbar{flex-direction:column;gap:0;border:0}
+.views,.downloads{border-bottom:1px solid var(--rule);gap:24px}
+.views{border-color:var(--edge)}
+.downloads{justify-content:space-between;gap:8px}
+.downloads a span{display:inline}
+.toolbar a{padding:11px 0}
+.byline i:last-of-type{display:none}.record{width:100%}
+#chapters{grid-template-columns:1fr}
+}
+@media(max-width:355px){.downloads a span{display:none}.tools{gap:13px}.frame{width:92%}.tools button{gap:0}}
+@media print{
+:root,:root[data-mode]{--ink:#111;--title:#000;--link:#111;--muted:#333;--surface:white;--bg:white;--rule:#aaa;--size:11pt}
+@page{margin:17mm}
+.mast,#rail,.toolbar,.adjust,.info,.actions,#copy,body>footer,.skip{display:none!important}
+.layout,.reading{display:block!important;margin:0}
+.frame{width:100%}
+h1{font-size:23pt}
+.byline{margin-bottom:18pt;font-size:10pt}
+.text{font-size:11pt;line-height:1.38}
+.margin{float:right;width:33%;margin:3pt 0 9pt 15pt;break-inside:avoid}
+figcaption,.margin h2{font-size:9pt}
+.text h2{break-after:avoid}
+details,.equation,blockquote,li{break-inside:avoid}
+details summary{color:#111;padding:.6em 1em}
+#bib{font-size:9pt}
+p{widows:3;orphans:3}
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="i-search"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></g><g id="i-print"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></g><g id="i-chev"><path d="m5 9 7 7 7-7"/></g><g id="i-list"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></g><g id="i-reset"><path d="M3.5 4.5V10h5.6M4 9.5a8 8 0 1 1 .8 7"/></g><g id="i-external"><path d="M5 4h4M5 4H3v17h17v-6M13 3h8v8M21 3 9 15" stroke-width="1.85"/></g><g id="i-download"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></g><g id="i-code"><path d="m7 6-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></g><g id="i-quote"><path d="M4 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4H4zM14 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4h-3z" fill="currentColor" stroke-width="1.1"/></g><g id="i-copy"><rect x="8" y="8" width="13" height="13" rx="1.6"/><path d="M16 5V3H3v13h2"/></g><g id="i-pdf"><path d="M5 2h9l5.3 5.3V22H5zM14 2v6h5"/><path d="M8.2 18.4c2.2-2.5 4.7-9 3.7-9.7-1.6-.5-1.2 5.7 3.4 6.9 2.9.7 1.8-2.4-2.1-1.1-3.8 1.2-6.9 2.7-5 3.9Z" stroke-width="1.25"/></g></defs></svg>
+<a class="skip" href="#main">Skip to article</a>
+<header class="mast" id="top">
+  <div class="frame utility">
+    <a class="brand" href="../../encyclopedia.html" aria-label="molXiv Encyclopedia"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true"><g transform="rotate(21 32 32)"><circle cx="32" cy="32" r="23.8" stroke-width="1.25"/><path d="M32 3v58M8.2 32h47.6" stroke-width="1.05"/><ellipse cx="32" cy="32" rx="6.6" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="13.1" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="18.65" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="22.1" ry="23.8" stroke-width=".7"/><path d="M8.84 37.5 Q32 38.77 55.16 37.5" stroke-width=".72"/><path d="M8.84 26.5 Q32 25.23 55.16 26.5" stroke-width=".72"/><path d="M10.74 42.7 Q32 45.16 53.26 42.7" stroke-width=".72"/><path d="M10.74 21.3 Q32 18.84 53.26 21.3" stroke-width=".72"/><path d="M13.85 47.4 Q32 50.94 50.15 47.4" stroke-width=".72"/><path d="M13.85 16.6 Q32 13.06 50.15 16.6" stroke-width=".72"/><path d="M17.94 51.2 Q32 55.62 46.06 51.2" stroke-width=".72"/><path d="M17.94 12.8 Q32 8.38 46.06 12.8" stroke-width=".72"/><path d="M22.92 54.0 Q32 59.06 41.08 54.0" stroke-width=".72"/><path d="M22.92 10.0 Q32 4.94 41.08 10.0" stroke-width=".72"/><circle cx="32" cy="3.2" r="1.55" fill="currentColor"/><circle cx="32" cy="60.8" r="1.55" fill="currentColor"/></g>
+    <g transform="rotate(-32 32 32)"><path d="M8.5 26.2C-4 30 .1 36 11 38.7C21 41.2 43 41.2 53 38.7C65 35.7 67 29.5 55.5 26.2" stroke-width="1.75"/><path d="M2.3 33.1C6 24.1 58 23.1 61.7 33.1" stroke-dasharray="1.1 1.55" stroke-width=".88"/><circle cx="49" cy="39.4" r="2.3" fill="currentColor"/></g></svg><span>molXiv<small>Encyclopedia</small></span></a>
+    <div class="find" role="search">
+      <div class="search-box"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="search" placeholder="Search this article" aria-label="Search this article" autocomplete="off" autocapitalize="off" spellcheck="false" aria-controls="results" aria-expanded="false" role="combobox" aria-autocomplete="list"><kbd>/</kbd></div>
+      <div class="results" role="listbox" id="results" aria-label="Search results" hidden></div>
+    </div>
+    <div class="tools">
+      <button id="mobile-search" aria-label="Search this article" aria-expanded="false"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg></button>
+      <div class="appear">
+        <button id="display" aria-label="Appearance" aria-expanded="false" aria-controls="settings"><span class="aa">Aa</span><span class="tool-name">Appearance</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div id="settings" class="settings" hidden>
+          <fieldset><legend>Text size</legend>
+            <label><input type="radio" name="size" value="small">Small</label>
+            <label><input type="radio" name="size" value="standard" checked>Standard</label>
+            <label><input type="radio" name="size" value="large">Large</label>
+          </fieldset>
+          <fieldset><legend>Colour</legend>
+            <label><input type="radio" name="mode" value="light" checked>Light</label>
+            <label><input type="radio" name="mode" value="paper">Sepia</label>
+            <label><input type="radio" name="mode" value="dark">Dark</label>
+          </fieldset>
+        </div>
+      </div>
+      <button id="print" aria-label="Print this page"><svg class="icon print" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-print"/></svg><span class="tool-name">Print</span></button>
+    </div>
+  </div>
+</header>
+<div class="frame layout">
+  <aside id="rail">
+    <nav aria-label="Table of contents" id="toc">
+      <div class="toc-head"><button id="toggle" aria-expanded="true" aria-controls="chapters"><svg class="icon list" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-list"/></svg><span>Contents</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button></div>
+      <div id="chapters">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#radiation">Gravitational radiation</a>
+        <a href="#rotation">What a rotation does</a>
+        <a href="#obstruction">The obstruction</a>
+        <a href="#preparations">Two preparations</a>
+        <a href="#holography">Celestial holography</a>
+        <a href="#references">Notes and references</a>
+      </div>
+      <div class="paperlinks">
+        <h2>In the paper</h2>
+        <a href="../../0001.pdf#page=1" target="_blank" rel="noopener">Introduction <span>p. 1</span></a>
+        <a href="../../0001.pdf#page=10" target="_blank" rel="noopener">Corollary 4 <span>p. 10</span></a>
+        <a href="../../0001.pdf#page=13" target="_blank" rel="noopener">Conclusion <span>p. 13</span></a>
+      </div>
+    </nav>
+  </aside>
+  <main id="main">
+    <header class="titleblock" id="overview">
+      <h1>Can the Celestial Stress Tensor Fail to Generate Rotations?</h1>
+      <p class="byline"><a href="../../" target="_blank" rel="noopener">Igor Mol</a><i>·</i><time datetime="2026-12-28">28 December 2026</time><i>·</i><a class="record" href="./" target="_blank" rel="noopener">molXiv:hep-th/2026.0001 <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+      <div class="toolbar">
+        <nav class="views" aria-label="Article views">
+          <a href="#overview" data-view="article" aria-current="page">Article</a>
+          <a href="#abstract" data-view="abstract">Abstract</a>
+          <a href="#citation" data-view="citation">Cite</a>
+        </nav>
+        <nav class="downloads" aria-label="Manuscript files">
+          <a href="../../0001.pdf" target="_blank" rel="noopener" title="Open the complete paper (15 pages)"><svg class="icon pdf" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pdf"/></svg>PDF</a>
+          <a href="../../0001.tex" download="0001.tex" title="Download the complete LaTeX source"><svg class="icon code" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg>LaTeX<span> source</span></a>
+          <a href="../../0001.bib" download="0001.bib" title="Download the BibTeX citation"><svg class="icon quote" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</a>
+        </nav>
+      </div>
+    </header>
+    <div class="reading">
+      <aside class="margin" aria-label="Illustration and manuscript details">
+        <figure class="plate" id="sphere">
+          <h2>Rotation of the celestial sphere</h2>
+          <div class="drawing"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 326" role="img" aria-labelledby="sphereTitle sphereDesc" font-family="Times New Roman,serif"><title id="sphereTitle">Rotation about a prescribed axis</title><desc id="sphereDesc">Two radii, n in blue and n prime in red, end on the same circle of latitude. Their azimuths differ by the rotation angle. Dashed segments lie on the far side.</desc><defs><radialGradient id="wash" cx=".31" cy=".23" r=".83"><stop offset="0" stop-color="#ffffff"/><stop offset=".52" stop-color="#f4f7fb"/><stop offset=".78" stop-color="#e5eef6"/><stop offset=".94" stop-color="#cfdeec"/><stop offset="1" stop-color="#edf2f6"/></radialGradient><pattern id="engraving" width="3.3" height="3.3" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><path d="M0 0V4" stroke="#34506a" stroke-width=".48" opacity=".25"/></pattern><marker id="tip0" viewBox="0 0 10 8" markerWidth="6" markerHeight="6" refX="8.3" refY="4" orient="auto-start-reverse"><path d="M0 0L10 4L0 8L2.4 4Z" fill="#1e354d"/></marker><marker id="tip1" viewBox="0 0 10 8" markerWidth="6" markerHeight="6" refX="8.3" refY="4" orient="auto-start-reverse"><path d="M0 0L10 4L0 8L2.4 4Z" fill="#114d97"/></marker><marker id="tip2" viewBox="0 0 10 8" markerWidth="6" markerHeight="6" refX="8.3" refY="4" orient="auto-start-reverse"><path d="M0 0L10 4L0 8L2.4 4Z" fill="#ac3923"/></marker></defs><circle cx="175" cy="168" r="124" fill="url(#wash)"/><circle cx="175" cy="168" r="124" fill="url(#engraving)"/><g fill="none"><path d="M 63.76 221.88 A 123.6 123.6 0 0 0 263.99 82.22" stroke="#334b65" stroke-width=".42" opacity="0.42"/><path d="M 64.65 221.45 A 122.61 122.61 0 0 0 263.28 82.91" stroke="#334b65" stroke-width=".42" opacity="0.41"/><path d="M 65.6 220.99 A 121.56 121.56 0 0 0 262.52 83.64" stroke="#334b65" stroke-width=".42" opacity="0.39"/><path d="M 66.61 220.5 A 120.44 120.44 0 0 0 261.71 84.42" stroke="#334b65" stroke-width=".42" opacity="0.38"/><path d="M 67.68 219.98 A 119.24 119.24 0 0 0 260.85 85.25" stroke="#334b65" stroke-width=".42" opacity="0.37"/><path d="M 68.82 219.43 A 117.97 117.97 0 0 0 259.94 86.13" stroke="#334b65" stroke-width=".42" opacity="0.35"/><path d="M 70.02 218.84 A 116.64 116.64 0 0 0 258.98 87.05" stroke="#334b65" stroke-width=".42" opacity="0.34"/><path d="M 71.29 218.23 A 115.23 115.23 0 0 0 257.97 88.03" stroke="#334b65" stroke-width=".42" opacity="0.33"/><path d="M 72.62 217.59 A 113.76 113.76 0 0 0 256.91 89.05" stroke="#334b65" stroke-width=".42" opacity="0.32"/><path d="M 74.01 216.91 A 112.22 112.22 0 0 0 255.79 90.12" stroke="#334b65" stroke-width=".42" opacity="0.3"/><path d="M 75.46 216.21 A 110.6 110.6 0 0 0 254.63 91.24" stroke="#334b65" stroke-width=".42" opacity="0.29"/><path d="M 76.98 215.48 A 108.91 108.91 0 0 0 253.42 92.41" stroke="#334b65" stroke-width=".42" opacity="0.28"/><path d="M 78.56 214.71 A 107.16 107.16 0 0 0 252.16 93.63" stroke="#334b65" stroke-width=".42" opacity="0.26"/><path d="M 80.2 213.92 A 105.33 105.33 0 0 0 250.84 94.9" stroke="#334b65" stroke-width=".42" opacity="0.25"/><path d="M 81.9 213.09 A 103.44 103.44 0 0 0 249.48 96.21" stroke="#334b65" stroke-width=".42" opacity="0.24"/><path d="M 83.67 212.23 A 101.47 101.47 0 0 0 248.06 97.58" stroke="#334b65" stroke-width=".42" opacity="0.23"/><path d="M 85.5 211.35 A 99.44 99.44 0 0 0 246.6 98.99" stroke="#334b65" stroke-width=".42" opacity="0.21"/><path d="M 87.4 210.43 A 97.33 97.33 0 0 0 245.08 100.45" stroke="#334b65" stroke-width=".42" opacity="0.2"/><path d="M 89.36 209.48 A 95.16 95.16 0 0 0 243.52 101.96" stroke="#334b65" stroke-width=".42" opacity="0.19"/><path d="M 91.38 208.5 A 92.91 92.91 0 0 0 241.9 103.52" stroke="#334b65" stroke-width=".42" opacity="0.17"/><path d="M 93.46 207.49 A 90.6 90.6 0 0 0 240.23 105.12" stroke="#334b65" stroke-width=".42" opacity="0.16"/><path d="M 95.61 206.45 A 88.21 88.21 0 0 0 238.51 106.78" stroke="#334b65" stroke-width=".42" opacity="0.15"/><path d="M 97.82 205.38 A 85.76 85.76 0 0 0 236.75 108.48" stroke="#334b65" stroke-width=".42" opacity="0.13"/><path d="M 100.09 204.28 A 83.23 83.23 0 0 0 234.93 110.23" stroke="#334b65" stroke-width=".42" opacity="0.12"/><path d="M 102.42 203.15 A 80.64 80.64 0 0 0 233.06 112.04" stroke="#334b65" stroke-width=".42" opacity="0.11"/><path d="M 104.82 201.99 A 77.97 77.97 0 0 0 231.14 113.89" stroke="#334b65" stroke-width=".42" opacity="0.09"/><path d="M 107.28 200.8 A 75.24 75.24 0 0 0 229.17 115.78" stroke="#334b65" stroke-width=".42" opacity="0.08"/><path d="M 109.81 199.57 A 72.43 72.43 0 0 0 227.15 117.73" stroke="#334b65" stroke-width=".42" opacity="0.07"/><path d="M 112.4 198.32 A 69.56 69.56 0 0 0 225.08 119.73" stroke="#334b65" stroke-width=".42" opacity="0.06"/><path d="M 115.05 197.04 A 66.61 66.61 0 0 0 222.96 121.77" stroke="#334b65" stroke-width=".42" opacity="0.04"/><path d="M 117.76 195.72 A 63.6 63.6 0 0 0 220.79 123.86" stroke="#334b65" stroke-width=".42" opacity="0.03"/><path d="M93.88,261.78L93.88,261.78L95.52,263.16L97.3,264.55L99.22,265.93L101.25,267.32L103.41,268.69L105.69,270.06L108.07,271.42L110.56,272.75L113.14,274.07L115.81,275.36L118.56,276.62L121.38,277.86L124.27,279.05L127.21,280.21L130.21,281.33L133.25,282.4L136.32,283.43L139.41,284.4L142.52,285.33L145.64,286.19L148.76,287L151.87,287.75L154.96,288.44L158.02,289.06L161.05,289.62L164.04,290.11L166.97,290.53L169.85,290.88L172.66,291.16L175.39,291.37L178.04,291.51L180.6,291.57L183.07,291.57L185.43,291.49L187.68,291.34L189.81,291.11L189.81,291.11" stroke="#617d96" stroke-width=".68"/><path d="M69.14,232.53L69.49,233.13L70.77,234.97L72.26,236.83L73.97,238.73L75.89,240.65L78.02,242.59L80.35,244.54L82.86,246.5L85.57,248.46L88.45,250.42L91.51,252.36L94.72,254.3L98.09,256.21L101.61,258.11L105.26,259.97L109.03,261.79L112.92,263.58L116.91,265.32L121,267.02L125.16,268.65L129.4,270.23L133.7,271.75L138.04,273.2L142.42,274.58L146.81,275.88L151.23,277.11L155.63,278.25L160.03,279.31L164.4,280.29L168.73,281.17L173.02,281.95L177.24,282.65L181.39,283.24L185.46,283.74L189.43,284.14L193.29,284.44L197.04,284.63L200.67,284.72L204.15,284.71L207.49,284.6L210.67,284.38L213.69,284.07L216.54,283.65L219.2,283.13L221.68,282.52L223.97,281.8L226.05,281L226.68,280.7" stroke="#617d96" stroke-width=".68"/><path d="M55.17,199.8L55.28,200.3L56.02,202.39L57.03,204.53L58.32,206.73L59.89,208.98L61.72,211.26L63.81,213.59L66.17,215.94L68.77,218.31L71.62,220.7L74.7,223.1L78.02,225.5L81.55,227.9L85.29,230.29L89.23,232.65L93.36,235L97.66,237.32L102.13,239.6L106.75,241.83L111.52,244.02L116.4,246.16L121.41,248.23L126.51,250.24L131.7,252.17L136.96,254.03L142.28,255.81L147.64,257.49L153.03,259.09L158.43,260.59L163.83,261.99L169.21,263.29L174.57,264.48L179.87,265.56L185.12,266.53L190.29,267.37L195.38,268.1L200.36,268.71L205.22,269.2L209.95,269.56L214.54,269.8L218.98,269.92L223.25,269.9L227.34,269.76L231.24,269.5L234.93,269.11L238.42,268.6L241.69,267.97L244.72,267.21L247.52,266.34L250.07,265.35L252.37,264.25L254.41,263.04L256.19,261.72L256.56,261.37" stroke="#617d96" stroke-width=".68"/><path d="M51.05,165.67L51.02,166.09L51.21,168.27L51.72,170.52L52.54,172.85L53.67,175.24L55.11,177.69L56.85,180.2L58.9,182.75L61.23,185.34L63.86,187.96L66.76,190.61L69.94,193.27L73.38,195.95L77.07,198.63L81.01,201.3L85.18,203.96L89.58,206.6L94.18,209.22L98.98,211.8L103.97,214.35L109.12,216.84L114.44,219.28L119.89,221.66L125.47,223.98L131.16,226.21L136.95,228.37L142.82,230.45L148.75,232.43L154.73,234.31L160.74,236.09L166.76,237.77L172.79,239.33L178.79,240.78L184.76,242.1L190.68,243.31L196.53,244.38L202.3,245.33L207.97,246.14L213.53,246.82L218.95,247.37L224.23,247.77L229.35,248.04L234.3,248.16L239.06,248.15L243.62,248L247.97,247.7L252.09,247.27L255.98,246.7L259.62,245.99L263.01,245.15L266.13,244.18L268.98,243.08L271.54,241.85L273.82,240.5L275.8,239.03L277.48,237.44L278.85,235.74L279.06,235.38" stroke="#617d96" stroke-width=".68"/><path d="M293.58,204.25L293.58,204.25" stroke="#516a83" stroke-width="1.15"/><path d="M293.58,204.25L294.04,202.18L294.17,200.02L293.97,197.77L293.44,195.44L292.6,193.03L291.43,190.55L289.94,188.01L288.13,185.42L286.02,182.78L283.6,180.09L280.88,177.38L277.87,174.64L274.58,171.88L271.02,169.11L267.2,166.34L263.12,163.57L258.8,160.81L254.25,158.08L249.48,155.37L244.51,152.69L239.35,150.06L234.01,147.48L228.52,144.95L222.87,142.49L217.09,140.09L211.2,137.77L205.21,135.54L199.13,133.39L192.99,131.34L186.8,129.39L180.58,127.55L174.34,125.82L168.11,124.2L161.89,122.7L155.71,121.33L149.58,120.08L143.52,118.97L137.55,117.99L131.68,117.14L125.93,116.44L120.31,115.88L114.85,115.46L109.55,115.18L104.42,115.05L99.5,115.07L94.77,115.23L90.27,115.53L86,115.98L81.98,116.57L78.21,117.3L74.7,118.17L71.47,119.18L68.52,120.32L65.87,121.59L63.51,122.99L61.46,124.51L59.72,126.15L58.3,127.91L57.2,129.78L56.42,131.75" stroke="#778ba0" stroke-width=".8" stroke-dasharray="3 3"/><path d="M56.42,131.75L56.42,131.75L55.96,133.82L55.83,135.98L56.03,138.23L56.56,140.56L57.4,142.97L58.57,145.45L60.06,147.99L61.87,150.58L63.98,153.22L66.4,155.91L69.12,158.62L72.13,161.36L75.42,164.12L78.98,166.89L82.8,169.66L86.88,172.43L91.2,175.19L95.75,177.92L100.52,180.63L105.49,183.31L110.65,185.94L115.99,188.52L121.48,191.05L127.13,193.51L132.91,195.91L138.8,198.23L144.79,200.46L150.87,202.61L157.01,204.66L163.2,206.61L169.42,208.45L175.66,210.18L181.89,211.8L188.11,213.3L194.29,214.67L200.42,215.92L206.48,217.03L212.45,218.01L218.32,218.86L224.07,219.56L229.69,220.12L235.15,220.54L240.45,220.82L245.58,220.95L250.5,220.93L255.23,220.77L259.73,220.47L264,220.02L268.02,219.43L271.79,218.7L275.3,217.83L278.53,216.82L281.48,215.68L284.13,214.41L286.49,213.01L288.54,211.49L290.28,209.85L291.7,208.09L292.8,206.22L293.58,204.25" stroke="#516a83" stroke-width="1.15"/><path d="M298.41,174L298.85,172L298.95,170.33" stroke="#617d96" stroke-width=".68"/><path d="M70.94,100.62L70.08,102.06L69.33,103.96L68.89,105.96L68.77,108.05L68.96,110.23L69.46,112.48L70.28,114.81L71.41,117.2L72.85,119.65L74.6,122.16L76.64,124.71L78.98,127.3L81.6,129.92L84.5,132.57L87.68,135.23L91.12,137.91L94.82,140.59L98.76,143.26L102.93,145.92L107.32,148.57L111.93,151.18L116.73,153.77L121.71,156.31L126.87,158.8L132.18,161.25L137.63,163.63L143.21,165.94L148.91,168.18L154.69,170.33L160.56,172.41L166.49,174.39L172.47,176.27L178.48,178.05L184.51,179.73L190.53,181.29L196.53,182.74L202.5,184.06L208.42,185.27L214.28,186.34L220.04,187.29L225.71,188.11L231.27,188.79L236.69,189.33L241.97,189.73L247.09,190L252.04,190.13L256.8,190.11L261.36,189.96L265.71,189.66L269.84,189.23L273.72,188.66L277.37,187.95L280.75,187.11L283.87,186.14L286.72,185.04L289.28,183.81L291.56,182.46L293.54,180.99L295.22,179.4L296.59,177.71L297.66,175.9L298.41,174" stroke="#617d96" stroke-width=".68"/><path d="M283.09,114.35L283.41,112.89L283.5,111.36L283.36,109.77L282.99,108.12L282.39,106.41L281.56,104.66L280.86,103.47" stroke="#617d96" stroke-width=".68"/><path d="M123.32,55.3L122.07,55.9L120.41,56.89L118.96,57.97L117.73,59.13L116.72,60.37L115.94,61.69L115.39,63.08L115.07,64.55L114.98,66.08L115.12,67.67L115.49,69.32L116.09,71.02L116.91,72.77L117.97,74.57L119.24,76.4L120.74,78.27L122.45,80.17L124.37,82.09L126.5,84.02L128.82,85.98L131.34,87.93L134.05,89.89L136.93,91.85L139.98,93.8L143.2,95.74L146.57,97.65L150.09,99.54L153.74,101.4L157.51,103.23L161.4,105.02L165.39,106.76L169.48,108.45L173.64,110.09L177.88,111.67L182.17,113.19L186.52,114.64L190.89,116.02L195.29,117.32L199.7,118.55L204.11,119.69L208.51,120.75L212.88,121.72L217.21,122.6L221.5,123.39L225.72,124.08L229.87,124.68L233.94,125.18L237.91,125.58L241.77,125.87L245.52,126.07L249.14,126.16L252.63,126.15L255.97,126.04L259.15,125.82L262.17,125.5L265.02,125.09L267.68,124.57L270.16,123.95L272.44,123.24L274.53,122.43L276.41,121.53L278.07,120.55L279.52,119.47L280.75,118.31L281.76,117.07L282.54,115.75L283.09,114.35" stroke="#617d96" stroke-width=".68"/><path d="M263.98,89.03L264.2,87.99L264.27,86.91L264.17,85.78L263.91,84.62L263.48,83.41L262.9,82.17L262.15,80.91L261.25,79.61L260.19,78.29L258.98,76.95L257.63,75.59L256.12,74.22L256.12,74.22" stroke="#617d96" stroke-width=".68"/><path d="M160.19,44.89L160.19,44.89L158.18,45.18L156.29,45.55L154.54,45.99L152.92,46.49L151.45,47.06L150.12,47.7L148.94,48.39L147.92,49.16L147.05,49.98L146.34,50.85L145.79,51.79L145.4,52.77L145.17,53.81L145.1,54.89L145.2,56.02L145.46,57.18L145.89,58.39L146.47,59.63L147.22,60.89L148.12,62.19L149.18,63.51L150.39,64.85L151.75,66.21L153.25,67.58L154.89,68.96L156.68,70.35L158.59,71.73L160.63,73.12L162.79,74.49L165.06,75.86L167.44,77.22L169.93,78.55L172.51,79.87L175.18,81.16L177.93,82.43L180.75,83.66L183.64,84.85L186.59,86.01L189.58,87.13L192.62,88.2L195.69,89.23L198.78,90.2L201.9,91.13L205.01,91.99L208.13,92.8L211.24,93.55L214.33,94.24L217.4,94.86L220.42,95.42L223.41,95.91L226.35,96.33L229.22,96.68L232.03,96.96L234.76,97.17L237.41,97.31L239.97,97.37L242.44,97.37L244.8,97.29L247.05,97.14L249.18,96.91L251.2,96.62L253.08,96.25L254.84,95.81L256.45,95.31L257.92,94.74L259.25,94.1L260.43,93.41L261.45,92.64L262.32,91.82L263.04,90.95L263.59,90.01L263.98,89.03" stroke="#617d96" stroke-width=".68"/><path d="M238.8,69.08L238.92,68.55L238.95,67.99L238.9,67.4L238.77,66.8L238.55,66.18L238.24,65.54L237.86,64.88L237.39,64.21L236.84,63.52L236.22,62.83L235.51,62.13L234.74,61.42L233.88,60.7L232.96,59.99L231.97,59.27L230.92,58.55L229.8,57.84L228.62,57.13L227.39,56.43L226.1,55.74L224.77,55.06L223.38,54.39L221.96,53.73L220.5,53.1L219.01,52.48L217.48,51.88L215.93,51.3L214.36,50.74L212.77,50.21L211.17,49.71L209.56,49.23L207.94,48.78L206.33,48.36L204.72,47.97L203.12,47.62L201.53,47.3L199.96,47.01L198.42,46.75L196.9,46.54L195.41,46.35L193.96,46.21L192.54,46.1L191.17,46.03L189.84,45.99L188.57,46L187.35,46.04L186.18,46.12L185.08,46.23L184.03,46.39L183.06,46.58L182.15,46.8L181.32,47.06L180.55,47.36L179.87,47.69L179.26,48.05L178.73,48.44L178.28,48.87L177.91,49.32L177.62,49.81L177.42,50.32L177.3,50.85L177.27,51.41L177.32,51.99L177.46,52.6L177.67,53.22L177.98,53.86L178.36,54.52L178.83,55.19L179.38,55.87L180,56.57L180.71,57.27L181.49,57.98L182.34,58.7L183.26,59.41L184.25,60.13L185.3,60.85L186.42,61.56L187.6,62.27L188.83,62.97L190.12,63.66L191.46,64.34L192.84,65.01L194.26,65.66L195.72,66.3L197.22,66.92L198.74,67.52L200.29,68.1L201.86,68.66L203.45,69.19L205.06,69.69L206.67,70.17L208.28,70.62L209.89,71.04L211.5,71.42L213.1,71.78L214.69,72.1L216.26,72.39L217.8,72.64L219.32,72.86L220.81,73.04L222.26,73.19L223.68,73.3L225.05,73.37L226.38,73.4L227.65,73.4L228.87,73.36L230.04,73.28L231.14,73.16L232.19,73.01L233.16,72.82L234.07,72.6L234.91,72.34L235.67,72.04L236.36,71.71L236.97,71.35L237.5,70.95L237.95,70.53L238.31,70.08L238.6,69.59L238.8,69.08" stroke="#617d96" stroke-width=".68"/><path d="M293.58,204.25L293.58,204.25L295.21,198.34L296.52,192.34L297.48,186.27L298.12,180.15L298.41,174L298.37,167.83L297.99,161.67L297.27,155.52L296.22,149.4L294.83,143.34L293.12,137.34L291.08,131.43L288.73,125.61L286.06,119.92L283.09,114.35L279.82,108.94L276.27,103.68L272.43,98.6L268.33,93.71L263.98,89.03L259.38,84.56L254.55,80.32L249.5,76.32L244.24,72.57L238.8,69.08L233.18,65.87L227.41,62.93L221.49,60.28L215.44,57.93L209.28,55.88" stroke="#506a85" stroke-width="1"/><path d="M289.13,119.62L287.96,116.89L285.33,111.57L282.39,106.41L279.16,101.42L275.65,96.62L271.85,92L267.8,87.6L263.48,83.41L258.93,79.46L254.15,75.75L249.14,72.29L243.94,69.1L238.55,66.18L232.98,63.53L227.25,61.17L221.38,59.11L215.39,57.34L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M265.34,83.12L262.89,80.55L258.98,76.95L254.84,73.59L250.49,70.49L245.92,67.66L241.16,65.1L236.22,62.83L231.11,60.84L225.85,59.15L220.44,57.76L214.92,56.67L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M246.5,66.73L243.81,64.9L240.04,62.73L236.09,60.85L231.97,59.27L227.7,57.98L223.28,57L218.73,56.32L214.06,55.95L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M232.45,58.14L231.91,57.84L229.08,56.64L226.1,55.74L222.98,55.15L219.73,54.86L216.36,54.89L212.87,55.23L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M221.5,53.09L220.61,52.74L219.01,52.48L217.28,52.53L215.44,52.89L213.49,53.58L211.43,54.57L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M211.24,49.46L211.25,49.44L211.17,49.71L210.98,50.3L210.7,51.22L210.32,52.46L209.85,54.01L209.28,55.88" stroke="#506a85" stroke-width="1"/><path d="M200.71,46.74L201.64,46.94L203.12,47.62L204.52,48.62L205.84,49.96L207.07,51.61L208.22,53.59L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M188.81,44.8L189.42,44.85L192.44,45.43L195.41,46.35L198.33,47.61L201.18,49.19L203.96,51.1L206.66,53.33L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M172.35,44.06L175.61,44.04L179.94,44.36L184.27,45.01L188.57,46L192.83,47.32L197.05,48.98L201.2,50.96L205.28,53.26L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M147.57,47.11L151.03,46.35L156.29,45.55L161.6,45.08L166.95,44.95L172.31,45.16L177.69,45.7L183.06,46.58L188.41,47.79L193.72,49.33L198.97,51.19L204.17,53.38L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M107.44,64.07L109.93,62.46L115.09,59.53L120.41,56.89L125.88,54.56L131.48,52.54L137.2,50.84L143.03,49.45L148.94,48.39L154.93,47.66L160.97,47.26L167.05,47.2L173.15,47.46L179.26,48.05L185.35,48.97L191.42,50.22L197.44,51.79L203.4,53.68L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M56.42,131.75L56.42,131.75L58.37,125.93L60.65,120.22L63.24,114.65L66.14,109.23L69.33,103.96L72.81,98.87L76.58,93.97L80.61,89.28L84.91,84.8L89.44,80.54L94.22,76.53L99.21,72.77L104.42,69.27L109.81,66.03L115.39,63.08L121.13,60.42L127.01,58.05L133.03,55.98L139.16,54.22L145.4,52.77L151.71,51.64L158.08,50.83L164.51,50.33L170.96,50.16L177.42,50.32L183.88,50.79L190.31,51.59L196.7,52.7L203.03,54.13L209.28,55.88" stroke="#506a85" stroke-width="1"/><path d="M60.88,216.38L59.71,213.66L57.71,208.08L56.02,202.39L54.66,196.6L53.63,190.74L52.93,184.82L52.57,178.85L52.54,172.85L52.85,166.83L53.49,160.82L54.46,154.83L55.77,148.88L57.4,142.97L59.36,137.14L61.63,131.39L64.21,125.74L67.1,120.21L70.28,114.81L73.75,109.55L77.5,104.45L81.51,99.53L85.78,94.8L90.3,90.27L95.05,85.95L100.01,81.85L105.18,77.99L110.55,74.38L116.09,71.02L121.79,67.93L127.63,65.12L133.61,62.58L139.7,60.34L145.89,58.39L152.16,56.74L158.48,55.39L164.86,54.36L171.26,53.63L177.67,53.22L184.08,53.13L190.46,53.34L196.8,53.88L203.08,54.72L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M84.66,252.88L83.44,251.6L80.02,247.52L76.86,243.23L73.97,238.73L71.36,234.04L69.03,229.16L66.99,224.12L65.25,218.92L63.81,213.59L62.68,208.13L61.85,202.56L61.33,196.89L61.13,191.15L61.23,185.34L61.65,179.48L62.38,173.59L63.42,167.69L64.76,161.79L66.4,155.91L68.35,150.05L70.58,144.25L73.1,138.52L75.9,132.86L78.98,127.3L82.31,121.85L85.9,116.53L89.73,111.35L93.8,106.32L98.09,101.47L102.59,96.79L107.29,92.31L112.18,88.04L117.23,83.99L122.45,80.17L127.81,76.59L133.3,73.25L138.9,70.18L144.6,67.38L150.39,64.85L156.24,62.61L162.15,60.65L168.08,58.99L174.04,57.63L180,56.57L185.95,55.81L191.87,55.37L197.74,55.23L203.55,55.4L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M103.5,269.27L102.6,268.66L99.22,265.93L96.04,262.94L93.08,259.69L90.34,256.18L87.83,252.44L85.57,248.46L83.55,244.26L81.78,239.85L80.26,235.25L79.01,230.46L78.02,225.5L77.29,220.38L76.83,215.12L76.64,209.73L76.72,204.23L77.07,198.63L77.69,192.94L78.58,187.18L79.73,181.37L81.14,175.53L82.8,169.66L84.72,163.79L86.89,157.93L89.3,152.1L91.95,146.32L94.82,140.59L97.91,134.93L101.21,129.37L104.72,123.92L108.41,118.58L112.3,113.38L116.35,108.33L120.56,103.44L124.92,98.73L129.42,94.21L134.05,89.89L138.78,85.79L143.62,81.91L148.54,78.27L153.54,74.87L158.59,71.73L163.69,68.85L168.82,66.25L173.96,63.92L179.11,61.88L184.25,60.13L189.36,58.67L194.43,57.52L199.45,56.67L204.41,56.12L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M117.55,277.86L115.41,276.65L112.9,274.85L110.56,272.75L108.39,270.37L106.41,267.71L104.61,264.77L103.01,261.56L101.61,258.11L100.4,254.4L99.41,250.46L98.61,246.29L98.03,241.9L97.66,237.32L97.5,232.54L97.55,227.59L97.82,222.47L98.3,217.21L98.98,211.8L99.88,206.28L100.98,200.66L102.28,194.94L103.79,189.15L105.49,183.31L107.38,177.42L109.45,171.5L111.71,165.58L114.13,159.66L116.73,153.77L119.48,147.91L122.39,142.11L125.44,136.38L128.63,130.74L131.94,125.2L135.37,119.77L138.91,114.48L142.55,109.34L146.28,104.35L150.09,99.54L153.96,94.92L157.89,90.5L161.87,86.29L165.89,82.3L169.93,78.55L173.98,75.05L178.04,71.8L182.09,68.81L186.12,66.1L190.12,63.66L194.08,61.51L197.98,59.65L201.83,58.09L205.59,56.83L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M128.5,282.91L127.91,282.68L126.56,281.78L125.35,280.57L124.27,279.05L123.33,277.23L122.53,275.11L121.87,272.7L121.36,270L121,267.02L120.78,263.76L120.72,260.25L120.8,256.48L121.03,252.47L121.41,248.23L121.93,243.77L122.6,239.1L123.42,234.23L124.38,229.19L125.47,223.98L126.7,218.61L128.06,213.1L129.56,207.47L131.17,201.74L132.91,195.91L134.76,190L136.72,184.03L138.79,178.02L140.95,171.99L143.21,165.94L145.56,159.89L147.99,153.87L150.49,147.89L153.06,141.96L155.69,136.11L158.37,130.34L161.1,124.67L163.86,119.13L166.66,113.72L169.48,108.45L172.31,103.35L175.15,98.43L177.99,93.7L180.82,89.17L183.64,84.85L186.43,80.77L189.19,76.92L191.92,73.33L194.59,69.99L197.22,66.92L199.78,64.13L202.27,61.62L204.69,59.41L207.03,57.49L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M138.76,286.54L138.77,286.51L138.88,286.13L139.1,285.43L139.41,284.4L139.82,283.06L140.33,281.4L140.93,279.43L141.63,277.16L142.42,274.58L143.29,271.71L144.25,268.56L145.3,265.14L146.43,261.44L147.64,257.49L148.92,253.3L150.27,248.87L151.7,244.22L153.18,239.36L154.73,234.31L156.33,229.07L157.98,223.67L159.68,218.11L161.42,212.42L163.2,206.61L165.01,200.69L166.84,194.68L168.7,188.59L170.58,182.45L172.47,176.27L174.37,170.07L176.27,163.86L178.16,157.66L180.05,151.5L181.92,145.37L183.77,139.31L185.6,133.33L187.4,127.44L189.17,121.67L190.89,116.02L192.58,110.51L194.21,105.16L195.79,99.98L197.32,94.99L198.78,90.2L200.18,85.63L201.51,81.27L202.77,77.16L203.95,73.3L205.06,69.69L206.08,66.36L207.01,63.3L207.86,60.53L208.61,58.05L209.28,55.88" stroke="#506a85" stroke-width="1"/><path d="M149.29,289.26L149.91,289.4L151.53,289.41L153.21,289.09L154.96,288.44L156.76,287.45L158.61,286.14L160.5,284.51L162.43,282.55L164.4,280.29L166.4,277.71L168.42,274.83L170.46,271.66L172.51,268.21L174.57,264.48L176.63,260.49L178.68,256.24L180.72,251.75L182.75,247.04L184.76,242.1L186.74,236.97L188.69,231.64L190.6,226.14L192.47,220.48L194.29,214.67L196.06,208.74L197.77,202.7L199.42,196.56L201,190.34L202.5,184.06L203.94,177.74L205.29,171.39L206.56,165.04L207.75,158.69L208.85,152.36L209.85,146.08L210.75,139.86L211.56,133.71L212.27,127.66L212.88,121.72L213.38,115.91L213.78,110.24L214.07,104.73L214.25,99.39L214.33,94.24L214.3,89.29L214.16,84.56L213.92,80.05L213.56,75.79L213.1,71.78L212.54,68.03L211.87,64.56L211.11,61.37L210.24,58.48L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M161.19,291.2L163.64,291.4L166.73,291.31L169.85,290.88L172.98,290.12L176.11,289.01L179.24,287.58L182.36,285.82L185.46,283.74L188.53,281.34L191.56,278.63L194.55,275.62L197.48,272.31L200.36,268.71L203.16,264.84L205.88,260.71L208.53,256.32L211.07,251.69L213.53,246.82L215.87,241.75L218.1,236.47L220.22,231L222.21,225.36L224.07,219.56L225.8,213.62L227.38,207.56L228.83,201.39L230.12,195.12L231.27,188.79L232.26,182.39L233.09,175.96L233.77,169.5L234.28,163.04L234.63,156.59L234.82,150.18L234.85,143.81L234.71,137.51L234.4,131.29L233.94,125.18L233.31,119.18L232.52,113.31L231.57,107.6L230.47,102.05L229.22,96.68L227.82,91.51L226.27,86.54L224.59,81.8L222.76,77.3L220.81,73.04L218.73,69.05L216.53,65.33L214.22,61.88L211.8,58.73L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M177.65,291.94L178.74,291.93L183.07,291.57L187.37,290.86L191.65,289.82L195.88,288.45L200.05,286.74L204.15,284.71L208.17,282.36L212.11,279.7L215.94,276.73L219.65,273.46L223.25,269.9L226.71,266.07L230.03,261.96L233.2,257.6L236.22,252.99L239.06,248.15L241.73,243.09L244.21,237.82L246.51,232.36L248.61,226.73L250.5,220.93L252.19,214.99L253.67,208.92L254.94,202.74L255.98,196.47L256.8,190.11L257.4,183.7L257.77,177.24L257.92,170.75L257.84,164.26L257.53,157.78L256.99,151.33L256.23,144.92L255.25,138.58L254.05,132.31L252.63,126.15L251,120.1L249.16,114.18L247.11,108.41L244.87,102.8L242.44,97.37L239.82,92.13L237.03,87.1L234.06,82.3L230.93,77.72L227.65,73.4L224.23,69.33L220.67,65.54L216.98,62.03L213.18,58.8L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M202.43,288.89L204.16,288.51L209.27,287.04L214.29,285.25L219.2,283.13L223.99,280.7L228.65,277.96L233.16,274.92L237.51,271.59L241.69,267.97L245.68,264.08L249.48,259.92L253.08,255.51L256.46,250.87L259.62,245.99L262.55,240.9L265.24,235.62L267.68,230.14L269.87,224.5L271.79,218.7L273.45,212.76L274.85,206.7L275.96,200.54L276.81,194.28L277.37,187.95L277.65,181.57L277.65,175.15L277.37,168.71L276.81,162.27L275.96,155.85L274.85,149.46L273.46,143.11L271.79,136.84L269.87,130.65L267.68,124.57L265.24,118.6L262.55,112.77L259.63,107.09L256.47,101.58L253.08,96.25L249.49,91.12L245.68,86.19L241.69,81.5L237.51,77.03L233.16,72.82L228.65,68.87L224,65.19L219.21,61.79L214.3,58.69L209.28,55.88" stroke="#65829b" stroke-width=".68"/><path d="M242.56,271.93L245.05,270.32L249.83,266.81L254.41,263.04L258.77,259.01L262.91,254.72L266.8,250.2L270.44,245.46L273.82,240.5L276.92,235.34L279.75,230L282.29,224.48L284.54,218.82L286.49,213.01L288.13,207.08L289.46,201.04L290.48,194.92L291.18,188.72L291.56,182.46L291.62,176.16L291.37,169.84L290.79,163.52L289.9,157.2L288.69,150.92L287.17,144.68L285.34,138.51L283.21,132.42L280.79,126.43L278.07,120.55L275.07,114.8L271.8,109.19L268.26,103.75L264.47,98.48L260.43,93.41L256.16,88.53L251.66,83.88L246.96,79.46L242.05,75.28L236.97,71.35L231.71,67.69L226.3,64.3L220.74,61.2L215.07,58.39L209.28,55.88" stroke="#65829b" stroke-width=".68"/><circle cx="175" cy="168" r="124" stroke="#203b59" stroke-width="1.42"/><path d="M294.83,143.34L295.13,142.15L295.3,140.93L295.34,139.67L295.26,138.38L295.05,137.05L294.83,136.15" stroke="#284764" stroke-dasharray="3 2.7" stroke-width="1.05"/><path d="M294.83,136.15L294.72,135.7L294.26,134.32L293.67,132.9L292.97,131.47L292.14,130.01L291.19,128.53L290.11,127.02L288.92,125.5L287.61,123.96L286.19,122.41L284.65,120.85L282.99,119.27L281.23,117.69L279.36,116.1L277.38,114.5L275.3,112.9L273.11,111.3L270.83,109.7L268.45,108.1L265.98,106.51L263.42,104.92L260.77,103.35L258.04,101.78L255.23,100.22L252.34,98.68L249.38,97.16L246.35,95.65L243.25,94.17L240.09,92.7L236.87,91.26L233.6,89.84L230.27,88.45L226.9,87.09L223.49,85.76L220.04,84.47L216.55,83.2L213.04,81.97L209.5,80.78L205.94,79.62L202.36,78.51L198.77,77.43L195.17,76.4L191.57,75.41L187.97,74.46L184.37,73.56L180.79,72.71L177.21,71.9L173.66,71.15L170.13,70.44L166.62,69.78L163.15,69.18L159.71,68.63L156.31,68.13L152.95,67.68L149.64,67.29L146.39,66.95L143.19,66.66L140.05,66.44L136.97,66.26L133.96,66.15L131.02,66.08L128.15,66.08L125.37,66.13L122.66,66.24L120.04,66.4L117.51,66.61L115.07,66.89L112.72,67.21L110.47,67.6L108.31,68.03L106.26,68.52L104.32,69.06L102.48,69.66L100.75,70.3L99.13,71L97.63,71.75L96.24,72.54L94.97,73.39L93.81,74.28L93.47,74.59" stroke="#768798" stroke-width=".86" stroke-dasharray="2 3"/><path d="M93.47,74.59L92.78,75.21L91.87,76.19L91.08,77.22L90.41,78.29L89.86,79.39L89.44,80.54L89.15,81.73L88.98,82.95L88.94,84.21L89.02,85.5L89.23,86.83L89.56,88.18L90.02,89.56L90.61,90.97L91.31,92.41L92.14,93.87L93.09,95.35L94.17,96.86L95.36,98.38L96.67,99.91L98.09,101.47L99.63,103.03L101.29,104.61L103.05,106.19L104.92,107.78L106.9,109.38L108.98,110.98L111.17,112.58L113.45,114.18L115.83,115.78L118.3,117.37L120.86,118.96L123.51,120.53L126.24,122.1L129.05,123.66L131.94,125.2L134.9,126.72L137.93,128.23L141.03,129.71L144.19,131.18L147.41,132.62L150.68,134.03L154.01,135.42L157.38,136.78L160.79,138.12L164.24,139.41L167.72,140.68L171.24,141.91L174.78,143.1L178.34,144.26L181.92,145.37L185.51,146.45L189.11,147.48L192.71,148.47L196.31,149.42L199.91,150.32L203.49,151.17L207.07,151.98L210.62,152.73L214.15,153.44L217.66,154.1L221.13,154.7L224.57,155.25L227.97,155.75L231.33,156.2L234.63,156.59L237.89,156.93L241.09,157.21L244.23,157.44L247.31,157.62L250.32,157.73L253.26,157.79L256.12,157.8L258.91,157.75L261.62,157.64L264.24,157.48L266.77,157.26L269.21,156.99L271.56,156.66L273.81,156.28L275.96,155.85L278.01,155.36L279.96,154.82L281.8,154.22L283.53,153.57L285.14,152.88L286.65,152.13L288.04,151.34L289.31,150.49L290.46,149.6L291.5,148.67L292.41,147.68L293.2,146.66L293.87,145.59L294.42,144.48L294.83,143.34" stroke="#284764" stroke-dasharray="3 2.7" stroke-width="1.05"/><path d="M129.41,317.12L140.72,280.12" stroke="#1e354d" stroke-width="1.3"/><path d="M140.72,280.12L209.28,55.88" stroke="#26384b" stroke-width="1.2" stroke-dasharray="5 3.3"/><path d="M209.28,55.88L221.28,16.64" stroke="#1e354d" stroke-width="1.6" marker-end="url(#tip0)"/></g><circle cx="209.28" cy="55.88" r="2.6" fill="#1c344f"/><text x="229.28" y="27.64" fill="#1e354d" font-style="italic" font-size="20">e<tspan dy="5" font-style="normal" font-size="13">3</tspan></text><g id="vectors"><g fill="none"><path d="M175,168L115.83,115.78" stroke="#114d97" stroke-width="2.2"  marker-end="url(#tip1)"/><circle cx="115.83" cy="115.78" r="4.15" fill="#114d97" stroke="#fff" stroke-width="1.2"/><path d="M115.83,115.78L117.05,116.57L118.3,117.37L119.57,118.16L120.86,118.96L122.17,119.75L123.51,120.53L124.86,121.32L126.24,122.1L127.64,122.88L129.05,123.66L130.49,124.43L131.94,125.2L133.41,125.96L134.9,126.72L136.41,127.48L137.93,128.23L139.47,128.97L141.03,129.71L142.6,130.45L144.19,131.18L145.79,131.9L147.41,132.62L149.04,133.33L150.68,134.03L152.34,134.73L154.01,135.42L155.69,136.11L157.38,136.78L159.08,137.45L160.79,138.12L162.51,138.77L164.24,139.41L165.98,140.05L167.72,140.68L169.48,141.3L171.24,141.91L173.01,142.51L174.78,143.1L176.56,143.68L178.34,144.26L180.13,144.82L181.92,145.37L183.71,145.92L185.51,146.45L187.31,146.97L189.11,147.48L190.91,147.98L192.71,148.47L194.51,148.95L196.31,149.42L198.11,149.87L199.91,150.32L201.7,150.75L203.49,151.17L205.28,151.58L207.07,151.98L208.85,152.36L210.62,152.73L212.39,153.09L214.15,153.44L215.91,153.77L217.66,154.1L219.4,154.4L221.13,154.7L222.86,154.98L224.57,155.25L226.28,155.51L227.97,155.75L229.65,155.98L231.33,156.2" stroke="#ac3923" stroke-width="2.2"/><path d="M221.13,154.7L222.86,154.98L224.57,155.25" stroke="#ac3923" stroke-width="1.65" marker-end="url(#tip2)"/><path d="M175,168L231.33,156.2" stroke="#ac3923" stroke-width="2.2"  marker-end="url(#tip2)"/><circle cx="231.33" cy="156.2" r="4.15" fill="#ac3923" stroke="#fff" stroke-width="1.2"/></g><circle cx="175" cy="168" r="3.2" fill="#142d43"/><text x="101.83" y="109.78" font-style="italic" font-size="23" text-anchor="middle" fill="#114d97" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke">n</text><text x="245.33" y="152.2" font-style="italic" font-size="23" text-anchor="middle" fill="#ac3923" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke">n′</text><text x="169.48" y="130.3" font-style="italic" font-size="21" text-anchor="middle" fill="#20374e" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ξ</text></g></svg></div>
+          <div class="adjust">
+            <button id="reset" title="Reset rotation" aria-label="Reset rotation to 70 degrees"><svg class="icon reset" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reset"/></svg></button>
+            <input aria-label="Angle of rotation in degrees" id="angle" type="range" min="0" max="180" value="70" step="1">
+            <output for="angle" id="degrees"><var>ξ</var> = 70°</output>
+          </div>
+          <figcaption><b>Fig. 1.</b> The same ray has direction <var class="blue">n</var> in frame <var>R</var> and <var class="rust">n′</var> in frame <var>R′</var>. The frames are related by a rotation through <var>ξ</var> about the third axis.</figcaption>
+        </figure>
+        <div class="info">
+          <h2>About the paper</h2>
+          <dl>
+            <dt>Author</dt><dd>Igor Mol</dd>
+            <dt>Subject</dt><dd><a href="#holography">Celestial holography</a></dd>
+            <dt>Manuscript</dt><dd><a href="../../0001.pdf" target="_blank" rel="noopener">15 pages</a></dd>
+            <dt>Source</dt><dd><a href="../../0001.tex" download="0001.tex">LaTeX (.tex)</a></dd>
+            <dt>Citation</dt><dd><a href="#citation">View BibTeX</a></dd>
+          </dl>
+        </div>
+      </aside>
+      <div class="text">
+      <article data-pane="article" id="article">
+        <section id="lead" aria-label="Overview">
+          <p>How much <strong>angular momentum</strong> does a pulse of gravitational radiation carry away? In classical general relativity, the answer can be calculated from two fields at <a href="#radiation">future null infinity</a>, the shear and the Bondi news.<sup><a href="#note1" id="ref1" aria-label="Note 1">[1]</a></sup></p>
+          <p>Suppose, then, that in the quantum theory we knew the probabilities of <em>every</em> measurement we could make of the shear and the Bondi news. Would we know the probability distribution of angular momentum about a prescribed axis?</p>
+          <p><strong>We prove that we would not.</strong> Under the <a href="#assumptions">hypotheses of the paper</a>, two preparations can agree on all these probabilities and disagree on the probability of finding the angular momentum in a given range.<sup><a href="#note2" id="ref2" aria-label="Note 2">[2]</a></sup></p>
+          <p>The difficulty for <a href="#holography">celestial holography</a> is particularly sharp. A celestial stress tensor constructed from the news already gives the correct rule for rotating each hard graviton in a scattering amplitude at tree level. What, then, is missing when we try to rotate the full quantum field?</p>
+        </section>
+
+        <section id="radiation">
+          <h2>Gravitational radiation</h2>
+          <p>Imagine two freely falling test masses initially at rest relative to one another. Long after a gravitational wave has passed, their separation may differ from its initial value. This permanent displacement is an instance of <strong>gravitational memory</strong>.<sup><a href="#note3" id="ref3" aria-label="Note 3">[3]</a></sup></p>
+          <p>Now imagine such measurements made in every direction, at ever greater distances from the source. To compare the records we subtract the time the signal takes to travel outwards. The limiting description, at fixed <em>retarded time</em> <var>u</var>, is what physicists call <strong>future null infinity</strong>.</p>
+          <p>At each direction <var>n</var> on the sky, the shear <span class="math">σ<sub>AB</sub>(<var>u</var>, <var>n</var>)</span> describes the distortion in the two directions transverse to the wave. Its final value minus its initial value gives the memory. In the conventions of the paper the <strong>Bondi news</strong> is twice the rate of change of the shear,</p>
+          <div class="equation" role="math" aria-label="N sub A B equals twice the derivative of sigma sub A B with respect to retarded time u"><var>N</var><sub>AB</sub> = 2 ∂<sub>u</sub>σ<sub>AB</sub>.</div>
+          <p>The news tells us how the shear changes. To recover the shear itself we must also know where it began.</p>
+        </section>
+
+        <section id="rotation">
+          <h2>What a rotation does</h2>
+          <p>Fix a rest frame <var>R</var> and an axis through its origin. In a second frame <var>R′</var>, related to <var>R</var> by a nontrivial rotation about this axis, the same ray of radiation has a different direction on the celestial sphere unless it lies along the axis. The rotation also changes the components used to describe the two polarisations.</p>
+          <p>Suppose we specify in advance a finite collection of linear measurements. Each one weights the shear and the news over time and direction, subject to the boundary conditions of the radiation field. Can we act on the state in <var>R</var> so that these measurements give the probabilities they would have given in <var>R′</var>?</p>
+          <p><a href="../../0001.pdf#page=5" target="_blank" rel="noopener">Proposition 1</a> gives an affirmative answer. A single unitary operator constructed from the radiation suffices for the chosen collection, whatever the initial state. The measurements need not commute.</p>
+          <p>Now reverse the order of the choices. Specify the rotation, perform the operation, <em>then</em> decide what to measure. Can the same unitary operator work for every choice?</p>
+        </section>
+
+        <section id="obstruction">
+          <h2>The obstruction</h2>
+          <p>Call the collection of bounded observables generated by the shear and the Bondi news the <strong>radiation algebra</strong>. Its <em>centre</em> consists of those members which commute with every member of the algebra. Conjugating a central observable by any unitary operator in the algebra leaves it unchanged.</p>
+          <p>The decisive result is that <strong>every nontrivial rotation changes some central observable</strong>. So does every nontrivial boost. A unitary operator on the Hilbert space can implement such a transformation, but every unitary operator which does so must lie outside the radiation algebra.<sup><a href="#note4" id="ref4" aria-label="Note 4">[4]</a></sup></p>
+          <details id="assumptions" open>
+            <summary>Precise hypotheses and statement</summary>
+            <div>
+              <p>We work in a regular representation of the full radiative Weyl relations on a nonzero separable Hilbert space <span class="math">ℋ</span>. A strongly continuous unitary group implements translations of retarded time, with energy bounded below. Each pure Lorentz boost is implemented by a unitary operator on <span class="math">ℋ</span>.</p>
+              <p>Let <span class="math">Γ<sub>α</sub></span> be a proper linear observable, one whose Hamiltonian flow preserves the radiative boundary conditions. The von Neumann algebra <span class="math">𝔄</span> is generated by the spectral projections of all such observables. Equivalently, it is generated by their unitary exponentials.</p>
+              <p>For every nonidentity element <var>g</var> of the connected Lorentz group there is a projection <var>P</var> in the centre of <span class="math">𝔄</span> such that any unitary operator <span class="math"><var>V</var><sub>g</sub></span> implementing <var>g</var> on the full field satisfies</p>
+              <div class="equation" role="math" aria-label="V g adjoint P V g is not equal to P"><var>V</var><sub>g</sub><sup>∗</sup> <var>P V</var><sub>g</sub> ≠ <var>P</var>.</div>
+              <p>For the statement about angular momentum, take any self-adjoint generator <var>J</var> of a strongly continuous unitary group implementing rotations about the chosen axis. The existence of this group is a separate hypothesis.</p>
+            </div>
+          </details>
+          <p>Why do boosts enter a question about rotations? A boost changes the apparent directions of rays of radiation, an effect known as <em>aberration</em>. The proof selects the same modes of the radiation in both frames and counts the gravitons in them according to direction. In a suitable limit, the effect of aberration survives whilst that of every fixed pulse disappears. The Lorentz group then supplies the link to rotations. If one nontrivial rotation fixed the whole centre pointwise, every conjugate of that rotation would do so. These conjugates generate the entire connected Lorentz group, including the boosts.</p>
+        </section>
+
+        <section id="preparations">
+          <h2>Two preparations</h2>
+          <p>Why should this obstruction to generating rotations tell us anything about a measurement of angular momentum? In quantum mechanics, angular momentum about an axis generates rotations about that axis. If <var>J</var> is the angular momentum operator, a rotation through an angle <var>ξ</var> in radians is implemented, in units with ℏ = 1, by the unitary operator <span class="math">e<sup>−i<var>ξJ</var></sup></span>.</p>
+          <p>Choose a nontrivial rotation and a central projection <var>P</var> which it changes. A projection represents a yes-or-no measurement. It splits the Hilbert space into two orthogonal subspaces, one for each answer.</p>
+          <p>Choose a unit vector <var>x</var> in the “no” subspace and a unit vector <var>y</var> in the “yes” subspace. Form two superpositions which differ only in a relative sign,</p>
+          <div class="equation pair" role="math" aria-label="Phi plus equals x plus y divided by the square root of two and Phi minus equals x minus y divided by the square root of two">
+            <span>Φ<sub>+</sub> = <span class="frac"><span><var>x</var> + <var>y</var></span><span>√2</span></span>,</span>
+            <span>Φ<sub>−</sub> = <span class="frac"><span><var>x</var> − <var>y</var></span><span>√2</span></span>.</span>
+          </div>
+          <p>Every observable in the radiation algebra preserves the two subspaces. Its matrix element between <var>x</var> and <var>y</var> vanishes. The interference term which could reveal the sign therefore vanishes in every probability obtained from the shear and the news.</p>
+          <p>Now ask whether the angular momentum lies in a given range. For some range, the projection representing this question <em>must</em> have a nonzero matrix element between the two subspaces. Otherwise every spectral projection of <var>J</var> would commute with <var>P</var>, and so would the rotation generated by <var>J</var>. We chose <var>P</var> precisely because that rotation changes it. By choosing <var>x</var> and <var>y</var> suitably, we can make the relative sign observable in angular momentum.</p>
+          <details>
+            <summary>How the two vectors are chosen</summary>
+            <div><p>Let <var>Q</var> be the spectral projection for finding <var>J</var> in a Borel set <var>I</var> for which <span class="math"><var>PQ</var>(1 − <var>P</var>) ≠ 0</span>. Choose a unit vector <var>x</var> with <span class="math"><var>Px</var> = 0</span> and <span class="math"><var>PQx</var> ≠ 0</span>. Put <span class="math"><var>y</var> = <var>PQx</var> / ‖<var>PQx</var>‖</span>. The difference of the two probabilities is</p>
+              <div class="equation compact" role="math" aria-label="The difference of the two probabilities is twice the norm of P Q x, which is positive"><span>‖<var>Q</var>Φ<sub>+</sub>‖² − ‖<var>Q</var>Φ<sub>−</sub>‖² </span><span>= 2 ‖<var>PQx</var>‖ &gt; 0.</span></div>
+              <p>The construction applies to any such generator <var>J</var>. The vectors can depend on the generator.</p>
+            </div>
+          </details>
+        </section>
+
+        <section id="holography">
+          <h2>Celestial holography</h2>
+          <p>Celestial holography seeks a description of four-dimensional scattering in terms of a theory on the sphere of directions. In a two-dimensional conformal field theory the stress tensor supplies the generators of conformal transformations. Ordinary rotations of the sky are among the simplest transformations a celestial stress tensor should generate.</p>
+          <p>There is a compelling reason to expect it to succeed. At tree level a stress tensor built from the Bondi news gives a <strong>Ward identity</strong>, an equation specifying how an infinitesimal rotation acts on each hard graviton in a scattering amplitude.<sup><a href="#note5" id="ref5" aria-label="Note 5">[5]</a></sup> Here “hard” distinguishes gravitons of finite, nonzero energy from the additional graviton whose energy is taken to zero in deriving the identity.</p>
+          <p>The Ward identity survives. The obstruction concerns the self-adjoint charge which would rotate the entire quantum field. If all its spectral projections belonged to the radiation algebra, exponentiating the charge would produce a unitary operator in that algebra. The central observable rules this out. No assumption about the locality of the stress tensor or the existence of a scattering operator enters this argument.</p>
+          <blockquote>To generate an ordinary spatial rotation, the celestial stress tensor must supply a charge sensitive to a relative phase which no measurement of the shear and the Bondi news can reveal.<cite>Igor Mol, <a href="#abstract">Abstract</a></cite></blockquote>
+          <p>We can thus predict the statistics of the shear and the news in <em>every</em> rotated frame. We still cannot infer the distribution of the angular momentum which generates those rotations.<sup><a href="#note6" id="ref6" aria-label="Note 6">[6]</a></sup></p>
+        </section>
+
+        <section id="references">
+          <h2>Notes and references</h2>
+          <ol>
+            <li id="note1"><a href="#ref1" aria-label="Return to text for note 1">↑</a> Igor Mol, <a href="../../0001.pdf#page=11" target="_blank" rel="noopener">“The classical Lorentz charge”</a>, §5.1, p. 11. See also K. Prabhu and G. Satishchandran, <a href="https://arxiv.org/abs/2402.00102" target="_blank" rel="noopener">“Infrared finite scattering theory: Scattering states and representations of the BMS group”</a>, eq. (2.9).</li>
+            <li id="note2"><a href="#ref2" aria-label="Return to text for note 2">↑</a> Mol, <a href="../../0001.pdf#page=12" target="_blank" rel="noopener">“Is the angular momentum determined by the radiation?”</a>, §5.4, p. 12. The proposition “Two preparations” gives the explicit pair of states.</li>
+            <li id="note3"><a href="#ref3" aria-label="Return to text for note 3">↑</a> A. Strominger and A. Zhiboedov, <a href="https://arxiv.org/abs/1411.5745" target="_blank" rel="noopener">“Gravitational Memory, BMS Supertranslations and Soft Theorems”</a>. For the conventions used here, see <a href="../../0001.pdf#page=2" target="_blank" rel="noopener">§2.1 of the paper</a>.</li>
+            <li id="note4"><a href="#ref4" aria-label="Return to text for note 4">↑</a> Mol, <a href="../../0001.pdf#page=7" target="_blank" rel="noopener">Theorem 2</a> (two boosts), p. 7, and <a href="../../0001.pdf#page=10" target="_blank" rel="noopener">Corollary 4</a> (the connected Lorentz group), p. 10. <a href="../../0001.pdf#page=14" target="_blank" rel="noopener">Appendix C</a> gives a representation satisfying the hypotheses.</li>
+            <li id="note5"><a href="#ref5" aria-label="Return to text for note 5">↑</a> D. Kapec, P. Mitra, A.-M. Raclariu and A. Strominger, <a href="https://arxiv.org/abs/1609.00282" target="_blank" rel="noopener">“A 2D Stress Tensor for 4D Gravity”</a>, <em>Physical Review Letters</em> <b>119</b>, 121601 (2017). See also <a href="../../0001.pdf#page=11" target="_blank" rel="noopener">§5.2</a>.</li>
+            <li id="note6"><a href="#ref6" aria-label="Return to text for note 6">↑</a> Mol, <a href="../../0001.pdf#page=13" target="_blank" rel="noopener">Conclusion</a>, §6, p. 13. For each nonidentity rotation the two states can even differ in the corresponding Fourier component of the angular momentum distribution.</li>
+          </ol>
+        </section>
+      </article>
+      <section data-pane="abstract" id="abstract" aria-label="Original abstract">
+        <h2>Abstract</h2>
+        <p>Classically, the shear and the Bondi news at future null infinity determine the angular momentum carried away by gravitational radiation. At tree level the news alone suffices to construct a celestial stress tensor whose Ward identity tells us how an infinitesimal rotation acts on each hard graviton in a scattering amplitude. Suppose, then, that we knew the probabilities of every measurement we could make of the shear and the Bondi news. Would we know the probability distribution of angular momentum about a prescribed axis?</p>
+<p><em>We prove that we would not.</em> We consider regular representations of the full radiative Weyl relations on a separable Hilbert space, with energy bounded below and every Lorentz boost unitarily implemented on this space. We prove that every nonidentity element of the connected Lorentz group changes an observable in the centre of the von Neumann algebra generated by the shear and the Bondi news. No unitary operator in this algebra can therefore implement a nontrivial boost or rotation. For any self-adjoint generator of rotations of the full quantum radiation field about the prescribed axis, two states can give identical probabilities for every measurement of the radiation and different distributions of angular momentum. <em>To generate an ordinary spatial rotation, the celestial stress tensor must supply a charge sensitive to a relative phase which no measurement of the shear and the Bondi news can reveal.</em></p>
+        <p class="actions"><a href="../../0001.pdf#page=1" target="_blank" rel="noopener">Read the paper <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="#overview">Return to the article</a></p>
+      </section>
+      <section data-pane="citation" id="citation" aria-label="Citation">
+        <h2>Citation</h2>
+        <p>Igor Mol. “Can the Celestial Stress Tensor Fail to Generate Rotations?” Manuscript, 28 December 2026. <a href="./" target="_blank" rel="noopener">molXiv:hep-th/2026.0001</a>.</p>
+        <div class="bibhead"><h3>BibTeX</h3><button id="copy" type="button"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Copy BibTeX</span></button></div>
+        <pre id="bib">@unpublished{Mol2026CelestialStressTensor,
+  author = {Mol, Igor},
+  title  = {{Can the Celestial Stress Tensor Fail to Generate Rotations?}},
+  year   = {2026},
+  month  = dec,
+  note   = {Manuscript dated 28 December 2026, {molXiv}:hep-th/2026.0001},
+  url    = {https://igormol-hep-th.github.io/molXiv/hep-th/2026.0001/}
+}
+</pre>
+        <p class="actions"><a href="../../0001.bib" download="0001.bib"><svg class="icon download" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg> Download .bib</a><a href="#overview">Return to the article</a></p>
+      </section>
+      </div>
+    </div>
+  </main>
+</div>
+<footer class="frame"><a href="../../" target="_blank" rel="noopener">molXiv <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="../../encyclopedia.html">molXiv Encyclopedia</a><a href="#overview">Back to top ↑</a></footer>
+
+<script>
+/* Orthographic projection of n and g n. Angles in degrees. */
+const Sphere=(()=>{
+  const rad=Math.PI/180, tilt=17*rad, elev=19*rad, ct=Math.cos(tilt), st=Math.sin(tilt),
+    ci=Math.cos(elev), si=Math.sin(elev), cx=175,cy=168, radius=124;
+  const f=x=>+x.toFixed(2);
+  function project(x,y,z) {
+    const v=-si*y-ci*z;
+    return [f(cx+radius*(ct*x-st*v)),f(cy+radius*(st*x+ct*v)),f(si*z-ci*y)];
+  }
+  function p(a,b,r=1) {
+    const c=r*Math.cos(b*rad);
+    return project(c*Math.cos(a*rad),c*Math.sin(a*rad),r*Math.sin(b*rad));
+  }
+  const pt=q=>q[0]+','+q[1];
+  function line(arr,prop='') {return '<path d="M'+arr.map(pt).join('L')+'" '+prop+'/>'}
+  function path(a,b,op,step=3) {
+    const n=Math.ceil(Math.abs(b-a)/step);
+    return n?Array.from({length:n+1},(_,i)=>op(a+(b-a)*i/n)):[op(a)];
+  }
+  function split(arr,front,back){
+    let out='',seg=[arr[0]],vis=arr[0][2]>=0;
+    for(let i=1;i<arr.length;i++){
+      const now=arr[i][2]>=0;
+      if(now!==vis) {
+        let a=arr[i-1],b=arr[i],w=a[2]/(a[2]-b[2]);
+        const edge=[f(a[0]+(b[0]-a[0])*w),f(a[1]+(b[1]-a[1])*w)];
+        if(vis||back)out+=line([...seg,edge],vis?front:back);
+        vis=now;seg=[edge]
+      }
+      seg.push(arr[i]);
+    }
+    return out+((vis||back)?line(seg,vis?front:back):'');
+  }
+  function still(){
+    let grid='',hatch='';
+    for(let lat=-75;lat<90;lat+=15){
+      if(lat===30)continue;
+      const thick=lat===0;
+      grid+=split(path(0,360,a=>p(a,lat)),thick?'stroke="#516a83" stroke-width="1.15"':'stroke="#617d96" stroke-width=".68"',thick?'stroke="#778ba0" stroke-width=".8" stroke-dasharray="3 3"':'');
+    }
+    for(let lon=0;lon<360;lon+=15)grid+=split(path(-90,90,b=>p(lon,b)),lon%90===0?'stroke="#506a85" stroke-width="1"':'stroke="#65829b" stroke-width=".68"','');
+    for(let i=0;i<31;i++){
+      let r=123.6-i*.95-i*i*.035;
+      hatch+='<path d="M '+f(cx-r*.9)+' '+f(cy+r*.4359)+' A '+f(r)+' '+f(r)+' 0 0 0 '+f(cx+r*.72)+' '+f(cy-r*.694) +'" stroke="#334b65" stroke-width=".42" opacity="'+f(.42-i*.013)+'"/>';
+    }
+    const pole=project(0,0,1),top=project(0,0,1.35),bottom=project(0,0,-1.33),south=project(0,0,-1);
+    return '<defs>'+
+      '<radialGradient id="wash" cx=".31" cy=".23" r=".83"><stop offset="0" stop-color="#ffffff"/><stop offset=".52" stop-color="#f4f7fb"/><stop offset=".78" stop-color="#e5eef6"/><stop offset=".94" stop-color="#cfdeec"/><stop offset="1" stop-color="#edf2f6"/></radialGradient>'+
+      '<pattern id="engraving" width="3.3" height="3.3" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><path d="M0 0V4" stroke="#34506a" stroke-width=".48" opacity=".25"/></pattern>'+
+      ['#1e354d','#114d97','#ac3923'].map((c,i)=>'<marker id="tip'+i+'" viewBox="0 0 10 8" markerWidth="6" markerHeight="6" refX="8.3" refY="4" orient="auto-start-reverse"><path d="M0 0L10 4L0 8L2.4 4Z" fill="'+c+'"/></marker>').join('')+'</defs>'+
+      '<circle cx="175" cy="168" r="124" fill="url(#wash)"/><circle cx="175" cy="168" r="124" fill="url(#engraving)"/>'+
+      '<g fill="none">'+hatch+grid+
+      '<circle cx="175" cy="168" r="124" stroke="#203b59" stroke-width="1.42"/>'+
+      split(path(0,360,a=>p(a,30),2),'stroke="#284764" stroke-dasharray="3 2.7" stroke-width="1.05"','stroke="#768798" stroke-width=".86" stroke-dasharray="2 3"')+
+      line([bottom,south],'stroke="#1e354d" stroke-width="1.3"')+
+      line([south,pole],'stroke="#26384b" stroke-width="1.2" stroke-dasharray="5 3.3"')+
+      line([pole,top],'stroke="#1e354d" stroke-width="1.6" marker-end="url(#tip0)"')+
+      '</g><circle cx="'+pole[0]+'" cy="'+pole[1]+'" r="2.6" fill="#1c344f"/>'+
+      '<text x="'+(top[0]+8)+'" y="'+(top[1]+11)+'" fill="#1e354d" font-style="italic" font-size="20">e<tspan dy="5" font-style="normal" font-size="13">3</tspan></text>';
+  }
+  function vectors(xi){
+    const a=-132,b=a+xi,blue='#114d97',red='#ac3923',graphite='#20374e',n=p(a,30),m=p(b,30);
+    const shape=(v,ink,id)=>line([[cx,cy],v],'stroke="'+ink+'" stroke-width="2.2" '+(v[2]<0?'stroke-dasharray="4 3"':'')+' marker-end="url(#tip'+id+')"/>'.slice(0,-2))+'<circle cx="'+v[0]+'" cy="'+v[1]+'" r="4.15" fill="'+ink+'" stroke="#fff" stroke-width="1.2"/>';
+    const label=(x,y,t,col,size=23)=>'<text x="'+f(x)+'" y="'+f(y)+'" font-style="italic" font-size="'+size+'" text-anchor="middle" fill="'+col+'" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke">'+t+'</text>';
+    let out='<g fill="none">'+shape(n,blue,1);
+    if(xi>0){
+      out+=split(path(a,b,v=>p(v,30),1),'stroke="'+red+'" stroke-width="2.2"','stroke="'+red+'" stroke-width="2.2" stroke-dasharray="4 2.3"');
+      if(xi>12){
+        let arrow=path(a+1,b-4,v=>p(v,30),1);
+        out+=line(arrow.slice(-3),'stroke="'+red+'" stroke-width="1.65" marker-end="url(#tip2)"');
+      }
+      out+=shape(m,red,2);
+    }
+    out+='</g><circle cx="175" cy="168" r="3.2" fill="#142d43"/>';
+    if(xi===0)return out+label(n[0]-7,n[1]-13,'n = n′',blue,20);
+    out+=label(n[0]-14,n[1]-6,'n',blue);
+    const left=m[0]<cx-30;
+    out+=label(m[0]+(left?12:14),m[1]+(left?-8:-4),'n′',red);
+    if(xi>21){
+      let mid=p(a+Math.min(xi,112)/2,30);
+      out+=label(mid[0],mid[1]-11,'ξ',graphite,21);
+    }
+    return out;
+  }
+  return {still,vectors};
+})();
+if(typeof module!=='undefined')module.exports=Sphere;
+
+(()=>{
+'use strict';
+const $=sel=>document.querySelector(sel), $$=sel=>Array.from(document.querySelectorAll(sel));
+const root=document.documentElement, mobile=matchMedia('(max-width:700px)'), drawer=matchMedia('(max-width:1020px)');
+const views=$$('[data-view]'),panes=$$('[data-pane]'),toc=$$('#chapters a'),rail=$('#chapters'),toggle=$('#toggle'),box=$('.margin'),reading=$('.reading');
+const files={};
+for(const script of $$('script[data-file]')){
+  try {
+    const src=atob(script.textContent.trim()), bytes=new Uint8Array(src.length);
+    for(let k=0;k<src.length;k++)bytes[k]=src.charCodeAt(k);
+    files[script.dataset.file]=URL.createObjectURL(new Blob([bytes],{type:script.dataset.type}));
+  }catch(_){}
+}
+for(const a of $$('a[data-path]')){
+  let [name,hash]=a.dataset.path.split('#');
+  if(files[name])a.href=files[name]+(hash?'#'+hash:'');
+}
+function contents(show){
+  rail.hidden=!show;
+  toggle.setAttribute('aria-expanded',show.toString());
+}
+contents(!drawer.matches);
+toggle.addEventListener('click',()=>contents(rail.hidden));
+drawer.addEventListener('change',()=>contents(!drawer.matches));
+let pane='article';
+function layout(){
+  if(mobile.matches){
+    if(pane==='article')$('#lead').after(box);
+    else box.remove();
+  }else reading.prepend(box);
+}
+mobile.addEventListener('change',layout);
+const anchored=toc.map(a=>$(a.hash));
+let scrollPending=false;
+function update(){
+  scrollPending=false;
+  let active=0;
+  if(pane==='article'){
+    for(let i=1;i<anchored.length;i++)if(anchored[i].getBoundingClientRect().top<=innerHeight*.25)active=i;
+    if(scrollY>100 && Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-3)active=toc.length-1;
+  }
+  toc.forEach((a,i)=>{if(pane==='article'&&i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+function scrollUpdate(){if(!scrollPending){scrollPending=true;requestAnimationFrame(update)}}
+addEventListener('scroll',scrollUpdate,{passive:true});
+addEventListener('resize',scrollUpdate);
+function showHash(first=false){
+  let id=location.hash.slice(1);
+  pane=['abstract','citation'].includes(id)?id:'article';
+  panes.forEach(s=>s.hidden=s.dataset.pane!==pane);
+  views.forEach(a=>{if(a.dataset.view===pane)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  layout();
+  if(drawer.matches)contents(false);
+  const target=document.getElementById(id);
+  if(!id||pane!=='article'||['overview','top','article'].includes(id)) {
+    if(!first||id)window.scrollTo(0,0);
+  }else if(target){
+    const detail=target.closest('details');if(detail)detail.open=true;
+    target.scrollIntoView({block:'start'});
+  }
+  update();
+}
+addEventListener('hashchange',()=>showHash());
+document.addEventListener('click',e=>{
+  let a=e.target.closest('a[href^="#"]');
+  if(a&&a.hash===location.hash&&!e.metaKey&&!e.ctrlKey){
+    e.preventDefault();showHash();
+  }
+});
+showHash(true);
+const angle=$('#angle');
+function rotate(){
+  $('#vectors').innerHTML=Sphere.vectors(+angle.value);
+  $('#degrees').innerHTML='<var>ξ</var> = '+angle.value+'°';
+  angle.setAttribute('aria-valuetext',angle.value+' degrees');
+}
+angle.addEventListener('input',rotate);
+$('#reset').onclick=()=>{angle.value=70;rotate()};
+const display=$('#display'),settings=$('#settings');
+function appearance(open){settings.hidden=!open;display.setAttribute('aria-expanded',String(open))}
+display.onclick=()=>appearance(settings.hidden);
+for(const el of $$('#settings input')){
+  try{if(localStorage.getItem('molxiv.rotation.'+el.name)===el.value)el.checked=true}catch(_){}
+  if(el.checked)root.dataset[el.name]=el.value;
+  el.onchange=()=>{
+    root.dataset[el.name]=el.value;
+    try{localStorage.setItem('molxiv.rotation.'+el.name,el.value)}catch(_){}
+    scrollUpdate();
+  }
+}
+$('#print').onclick=()=>window.print();
+let collapsed=[];
+addEventListener('beforeprint',()=>{collapsed=$$('details:not([open])');collapsed.forEach(el=>el.open=true)});
+addEventListener('afterprint',()=>{collapsed.forEach(el=>el.open=false);collapsed=[]});
+const copy=$('#copy');
+let timer;
+copy.onclick=async()=>{
+  const bib=$('#bib'),text=bib.textContent;
+  let success=false;
+  try{await navigator.clipboard.writeText(text);success=true}
+  catch(_){
+    const selection=getSelection(),range=document.createRange();
+    range.selectNodeContents(bib);selection.removeAllRanges();selection.addRange(range);
+    try{success=document.execCommand('copy')}catch(_){}
+    if(success)selection.removeAllRanges();
+  }
+  copy.querySelector('span').textContent=success?'Copied':'Selected for copying';
+  clearTimeout(timer);timer=setTimeout(()=>copy.querySelector('span').textContent='Copy BibTeX',2600);
+};
+const find=$('.find'),query=$('#search'),results=$('#results'),smallSearch=$('#mobile-search');
+const entries=$$('.text h2,.text p:not(.actions),.text li,.text summary, #bib').map((node)=>{
+  const sec=node.closest('section');
+  const title=sec.querySelector('h2')?.textContent||'Overview';
+  const txt=node.textContent.replace(/\s+/g,' ').replace(/\[\d+\]/g,'').trim();
+  const id=sec.id==='lead'?'overview':sec.id;
+  return {node,id,title,txt};
+});
+let matches=[],cursor=-1,flash;
+function showSearch(open){
+  find.classList.toggle('active',open);smallSearch.setAttribute('aria-expanded',String(open));
+  if(open)query.focus();else{closeSearch();query.blur()}
+}
+smallSearch.onclick=()=>showSearch(!find.classList.contains('active'));
+function closeSearch(){
+  results.hidden=true;cursor=-1;query.setAttribute('aria-expanded','false');query.removeAttribute('aria-activedescendant');
+}
+function go(i){
+  const item=matches[i];if(!item)return;
+  showSearch(false);
+  if(location.hash!=='#'+item.id)history.pushState(null,'','#'+item.id);
+  showHash();
+  if(item.node.closest('details'))item.node.closest('details').open=true;
+  item.node.scrollIntoView({block:'center'});
+  $$('.locate').forEach(t=>t.classList.remove('locate'));
+  item.node.classList.add('locate');
+  clearTimeout(flash);flash=setTimeout(()=>item.node.classList.remove('locate'),3000);
+}
+function search(){
+  const q=query.value.trim().toLocaleLowerCase();
+  results.replaceChildren();closeSearch();
+  matches=[];if(!q)return;
+  matches=entries.filter(x=>x.txt.toLocaleLowerCase().includes(q)).sort((a,b)=>Number(b.node.tagName==='H2')-Number(a.node.tagName==='H2'));
+  matches.forEach((m,i)=>{
+    const b=document.createElement('button'),t=document.createElement('b'),s=document.createElement('span');
+    const at=m.txt.toLocaleLowerCase().indexOf(q),start=Math.max(0,at-32),end=Math.min(m.txt.length,at+q.length+58);
+    b.type='button';b.id='match-'+i;b.setAttribute('role','option');b.setAttribute('aria-selected','false');
+    t.textContent=m.title;
+    s.textContent=(start?'…':'')+m.txt.slice(start,end)+(end<m.txt.length?'…':'');
+    b.append(t);if(m.txt!==m.title)b.append(s);b.onclick=()=>go(i);results.append(b);
+  });
+  if(!matches.length){const p=document.createElement('p');p.textContent='No matches in this article.';results.append(p)}
+  results.hidden=false;results.scrollTop=0;query.setAttribute('aria-expanded','true');
+}
+query.oninput=search;query.onfocus=search;query.onclick=search;
+query.onkeydown=e=>{
+  if(e.key==='Enter'&&matches.length){e.preventDefault();go(Math.max(0,cursor))}
+  if(['ArrowDown','ArrowUp'].includes(e.key)&&matches.length){
+    e.preventDefault();
+    if(cursor<0)cursor=e.key==='ArrowDown'?0:matches.length-1;
+    else cursor=(cursor+(e.key==='ArrowDown'?1:-1)+matches.length)%matches.length;
+    [...results.children].forEach((b,i)=>b.setAttribute('aria-selected',String(i===cursor)));
+    query.setAttribute('aria-activedescendant','match-'+cursor);
+    results.children[cursor].scrollIntoView({block:'nearest'});
+  }
+};
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,textarea,[contenteditable]')){
+    e.preventDefault();window.scrollTo(0,0);showSearch(true);query.select();
+  }
+  if(e.key==='Escape'){
+    if(!settings.hidden){appearance(false);display.focus()}
+    if(!results.hidden||document.activeElement===query||find.classList.contains('active'))showSearch(false)
+  }
+});
+function outside(e){
+  if(!find.contains(e.target)&&!smallSearch.contains(e.target))closeSearch();
+  if(!e.target.closest('.appear'))appearance(false)
+}
+document.addEventListener('click',outside);document.addEventListener('focusin',outside);
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<link rel="canonical" href="https://igormol-hep-th.github.io/molXiv/hep-th/2026.0003/celestial-locality.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locality and the Multiparticle Spectrum in Celestial CFT — Igor Mol</title>
+<meta name="author" content="Igor Mol">
+<meta name="description" content="How can two massless particles have mass? An illustrated guide to the limits of vacuum locality in the celestial operator product expansion, by Igor Mol.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUzMjQ4IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMjEgMzIgMzIpIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyMy44IiBzdHJva2Utd2lkdGg9IjEuMjUiLz48cGF0aCBkPSJNMzIgM3Y1OE04LjIgMzJoNDcuNiIgc3Ryb2tlLXdpZHRoPSIxLjA1Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSI2LjYiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIxMy4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxlbGxpcHNlIGN4PSIzMiIgY3k9IjMyIiByeD0iMTguNjUiIHJ5PSIyMy44IiBzdHJva2Utd2lkdGg9Ii43Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzIiIHJ4PSIyMi4xIiByeT0iMjMuOCIgc3Ryb2tlLXdpZHRoPSIuNyIvPjxwYXRoIGQ9Ik04Ljg0IDM3LjUgUTMyIDM4Ljc3IDU1LjE2IDM3LjUiIHN0cm9rZS13aWR0aD0iLjcyIi8+PHBhdGggZD0iTTguODQgMjYuNSBRMzIgMjUuMjMgNTUuMTYgMjYuNSIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgNDIuNyBRMzIgNDUuMTYgNTMuMjYgNDIuNyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTAuNzQgMjEuMyBRMzIgMTguODQgNTMuMjYgMjEuMyIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgNDcuNCBRMzIgNTAuOTQgNTAuMTUgNDcuNCIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTMuODUgMTYuNiBRMzIgMTMuMDYgNTAuMTUgMTYuNiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgNTEuMiBRMzIgNTUuNjIgNDYuMDYgNTEuMiIgc3Ryb2tlLXdpZHRoPSIuNzIiLz48cGF0aCBkPSJNMTcuOTQgMTIuOCBRMzIgOC4zOCA0Ni4wNiAxMi44IiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiA1NC4wIFEzMiA1OS4wNiA0MS4wOCA1NC4wIiBzdHJva2Utd2lkdGg9Ii43MiIvPjxwYXRoIGQ9Ik0yMi45MiAxMC4wIFEzMiA0Ljk0IDQxLjA4IDEwLjAiIHN0cm9rZS13aWR0aD0iLjcyIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzLjIiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjYwLjgiIHI9IjEuNTUiIGZpbGw9IiMxZTMyNDgiLz48L2c+CiAgICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtMzIgMzIgMzIpIj48cGF0aCBkPSJNOC41IDI2LjJDLTQgMzAgLjEgMzYgMTEgMzguN0MyMSA0MS4yIDQzIDQxLjIgNTMgMzguN0M2NSAzNS43IDY3IDI5LjUgNTUuNSAyNi4yIiBzdHJva2Utd2lkdGg9IjEuNzUiLz48cGF0aCBkPSJNMi4zIDMzLjFDNiAyNC4xIDU4IDIzLjEgNjEuNyAzMy4xIiBzdHJva2UtZGFzaGFycmF5PSIxLjEgMS41NSIgc3Ryb2tlLXdpZHRoPSIuODgiLz48Y2lyY2xlIGN4PSI0OSIgY3k9IjM5LjQiIHI9IjIuMyIgZmlsbD0iIzFlMzI0OCIvPjwvZz48L3N2Zz4=">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#fff;--surface:#f8f9fb;--stripe:#e5ebf2;--ink:#202429;--title:#14171b;--muted:#555f6b;--link:#24559c;--visited:#4b4f92;--edge:#a9b3bf;--rule:#cdd3db;--warm:#a73e24;--marked:#fff0aa;--size:17px;--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;--gap:clamp(34px,3.1vw,55px);--rail:clamp(182px,15.1vw,222px);--right:clamp(280px,22.9vw,340px)}
+:root[data-size=small]{--size:15px}
+:root[data-size=large]{--size:20px}
+:root[data-mode=paper]{--bg:#f9f4e8;--surface:#f4ecdc;--stripe:#eae0cc;--ink:#332c23;--muted:#625446;--title:#241c15;--edge:#b4a791;--rule:#d4c7af;--link:#24538c}
+:root[data-mode=dark]{color-scheme:dark;--bg:#171a1e;--surface:#20252b;--stripe:#303b49;--ink:#e2e6e9;--title:#fafafa;--muted:#b4bcc7;--edge:#5d6978;--rule:#424b57;--link:#93bbff;--warm:#ffac90;--marked:#5d4c0f}
+html{scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,blockquote,figure,dl,dd,ol,fieldset{margin:0}
+button,input{font:inherit;color:inherit}
+button{border:0;cursor:pointer;background:none;padding:0;display:inline-flex;align-items:center;gap:7px}
+a{color:var(--link);text-decoration:none}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:.16em}
+:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+[hidden]{display:none!important}
+svg.icon{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0;vertical-align:middle;pointer-events:none}
+svg.external{width:.9em;height:.9em;vertical-align:-.07em}
+.skip{position:absolute;z-index:200;left:16px;top:-80px;background:var(--bg);padding:8px 16px}
+.skip:focus{top:6px}
+.frame{width:calc(100% - clamp(60px,8.2vw,152px));max-width:1450px;margin-inline:auto}
+.mast{border-bottom:1px solid var(--rule)}
+.utility{min-height:89px;display:grid;grid-template-columns:var(--rail) minmax(240px,1fr) auto;align-items:center;column-gap:var(--gap);position:relative}
+.brand{display:flex;align-items:center;gap:11px;color:var(--title);width:fit-content}
+.brand:hover,.views a:hover,.downloads a:hover{text-decoration:none}
+.brand>svg{flex:none;width:58px;height:58px}
+.brand>span{font:normal 34px/.99 'Times New Roman',serif;letter-spacing:-1.55px}
+.brand small{display:block;font:normal 12px/1.1 var(--serif);letter-spacing:.08px;white-space:nowrap;margin-top:4px}
+.find{position:relative;width:min(100%,448px);z-index:75}
+.search-box{display:flex;align-items:center;gap:10px;border:1px solid var(--edge);border-radius:3px;height:39px;padding:0 11px}
+.search-box:focus-within{outline:1px solid var(--link);border-color:var(--link)}
+.search-box .icon{color:var(--muted);width:19px;height:19px}
+.search-box input{width:100%;min-width:0;border:none;background:transparent;font-size:15px;line-height:1.3;padding:4px 0;outline:0}
+.search-box input::placeholder{color:var(--muted);opacity:.92}
+.search-box kbd{font:14px/1 var(--sans);border:1px solid var(--rule);color:var(--muted);padding:3px 6px;background:var(--surface);border-radius:3px}
+.search-box:focus-within kbd{display:none}
+.settings,.results{border:1px solid var(--rule);box-shadow:0 4px 15px #0d25441e;background:var(--bg);position:absolute;top:calc(100% + 8px);font-size:14px;z-index:80}
+.results{left:0;width:100%;max-height:65vh;overflow:auto}
+.results button,.results p{display:block;padding:10px 13px;text-align:left;width:100%;line-height:1.4}
+.results button{border-bottom:1px solid var(--rule)}
+.results button:hover,.results button[aria-selected=true]{background:var(--stripe);text-decoration:none}
+.results b,.results span{display:block}
+.results b{color:var(--link)}
+.results span{font-size:13px;margin-top:3px}
+.tools,.tools button{display:flex;align-items:center}
+.tools{gap:25px;font-size:14px;line-height:1.2}
+.tools button{min-height:37px;gap:8px}
+#mobile-search{display:none}
+.aa{font:21px/1 var(--serif);letter-spacing:-.7px}
+.appear{position:relative}
+.chev.icon{width:14px;height:14px;stroke-width:2}
+button[aria-expanded=true] .chev{transform:rotate(180deg)}
+.settings{padding:18px 20px;width:198px;right:0}
+.settings fieldset{padding:0;border:0;display:flex;flex-direction:column;gap:10px}
+.settings fieldset+fieldset{margin-top:22px}
+.settings legend{border-bottom:1px solid var(--rule);width:100%;font-weight:600;padding:0 0 7px;margin-bottom:12px}
+.settings label{display:flex;align-items:center;gap:9px;cursor:pointer}
+.settings input{margin:0;accent-color:var(--link)}
+.layout{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);column-gap:var(--gap);margin-top:38px}
+#rail{min-width:0;align-self:stretch}
+#toc{position:sticky;top:2rem;padding-top:7px;max-height:calc(100vh - 3rem);overflow-y:auto;font-size:14px;line-height:1.38;scrollbar-width:thin}
+#toggle,.paperlinks h2{font-size:15px;color:var(--title);font-weight:650;padding:0 0 11px;border-bottom:1px solid var(--rule);width:100%}
+#toggle{gap:9px;text-align:left}
+#toggle:hover{color:var(--link);text-decoration:none}
+#toggle .chev{margin-left:auto;color:var(--muted)}
+#chapters{display:flex;flex-direction:column;padding-top:11px}
+#chapters a{padding:8px 0 8px 13px;border-left:2px solid transparent;color:var(--link)}
+#chapters a[aria-current]{font-weight:600;color:var(--title);border-color:var(--link)}
+.paperlinks{margin-top:38px}
+.paperlinks a{display:flex;justify-content:space-between;gap:6px;padding:7px 0}
+.paperlinks a:first-of-type{margin-top:8px}
+.paperlinks a span{color:var(--muted);font-size:13px;white-space:nowrap}
+main,.reading,.text{min-width:0}
+h1,.text h2{color:var(--title);font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(36px,3.05vw,48px);line-height:1.14;letter-spacing:-.026em;text-wrap:balance}
+.byline{display:flex;flex-wrap:wrap;gap:5px 11px;font:14px/1.45 var(--sans);align-items:baseline;color:var(--muted);margin-top:13px}
+.byline a:first-child{font-size:16px}
+.byline i{color:var(--muted);font-style:normal}
+.record{white-space:nowrap}
+.toolbar{display:flex;justify-content:space-between;align-items:stretch;border-bottom:1px solid var(--edge);border-top:1px solid var(--rule);margin:23px 0 24px;gap:10px;min-height:46px}
+.views,.downloads{display:flex;align-items:stretch;gap:23px;line-height:1.1}
+.toolbar a{display:flex;align-items:center;position:relative;white-space:nowrap;font-size:15px;padding:13px 0 12px}
+.views a[aria-current]{color:var(--title);font-weight:600}
+.views a:after,.downloads a:after{content:'';height:2px;position:absolute;bottom:-1px;left:0;right:0}
+.toolbar a:hover:after{background:var(--link)}
+.views a[aria-current]:after{background:var(--title)}
+.downloads a{font-size:14px}
+.downloads .icon{margin-right:6px;width:18px;height:18px}
+.downloads a:first-child .icon{color:var(--warm)}
+.downloads a span{margin-left:.24em}
+.reading{display:grid;grid-template-columns:minmax(0,1fr) var(--right);gap:clamp(27px,2.85vw,49px);align-items:start}
+.margin{grid-column:2;grid-row:1;margin-top:4px;border:1px solid var(--edge);padding:6px;font-size:14px;background:var(--surface)}
+.margin h2{font-weight:650;font-size:15px;line-height:1.4;text-align:center;color:var(--title);background:var(--stripe);padding:7px 3px}
+.drawing{background:#fff}
+.drawing svg{display:block;width:100%;height:auto;margin:auto;max-height:347px}
+.adjust{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 9px;border-block:1px solid var(--rule)}
+.adjust output{font:17px/1.25 var(--serif);min-width:67px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.adjust button{color:var(--link);min-height:24px;min-width:21px}
+.adjust input{flex:1;width:0;min-width:25px;margin:0;accent-color:var(--link);cursor:pointer;height:4px}
+figcaption{line-height:1.48;padding:12px 9px 15px;font-size:14px}
+.blue{color:var(--link)}.rust{color:var(--warm)}
+figcaption .blue,figcaption .rust{font-weight:600}
+.info dl{margin:13px 9px 9px;line-height:1.4;display:grid;grid-template-columns:auto 1fr;gap:9px 13px}
+.info dt{font-weight:600}
+.text{grid-column:1;grid-row:1;font-size:var(--size);line-height:1.63;overflow-wrap:break-word}
+.text p{margin-bottom:.94em}
+.text a{overflow-wrap:anywhere}
+.text h2{font-size:1.75em;line-height:1.25;letter-spacing:-.015em;border-bottom:1px solid var(--rule);padding-bottom:.2em;margin:1.32em 0 .56em;text-wrap:pretty}
+.text h3{font-weight:600;font-size:1.1em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.text strong{font-weight:650;color:var(--title)}
+.text sup:not(.equation sup){font-size:.69em;line-height:0;margin-left:.12em;vertical-align:super;white-space:nowrap}
+.text sup a{font-weight:500}
+var,.math,.equation{font-family:'Times New Roman','Cambria Math',serif}
+var,.math{font-size:1.1em;line-height:1}
+.equation{font-size:1.29em;line-height:1.5;text-align:center;margin:1.02em 0 1.15em;letter-spacing:.012em}
+.math var,.equation var{font-size:1em}
+.equation sub,.equation sup,.math sub{font-size:.65em;line-height:0}
+.equation sup{vertical-align:super}
+.pair{display:flex;gap:clamp(20px,4vw,66px);justify-content:center;flex-wrap:wrap;margin-top:1.25em}
+.pair>span,.compact>span{white-space:nowrap}
+.frac{display:inline-flex;vertical-align:middle;flex-direction:column;line-height:1.27;align-items:stretch;text-align:center}
+.frac>span{padding:0 .25em}
+.frac>span:first-child{border-bottom:1px solid;margin-bottom:.1em}
+details{margin:1.25em 0;border:1px solid var(--rule);background:var(--surface)}
+details summary{cursor:pointer;padding:.85em 1.05em;color:var(--link);font-size:.92em;font-weight:600;line-height:1.4}
+details summary:hover{text-decoration:underline}
+details summary::marker{font-size:.88em}
+details>div{padding:.2em 1.1em .3em;font-size:.96em}
+blockquote{margin:1.5em 0 1.4em .45em;border-left:3px solid var(--edge);font:italic 1.28em/1.52 var(--serif);padding:.08em .7em .08em 1.12em;color:var(--title)}
+blockquote cite{display:block;margin-top:.82em;font:normal .67em/1.4 var(--sans);color:var(--muted)}
+#references ol{padding-left:1.3em;font-size:.88em}
+#references li{padding-left:.24em;margin-bottom:.74em}
+#references li>a:first-child{font-weight:600;margin-right:.28em}
+#references li:target,sup:target,.locate{background:var(--marked);box-shadow:0 0 0 4px var(--marked)}
+.bibhead,.actions{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.bibhead{margin-top:1.75em}
+#copy,.actions{font-size:15px;color:var(--link)}
+#bib{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);background:var(--surface);padding:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+body>footer{border-top:1px solid var(--rule);padding:19px 0 26px;display:flex;gap:17px;align-items:center;color:var(--muted);font-size:14px;margin-top:60px}
+footer a:last-child{margin-left:auto}
+@media(min-width:1700px){:root{--size:18px}}
+@media(max-width:1190px){
+:root{--gap:27px;--rail:173px;--right:273px}
+.frame{width:94%}
+.layout{margin-top:30px}
+.brand{gap:7px}.brand>svg{width:51px;height:51px}
+.brand>span{font-size:31px}
+#toc{font-size:13.5px}
+#chapters a{padding-left:9px}
+.reading{gap:25px}
+}
+@media(max-width:1020px){
+.utility{grid-template-columns:175px 1fr auto;min-height:78px}
+.layout{display:block;margin-top:21px}
+#rail{position:relative;z-index:10}
+#toc{position:relative;top:0;overflow:visible;padding:0;max-height:none;margin:0 0 9px}
+.toc-head{display:flex}
+#toggle{width:auto;border:0;padding:4px 0;color:var(--link);font-size:14px;font-weight:550}
+#chapters{margin:4px 0 14px;border-block:1px solid var(--rule);padding:8px 0;display:grid;grid-template-columns:1fr 1fr}
+.paperlinks{display:none}
+h1{font-size:clamp(33px,4.05vw,41px)}
+.frame{width:92%}
+.margin{font-size:13px}
+.tools{gap:20px}
+}
+@media(max-width:840px){
+.tool-name{display:none}
+.utility{column-gap:25px}
+.reading{display:block}
+.margin{float:right;margin:5px 0 18px 24px;width:38%;min-width:251px}
+.reading:after{display:block;clear:both;content:''}
+.info dl{margin-inline:6px;column-gap:8px}
+.text h2{overflow:hidden}
+.text{font-size:calc(var(--size) - .5px)}
+.toolbar{margin:19px 0 20px}
+}
+@media(max-width:700px){
+.utility{min-height:70px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand>svg{width:45px;height:45px}.brand>span{font-size:28px}.brand small{font-size:11px;margin-top:3px}
+.tools{gap:19px}.tools button{gap:4px}
+.tools .icon:not(.chev){width:21px;height:21px}
+.find{display:none;order:3;width:100%;padding-bottom:12px}
+.find.active{display:block}
+.find .results{top:calc(100% - 7px)}
+.search-box input{font-size:16px}
+.search-box kbd{display:none}
+#mobile-search{display:inline-flex}
+#display .chev{display:none}
+.settings{right:-40px}
+.layout{margin-top:16px}
+#toc{margin-bottom:11px}
+.frame{width:calc(100% - 38px)}
+h1{font-size:clamp(30px,6.55vw,37px);line-height:1.12;letter-spacing:-.02em}
+.byline{font-size:13px;gap:4px 8px;margin-top:11px}
+.byline a:first-child{font-size:14px}
+.toolbar{margin:17px 0 18px;min-height:42px}
+.views,.downloads{gap:15px}
+.downloads .icon{width:16px;height:16px;margin-right:4px}
+.toolbar a{font-size:14px}
+.downloads a span{display:none}
+.margin{float:none;margin:0 auto 24px;width:min(100%,365px);min-width:0}
+.info{display:none}
+.text{font-size:var(--size);line-height:1.57}
+.text h2{font-size:1.58em;margin-top:1.1em}
+#lead p:last-child{margin-bottom:1.45em}
+.text [data-pane]:not(#article) h2{margin-top:0}
+.equation{font-size:1.16em}
+body>footer{font-size:13px;gap:10px;flex-wrap:wrap}
+footer span{display:none}
+.adjust{padding:13px}
+}
+@media(max-width:485px){
+.toolbar{flex-direction:column;gap:0;border:0}
+.views,.downloads{border-bottom:1px solid var(--rule);gap:24px}
+.views{border-color:var(--edge)}
+.downloads{justify-content:space-between;gap:8px}
+.downloads a span{display:inline}
+.toolbar a{padding:11px 0}
+.byline i:last-of-type{display:none}.record{width:100%}
+#chapters{grid-template-columns:1fr}
+}
+@media(max-width:355px){.downloads a span{display:none}.tools{gap:13px}.frame{width:92%}.tools button{gap:0}}
+@media print{
+:root,:root[data-mode]{--ink:#111;--title:#000;--link:#111;--muted:#333;--surface:white;--bg:white;--rule:#aaa;--size:11pt}
+@page{margin:17mm}
+.mast,#rail,.toolbar,.adjust,.info,.actions,#copy,body>footer,.skip{display:none!important}
+.layout,.reading{display:block!important;margin:0}
+.frame{width:100%}
+h1{font-size:23pt}
+.byline{margin-bottom:18pt;font-size:10pt}
+.text{font-size:11pt;line-height:1.38}
+.margin{float:right;width:33%;margin:3pt 0 9pt 15pt;break-inside:avoid}
+figcaption,.margin h2{font-size:9pt}
+.text h2{break-after:avoid}
+details,.equation,blockquote,li{break-inside:avoid}
+details summary{color:#111;padding:.6em 1em}
+#bib{font-size:9pt}
+p{widows:3;orphans:3}
+}
+
+.readout{display:flex;justify-content:space-between;align-items:baseline;padding:7px 9px;line-height:1.4;border-bottom:1px solid var(--rule)}
+.readout span+span{font:19px/1.3 var(--serif);font-variant-numeric:tabular-nums}
+#massValue{font:inherit}
+.text sub{line-height:0}
+@media print{.readout{break-inside:avoid}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="i-search"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></g><g id="i-print"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></g><g id="i-chev"><path d="m5 9 7 7 7-7"/></g><g id="i-list"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></g><g id="i-reset"><path d="M3.5 4.5V10h5.6M4 9.5a8 8 0 1 1 .8 7"/></g><g id="i-external"><path d="M5 4h4M5 4H3v17h17v-6M13 3h8v8M21 3 9 15" stroke-width="1.85"/></g><g id="i-download"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></g><g id="i-code"><path d="m7 6-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></g><g id="i-quote"><path d="M4 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4H4zM14 6h6v6c0 3-2 5-6 6.5v-2c2-1 3-2 3-4h-3z" fill="currentColor" stroke-width="1.1"/></g><g id="i-copy"><rect x="8" y="8" width="13" height="13" rx="1.6"/><path d="M16 5V3H3v13h2"/></g><g id="i-pdf"><path d="M5 2h9l5.3 5.3V22H5zM14 2v6h5"/><path d="M8.2 18.4c2.2-2.5 4.7-9 3.7-9.7-1.6-.5-1.2 5.7 3.4 6.9 2.9.7 1.8-2.4-2.1-1.1-3.8 1.2-6.9 2.7-5 3.9Z" stroke-width="1.25"/></g></defs></svg>
+<a class="skip" href="#main">Skip to article</a>
+<header class="mast" id="top">
+  <div class="frame utility">
+    <a class="brand" href="../../encyclopedia.html" aria-label="molXiv Encyclopedia"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true"><g transform="rotate(21 32 32)"><circle cx="32" cy="32" r="23.8" stroke-width="1.25"/><path d="M32 3v58M8.2 32h47.6" stroke-width="1.05"/><ellipse cx="32" cy="32" rx="6.6" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="13.1" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="18.65" ry="23.8" stroke-width=".7"/><ellipse cx="32" cy="32" rx="22.1" ry="23.8" stroke-width=".7"/><path d="M8.84 37.5 Q32 38.77 55.16 37.5" stroke-width=".72"/><path d="M8.84 26.5 Q32 25.23 55.16 26.5" stroke-width=".72"/><path d="M10.74 42.7 Q32 45.16 53.26 42.7" stroke-width=".72"/><path d="M10.74 21.3 Q32 18.84 53.26 21.3" stroke-width=".72"/><path d="M13.85 47.4 Q32 50.94 50.15 47.4" stroke-width=".72"/><path d="M13.85 16.6 Q32 13.06 50.15 16.6" stroke-width=".72"/><path d="M17.94 51.2 Q32 55.62 46.06 51.2" stroke-width=".72"/><path d="M17.94 12.8 Q32 8.38 46.06 12.8" stroke-width=".72"/><path d="M22.92 54.0 Q32 59.06 41.08 54.0" stroke-width=".72"/><path d="M22.92 10.0 Q32 4.94 41.08 10.0" stroke-width=".72"/><circle cx="32" cy="3.2" r="1.55" fill="currentColor"/><circle cx="32" cy="60.8" r="1.55" fill="currentColor"/></g>
+    <g transform="rotate(-32 32 32)"><path d="M8.5 26.2C-4 30 .1 36 11 38.7C21 41.2 43 41.2 53 38.7C65 35.7 67 29.5 55.5 26.2" stroke-width="1.75"/><path d="M2.3 33.1C6 24.1 58 23.1 61.7 33.1" stroke-dasharray="1.1 1.55" stroke-width=".88"/><circle cx="49" cy="39.4" r="2.3" fill="currentColor"/></g></svg><span>molXiv<small>Encyclopedia</small></span></a>
+    <div class="find" role="search">
+      <div class="search-box"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="search" placeholder="Search this article" aria-label="Search this article" autocomplete="off" autocapitalize="off" spellcheck="false" aria-controls="results" aria-expanded="false" role="combobox" aria-autocomplete="list"><kbd>/</kbd></div>
+      <div class="results" role="listbox" id="results" aria-label="Search results" hidden></div>
+    </div>
+    <div class="tools">
+      <button id="mobile-search" aria-label="Search this article" aria-expanded="false"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg></button>
+      <div class="appear">
+        <button id="display" aria-label="Appearance" aria-expanded="false" aria-controls="settings"><span class="aa">Aa</span><span class="tool-name">Appearance</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div id="settings" class="settings" hidden>
+          <fieldset><legend>Text size</legend>
+            <label><input type="radio" name="size" value="small">Small</label>
+            <label><input type="radio" name="size" value="standard" checked>Standard</label>
+            <label><input type="radio" name="size" value="large">Large</label>
+          </fieldset>
+          <fieldset><legend>Colour</legend>
+            <label><input type="radio" name="mode" value="light" checked>Light</label>
+            <label><input type="radio" name="mode" value="paper">Sepia</label>
+            <label><input type="radio" name="mode" value="dark">Dark</label>
+          </fieldset>
+        </div>
+      </div>
+      <button id="print" aria-label="Print this page"><svg class="icon print" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-print"/></svg><span class="tool-name">Print</span></button>
+    </div>
+  </div>
+</header>
+<div class="frame layout">
+  <aside id="rail">
+    <nav aria-label="Table of contents" id="toc">
+      <div class="toc-head"><button id="toggle" aria-expanded="true" aria-controls="chapters"><svg class="icon list" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-list"/></svg><span>Contents</span><svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></button></div>
+      <div id="chapters">
+<a href="#overview" aria-current="location">Overview</a>
+<a href="#mass">The mass of a pair</a>
+<a href="#locality">Celestial locality</a>
+<a href="#amplitude">One matrix element</a>
+<a href="#spectrum">The second particle</a>
+<a href="#gravity">Graviton deflection</a>
+<a href="#references">Notes and references</a>
+</div>
+<div class="paperlinks"><h2>In the paper</h2>
+<a href="paper.pdf#page=1" target="_blank" rel="noopener">Introduction <span>p. 1</span></a>
+<a href="paper.pdf#page=8" target="_blank" rel="noopener">Theorem 1 <span>p. 8</span></a>
+<a href="paper.pdf#page=11" target="_blank" rel="noopener">Corollary 1 <span>p. 11</span></a>
+<a href="paper.pdf#page=37" target="_blank" rel="noopener">Conclusions <span>p. 37</span></a>
+</div>
+</nav>
+  </aside>
+  <main id="main">
+    <header class="titleblock" id="overview">
+      <h1>Locality and the Multiparticle Spectrum in Celestial CFT</h1>
+      <p class="byline"><a href="../../" target="_blank" rel="noopener">Igor Mol</a><i>·</i><time datetime="2026-12-23">23 December 2026</time><i>·</i><a class="record" href="./" target="_blank" rel="noopener">molXiv:hep-th/2026.0003 <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+      <div class="toolbar">
+        <nav class="views" aria-label="Article views">
+          <a href="#overview" data-view="article" aria-current="page">Article</a>
+          <a href="#abstract" data-view="abstract">Abstract</a>
+          <a href="#citation" data-view="citation">Cite</a>
+        </nav>
+        <nav class="downloads" aria-label="Manuscript files">
+          <a href="paper.pdf" target="_blank" rel="noopener" title="Open the complete paper (156 pages)"><svg class="icon pdf" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pdf"/></svg>PDF</a>
+          <a href="https://arxiv.org/src/2612.35730v2" target="_blank" rel="noopener" title="Download the complete LaTeX source"><svg class="icon code" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg>LaTeX<span> source</span></a>
+          <a href="citation.bib" download="Mol_Locality.bib" title="Download the BibTeX citation"><svg class="icon quote" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quote"/></svg>BibTeX</a>
+        </nav>
+      </div>
+    </header>
+    <div class="reading">
+      <aside class="margin" aria-label="Illustration and manuscript details">
+        <figure class="plate" id="pair"><h2>Two massless particles</h2>
+<div class="drawing"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300" role="img"
+      aria-labelledby="pairTitle pairDesc" font-family="Georgia, 'Times New Roman', serif">
+      <title id="pairTitle">Two massless particles of equal energy</title>
+      <desc id="pairDesc">The blue and red arrows represent the spatial momenta. Their directions on the celestial sphere are separated by an angle of 90 degrees.</desc>
+      <g transform="translate(175 161)"><defs>
+      <radialGradient id="pairWash" cx=".31" cy=".23" r=".83">
+        <stop stop-color="#fff"/><stop offset=".54" stop-color="#f4f8fb"/>
+        <stop offset=".8" stop-color="#e4edf6"/><stop offset=".94" stop-color="#ceddec"/>
+        <stop offset="1" stop-color="#edf2f6"/>
+      </radialGradient>
+      <pattern id="pairEngraving" width="3.3" height="3.3" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+        <path d="M0 0V4" stroke="#34506a" stroke-width=".48" opacity=".23"/>
+      </pattern>
+    </defs>
+    <circle r="123" fill="url(#pairWash)"/><circle r="123" fill="url(#pairEngraving)"/>
+    <g fill="none">
+      <g stroke="#334b65" stroke-width=".5"><path d="M-97.6 73.2A122 122 0 0 0 97.6 -73.2" opacity="0.44"/><path d="M-96.8096 72.6072A121.012 121.012 0 0 0 96.8096 -72.6072" opacity="0.423"/><path d="M-95.9584 71.9688A119.948 119.948 0 0 0 95.9584 -71.9688" opacity="0.406"/><path d="M-95.0464 71.2848A118.808 118.808 0 0 0 95.0464 -71.2848" opacity="0.389"/><path d="M-94.0736 70.5552A117.592 117.592 0 0 0 94.0736 -70.5552" opacity="0.372"/><path d="M-93.04 69.78A116.3 116.3 0 0 0 93.04 -69.78" opacity="0.355"/><path d="M-91.9456 68.9592A114.932 114.932 0 0 0 91.9456 -68.9592" opacity="0.338"/><path d="M-90.7904 68.0928A113.488 113.488 0 0 0 90.7904 -68.0928" opacity="0.321"/><path d="M-89.5744 67.1808A111.968 111.968 0 0 0 89.5744 -67.1808" opacity="0.304"/><path d="M-88.2976 66.2232A110.372 110.372 0 0 0 88.2976 -66.2232" opacity="0.287"/><path d="M-86.96 65.22A108.7 108.7 0 0 0 86.96 -65.22" opacity="0.27"/><path d="M-85.5616 64.1712A106.952 106.952 0 0 0 85.5616 -64.1712" opacity="0.253"/><path d="M-84.1024 63.0768A105.128 105.128 0 0 0 84.1024 -63.0768" opacity="0.236"/><path d="M-82.5824 61.9368A103.228 103.228 0 0 0 82.5824 -61.9368" opacity="0.219"/><path d="M-81.0016 60.7512A101.252 101.252 0 0 0 81.0016 -60.7512" opacity="0.202"/><path d="M-79.36 59.52A99.2 99.2 0 0 0 79.36 -59.52" opacity="0.185"/><path d="M-77.6576 58.2432A97.072 97.072 0 0 0 77.6576 -58.2432" opacity="0.168"/><path d="M-75.8944 56.9208A94.868 94.868 0 0 0 75.8944 -56.9208" opacity="0.151"/><path d="M-74.0704 55.5528A92.588 92.588 0 0 0 74.0704 -55.5528" opacity="0.134"/><path d="M-72.1856 54.1392A90.232 90.232 0 0 0 72.1856 -54.1392" opacity="0.117"/><path d="M-70.24 52.68A87.8 87.8 0 0 0 70.24 -52.68" opacity="0.1"/><path d="M-68.2336 51.1752A85.292 85.292 0 0 0 68.2336 -51.1752" opacity="0.083"/><path d="M-66.1664 49.6248A82.708 82.708 0 0 0 66.1664 -49.6248" opacity="0.066"/><path d="M-64.0384 48.0288A80.048 80.048 0 0 0 64.0384 -48.0288" opacity="0.049"/><path d="M-61.8496 46.3872A77.312 77.312 0 0 0 61.8496 -46.3872" opacity="0.032"/></g>
+      <g transform="rotate(17)" stroke="#6e879f" stroke-width=".67"><path d="M45.9379 114.0996A61.5 22.0396 0 0 1 -45.9379 114.0996"/><path d="M80.311 93.1619A86.9741 31.1687 0 0 1 -80.311 93.1619"/><path d="M103.8722 65.8754A106.5211 38.1738 0 0 1 -103.8722 65.8754"/><path d="M118.1787 34.0996A118.8089 42.5773 0 0 1 -118.1787 34.0996"/><path d="M123 0A123 44.0793 0 0 0 -123 0" stroke-dasharray="3 3"/><path d="M123 0A123 44.0793 0 0 1 -123 0" stroke="#415e7b" stroke-width="1.15"/><path d="M118.1787 -34.0996A118.8089 42.5773 0 1 1 -118.1787 -34.0996"/><path d="M103.8722 -65.8754A106.5211 38.1738 0 1 1 -103.8722 -65.8754"/><path d="M80.311 -93.1619A86.9741 31.1687 0 1 1 -80.311 -93.1619"/><path d="M45.9379 -114.0996A61.5 22.0396 0 1 1 -45.9379 -114.0996"/><ellipse cy="-110.9176" rx="31.8347" ry="11.4086"/><path d="M123 0A123 114.8304 0 0 0 -123 0"/><path d="M98.509 73.6545A123 110.9176 36.7852 0 0 -98.509 -73.6545"/><path d="M64.8673 104.5047A123 99.446 58.1717 0 0 -64.8673 -104.5047"/><path d="M41.4952 115.7893A123 81.1973 70.2839 0 0 -41.4952 -115.7893"/><path d="M24.9213 120.4489A123 57.4152 78.3102 0 0 -24.9213 -120.4489"/><path d="M11.7569 122.4368A123 29.7203 84.515 0 0 -11.7569 -122.4368"/><path d="M0 -123V123" stroke="#486783" stroke-width="1"/><path d="M-11.7569 122.4368A123 29.7203 95.485 0 1 11.7569 -122.4368"/><path d="M-24.9213 120.4489A123 57.4152 101.6898 0 1 24.9213 -120.4489"/><path d="M-41.4952 115.7893A123 81.1973 109.7161 0 1 41.4952 -115.7893"/><path d="M-64.8673 104.5047A123 99.446 121.8283 0 1 64.8673 -104.5047"/><path d="M-98.509 73.6545A123 110.9176 143.2148 0 1 98.509 -73.6545"/></g>
+      <circle r="123" stroke="#1e3853" stroke-width="1.5"/>
+    </g><path d="M-33.9411 -33.9411A48 48 0 0 1 33.9411 -33.9411L0 0Z" fill="#d4a958" opacity=".24"/>
+      <path d="M-33.9411 -33.9411A48 48 0 0 1 33.9411 -33.9411" fill="none" stroke="#1e3853" stroke-width="1.8"/><g transform="rotate(-45) scale(-1 1)">
+      <path d="M0 0L-1.45 -20L-1.45 -109
+        L-5.9 -106L0 -123L5.9 -106L1.45 -109
+        L1.45 -20Z" fill="#114d97"/>
+      </g><g transform="rotate(45) scale(1 1)">
+      <path d="M0 0L-1.45 -20L-1.45 -109
+        L-5.9 -106L0 -123L5.9 -106L1.45 -109
+        L1.45 -20Z" fill="#ac3923"/>
+      </g><circle r="3.3" fill="#1e3853" stroke="#fff" stroke-width="1"/><text x="-106.9741" y="-94.7021" text-anchor="middle"
+      font-size="23" font-style="italic" fill="#114d97">p<tspan font-size="15" dy="5" font-style="normal">1</tspan></text><text x="106.9741" y="-94.7021" text-anchor="middle"
+      font-size="23" font-style="italic" fill="#ac3923">p<tspan font-size="15" dy="5" font-style="normal">2</tspan></text><ellipse cy="-67" rx="9.5" ry="12" fill="#f7fafd" opacity=".94"/><text x="0" y="-60" text-anchor="middle"
+      font-size="23" font-style="italic" fill="#1e3853">θ</text></g>
+    </svg></div>
+<div class="adjust">
+            <button id="reset" title="Reset angle" aria-label="Reset angle to 90 degrees"><svg class="icon reset" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reset"/></svg></button>
+            <input aria-label="Opening angle in degrees" id="angle" type="range" min="0" max="180" value="90" step="1">
+            <output for="angle" id="degrees"><var>θ</var> = 90°</output>
+          </div>
+          <div class="readout"><span>Invariant mass</span><span><var>M</var> = <output for="angle" id="massValue">1.414</output> <var>E</var></span></div>
+<figcaption><b>Fig. 1.</b> Each particle has energy <var>E</var>. Vary the angle <var>θ</var> between the <span class="blue">blue</span> and <span class="rust">red</span> momenta. What happens to the mass of the pair when the arrows coincide?</figcaption>
+</figure>
+        <div class="info">
+          <h2>About the paper</h2>
+          <dl>
+            <dt>Author</dt><dd>Igor Mol</dd>
+            <dt>Version</dt><dd><a href="https://arxiv.org/abs/2612.35730v2">arXiv:2612.35730v2</a></dd>
+            <dt>Subject</dt><dd><a href="#locality">Celestial holography</a></dd>
+            <dt>Manuscript</dt><dd><a href="paper.pdf" target="_blank" rel="noopener">156 pages</a></dd>
+            <dt>Source</dt><dd><a href="https://arxiv.org/src/2612.35730v2" target="_blank" rel="noopener">LaTeX on arXiv</a></dd>
+            <dt>Citation</dt><dd><a href="#citation">View BibTeX</a></dd>
+          </dl>
+        </div>
+      </aside>
+      <div class="text">
+      <article data-pane="article" id="article">
+<section id="lead" aria-label="Overview">
+<p>How much mass do two massless particles have?</p>
+<p>Suppose that the particles have equal energies and travel in opposite directions. Their momenta cancel. We are already in the rest frame of the pair, and the whole of its energy contributes to its <a href="#mass">invariant mass</a>. Turn one particle towards the other, keeping both energies fixed. Only when they travel in precisely the same direction does the mass of the pair vanish.</p>
+<p>Now mark the two directions on the <strong>celestial sphere</strong>. In celestial conformal field theory (CFT) we can create each particle by inserting an operator at the corresponding point. Can we replace the product of the two operators by a sum or integral of single insertions, each local in the same sense as the original two?</p>
+<p><strong>Already for two free massless scalars, the answer is no.</strong> Under the <a href="#assumptions">hypotheses of the paper</a>, such an expansion misses the entire two-particle sector. We can detect the omission by calculating <a href="#amplitude">a single amplitude</a>.</p>
+</section>
+<section id="mass">
+<h2>The mass of a pair</h2>
+<p>Let the particles have energies <var>E</var>₁ and <var>E</var>₂ and let <var>θ</var> be the angle between their momenta. In units in which the speed of light is one, the invariant mass <var>M</var> of the pair satisfies<sup><a href="#note1" id="ref1" aria-label="Note 1">[1]</a></sup></p>
+<div class="equation"><var>M</var><sup>2</sup> = 2<var>E</var><sub>1</sub><var>E</var><sub>2</sub> (1 − cos <var>θ</var>).</div>
+<p>There is a considerable difference between a pair of particles travelling in nearly the same direction and a pair travelling in exactly the same direction. In the first case the total four-momentum is timelike, however small the angle. In the second it is null.</p>
+<p>Could the second case account for some part of the two-particle Hilbert space? For each direction of the first particle, the second would have to hit one prescribed point on the sphere. This set of pairs has measure zero. In <em>every normalisable two-particle state</em> a measurement of the invariant mass gives a strictly positive value with probability one.</p>
+</section>
+<section id="locality">
+<h2>What does a point on the sphere mean?</h2>
+<p>Follow a light ray out to future null infinity. Its direction picks out a point on the sphere. Keeping the direction fixed and varying the retarded time traces a null generator. The celestial Mellin transform of a massless creation operator superposes different energies whilst keeping this direction fixed.</p>
+<p>To test <strong>vacuum locality</strong>, choose two disjoint patches of the sphere. Average the operator over one patch and its adjoint over the other, using smooth weights of compact support in both celestial position and the Mellin parameter. Translate one of them in retarded time. Does reversing their order change the vacuum expectation value of the product?</p>
+<p>For the free massless creation operator the two answers agree, whatever the time shift. We ask for precisely this agreement of each intermediate primary in the celestial operator product expansion (OPE). No condition is imposed on the expectation value of the commutator in an excited state.<sup><a href="#note2" id="ref2" aria-label="Note 2">[2]</a></sup></p>
+<p>The freedom to vary the time shift is decisive. Positive energy forces the two orderings to contain frequencies of opposite signs. If the orderings agree for all shifts, their common frequency distribution can have support only at zero. Even after selecting any interval of strictly positive energies, states created in disjoint patches must remain orthogonal.</p>
+<p>Using Lorentz covariance, we can go further. <strong>Every nonzero four-momentum that such a primary can impart to the vacuum is null and points into the angular support of the smearing.</strong> We never assumed that the primary creates just one particle.</p>
+<details id="assumptions"><summary>The precise statement of the momentum restriction</summary><div>
+<p>In a strongly continuous unitary representation of the Poincaré group or its double cover, take an invariant vacuum |Ω⟩ and a four-momentum spectrum contained in the closed future cone. Let <var>O</var> be a Lorentz principal-series primary of fixed spin and dimension Δ = 1 + <var>iλ</var>. Its vacuum vectors transform as in Eq. (30) of the paper. Smearing in <var>λ</var> and celestial position with a smooth test function <var>φ</var> of compact support gives a vector <var>O</var>[<var>φ</var>]|Ω⟩ depending continuously and linearly on <var>φ</var>. The vector created by its adjoint must also exist and depend continuously on the test function.</p>
+<p>Assume vacuum locality as in Definition 1. Theorem 1 places every nonzero momentum in the spectral support of this vector on a ray <var>p</var> = <var>E</var>(1, <b>n</b>), with <var>E</var> &gt; 0 and <b>n</b> in the celestial support of <var>φ</var>. It suffices to test locality for all relative time shifts and all smearings in one prescribed pair of nonempty disjoint open caps.</p>
+</div></details>
+</section>
+<section id="amplitude">
+<h2>One matrix element</h2>
+<p>Let <var>A</var>₁ and <var>A</var>₂ create the two scalars, with nonzero smooth smearing functions of compact support in the Mellin parameters and in disjoint angular patches. Choose a finite interval <var>I</var> of strictly positive invariant masses, of nonzero length. Keep only the pairs whose mass lies in this interval. Denote the corresponding orthogonal projection by Π<sub><var>I</var></sub> and the resulting packet by</p>
+<div class="equation">|ψ⟩ = Π<sub><var>I</var></sub> <var>A</var><sub>1</sub><var>A</var><sub>2</sub>|Ω⟩.</div>
+<p>For these smearings the packet is nonzero for <em>every</em> such interval. Its overlap with the state we prepared is therefore<sup><a href="#note3" id="ref3" aria-label="Note 3">[3]</a></sup></p>
+<div class="equation">⟨ψ|<var>A</var><sub>1</sub><var>A</var><sub>2</sub>|Ω⟩ = ‖ψ‖<sup>2</sup> &gt; 0.</div>
+<p>Try to recover this number by expanding the product in vacuum-local principal-series primaries. Each term gives</p>
+<div class="equation">⟨ψ|<var>O</var>[<var>φ</var>]|Ω⟩ = 0.</div>
+<p>The packet has strictly positive mass. The primary has no amplitude to create a state in that mass interval. Even if we ask the expansion to converge only in this one matrix element, we would have to obtain a strictly positive number as a limit of zeros.</p>
+</section>
+<section id="spectrum">
+<h2>Where is the second particle?</h2>
+<p>In the centre-of-momentum frame, let us superpose all orientations of the two opposing beams with equal amplitude and phase. This gives the state of zero orbital angular momentum, the <em>s</em> wave. Which of the two directions of flight could we possibly read off from a single celestial point?</p>
+<p>At fixed positive mass we can still vary the velocity of the centre of momentum. The celestial point labels a harmonic used to expand the wave function of this velocity. In the rest frame of the pair the scalar harmonic has the same value at every point on the sphere.<sup><a href="#note4" id="ref4" aria-label="Note 4">[4]</a></sup></p>
+<p>Even a packet whose total three-momentum lies in a narrow cone can require the whole celestial sphere. For a nonzero scalar packet of fixed positive mass with some finite positive energy moment, the independent celestial coefficients have support on the entire sphere for every positive <var>λ</var> outside an at most countable set.</p>
+<p>There is a second difficulty if we try to replace the continuous integral over conformal dimensions by a sum of residues. For fixed invariant mass, incident directions and external dimensions, we construct real analytic <em>s</em>-wave packets for which every residue of the corrected scalar kernel vanishes. The reduced overlap with the incident pair is nevertheless positive.<sup><a href="#note5" id="ref5" aria-label="Note 5">[5]</a></sup></p>
+</section>
+<section id="gravity">
+<h2>What graviton deflection tells us</h2>
+<p>Two particles can have the same total four-momentum before and after a collision even when the beam axis turns through a right angle. Gravity poses a further question. A supertranslation shifts retarded time by an amount that can vary with direction. If its conserved charge records the directions of the two incident gravitons, how can they emerge along a different axis?</p>
+<p>In the usual two-graviton Bose space at fixed invariant mass <var>M</var> &gt; 0, the paper finds that five suitably averaged scattering amplitudes suffice to fix the <em>full</em> supertranslation charge. Under the assumptions below, the charge per unit solid angle in the centre-of-momentum frame is almost surely <var>M</var>/(4π) in every direction. The two beams still have an axis. The full charge has lost all trace of it.<sup><a href="#note6" id="ref6" aria-label="Note 6">[6]</a></sup></p>
+<details><summary>When does this conclusion hold?</summary><div>
+<p>Theorem 16 assumes bounded scattering maps covariant under the Bondi–Metzner–Sachs group. The full charge and the unoriented beam axis must be jointly measurable on each side of the collision. Five specified smeared helicity amplitudes must agree with Einstein gravity to first order in Newton’s constant <var>G</var>. The conclusion is exact for all sufficiently small positive <var>G</var>.</p>
+<p>There is a further restriction if the positive-energy radiative field obeys the Weyl relations and transforms by retarded-time shifts. Suppose a detected graviton adds its energy on its ray to the residual charge, including memory, and its direction still has a density per unit solid angle conditional on that residual charge. At a separately prescribed mass, § X B specifies the corresponding joint density of the observed momenta at fixed particle number and residual charge, relative to the induced phase-space measure. Under the radiative hypotheses of Theorem 19, a normalisable packet carrying this uniform charge cannot contain even one radiative graviton of strictly positive frequency.</p>
+</div></details>
+<p>The original difficulty with locality requires neither gravity nor a collision. A single particle gives its celestial position a simple geometrical meaning. We can still decompose a pair into celestial harmonics. What we cannot do is require all the corresponding intermediate primaries to inherit the vacuum locality of the original creation operators. This places a restriction on the proposed celestial expansion. It entails no failure of microcausality in four-dimensional spacetime.</p>
+</section>
+<section id="references">
+<h2>Notes and references</h2>
+<ol>
+<li id="note1"><a href="#ref1" aria-label="Return to text for note 1">↑</a> <a href="paper.pdf#page=1" target="_blank" rel="noopener">The invariant mass and the collinear set</a>, § I A, Eq. (2), p. 1.</li>
+<li id="note2"><a href="#ref2" aria-label="Return to text for note 2">↑</a> <a href="paper.pdf#page=7" target="_blank" rel="noopener">Vacuum locality and momentum support</a>, § II A–B, Definition 1 and Theorem 1, pp. 7–10.</li>
+<li id="note3"><a href="#ref3" aria-label="Return to text for note 3">↑</a> <a href="paper.pdf#page=10" target="_blank" rel="noopener">Creation of a two-particle state</a>, Propositions 2 and 3 and Corollary 1, pp. 10–11.</li>
+<li id="note4"><a href="#ref4" aria-label="Return to text for note 4">↑</a> <a href="paper.pdf#page=2" target="_blank" rel="noopener">The scalar harmonic</a>, Eq. (4), p. 2, and <a href="paper.pdf#page=12">Theorem 2, p. 12</a>.</li>
+<li id="note5"><a href="#ref5" aria-label="Return to text for note 5">↑</a> <a href="paper.pdf#page=14" target="_blank" rel="noopener">The scalar OPE kernel and its residues</a>, § IV, pp. 14–18.</li>
+<li id="note6"><a href="#ref6" aria-label="Return to text for note 6">↑</a> <a href="paper.pdf#page=32" target="_blank" rel="noopener">The collective charge and radiative gravitons</a>, Theorem 16, p. 32, and <a href="paper.pdf#page=35">Theorem 19, p. 35</a>.</li>
+</ol>
+<p>See also <a href="../2026.0005/graviton-scattering.html">Graviton scattering in celestial holography</a>.</p>
+</section>
+</article>
+<section data-pane="abstract" id="abstract" aria-label="Original abstract">
+        <h2>Abstract</h2>
+<p>Can the celestial operator product expansion (OPE) account for the multiparticle spectrum if its intermediate primaries are local along the generators of future null infinity? By locality we mean that, when a primary and its adjoint are smeared over disjoint celestial regions, the vacuum expectation of their commutator vanishes for every relative shift in retarded time. We show that if the four-momentum spectrum lies in the closed future cone, no such smeared principal-series primary can transfer timelike four-momentum to the vacuum. An OPE built solely from them misses the entire two-particle sector of a free massless scalar field. A single matrix element suffices to rule out completeness. At fixed invariant mass, incident directions and external dimensions we construct real analytic <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>-wave packets for which every residue of the corrected scalar OPE kernel vanishes, yet the reduced overlap with the incident pair is positive.</p>
+<p>We show how graviton deflection at tree level can fix the full supertranslation charge exactly. Consider bounded BMS-covariant scattering maps on the usual two-graviton Bose space at fixed invariant mass <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">M&gt;0</annotation></semantics></math>. Let this charge and the beam axis be jointly measurable on both sides. If five suitably smeared physical helicity amplitudes agree with Einstein gravity to first order in Newton’s constant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math>, then, for sufficiently small <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">G&gt;0</annotation></semantics></math>, the full supertranslation charge is almost surely <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mi>π</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">M/(4\pi)</annotation></semantics></math> per unit solid angle in the centre-of-momentum frame.</p>
+<p>Let the positive-energy radiative field obey the Weyl relations and transform by retarded-time shifts. At this mass assume that a detected graviton adds its energy, concentrated on its ray, to the supertranslation charge of the rest of the system, including memory. Suppose the probability of detecting the graviton still has a density per unit solid angle when we fix this residual charge. We show that no normalisable packet in this sector contains even one radiative graviton of positive frequency.</p>
+<p class="actions"><a href="paper.pdf#page=1" target="_blank" rel="noopener">Read the paper <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="#overview">Return to the article</a></p>
+      </section>
+      <section data-pane="citation" id="citation" aria-label="Citation">
+        <h2>Citation</h2>
+<p>Igor Mol, <cite>Locality and the Multiparticle Spectrum in Celestial CFT</cite>, 23 December 2026. <a href="https://arxiv.org/abs/2612.35730v2">arXiv:2612.35730v2</a> · <a href="./">molXiv:hep-th/2026.0003</a>.</p>
+<div class="bibhead"><h3>BibTeX</h3><button id="copy" type="button"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Copy BibTeX</span></button></div>
+        <pre id="bib">@misc{Mol2026261235730,
+  author        = {Mol, Igor},
+  title         = {{Locality and the Multiparticle Spectrum in Celestial CFT}},
+  year          = {2026},
+  month         = dec,
+  archivePrefix = {arXiv},
+  eprint        = {2612.35730v2},
+  primaryClass  = {hep-th},
+  note          = {{arXiv}:2612.35730v2, {molXiv}:hep-th/2026.0003},
+  url           = {https://igormol-hep-th.github.io/molXiv/hep-th/2026.0003/}
+}
+</pre>
+        <p class="actions"><a href="citation.bib" download="Mol_Locality.bib"><svg class="icon download" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg> Download .bib</a><a href="#overview">Return to the article</a></p>
+      </section>
+      </div>
+    </div>
+  </main>
+</div>
+<footer class="frame"><a href="../../" target="_blank" rel="noopener">molXiv <svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a><a href="../../encyclopedia.html">molXiv Encyclopedia</a><a href="#overview">Back to top ↑</a></footer>
+
+<script>
+/* Orthographic view normal to the two spatial momenta. The graticule is
+   inclined, but the great circle containing the two directions is the limb. */
+const Pair = (() => {
+  const rad = Math.PI / 180, R = 123, cx = 175, cy = 161;
+  const blue = '#114d97', rust = '#ac3923', ink = '#1e3853';
+  const f = n => +n.toFixed(4);
+  const point = (x, y) => f(x) + ' ' + f(y);
+
+  function globe() {
+    const elevation = 21 * rad, s = Math.sin(elevation), c = Math.cos(elevation);
+    let grid = '', hatching = '';
+    // A parallel at latitude b is visible where sin(longitude) >= -tan(b) tan(elevation).
+    for (let b = -60; b <= 75; b += 15) {
+      const a = b * rad, r = R * Math.cos(a), y = -R * Math.sin(a) * c;
+      const t = -Math.tan(a) * Math.tan(elevation);
+      if (t <= -1) {
+        grid += `<ellipse cy="${f(y)}" rx="${f(r)}" ry="${f(r*s)}"/>`;
+      } else if (t < 1) {
+        const x = r * Math.sqrt(1-t*t), h = y+r*s*t;
+        const arc = `M${point(x,h)}A${point(r,r*s)} 0 ${t < 0 ? 1 : 0}`;
+        if (!b) grid += `<path d="${arc} 0 ${point(-x,h)}" stroke-dasharray="3 3"/>`;
+        grid += `<path d="${arc} 1 ${point(-x,h)}"${b ? '' : ' stroke="#415e7b" stroke-width="1.15"'}/>`;
+      }
+    }
+    // A meridian projects to a half ellipse with a diameter along the limb.
+    for (let l = 0; l < 180; l += 15) {
+      if (l === 90) {
+        grid += `<path d="M0 -${R}V${R}" stroke="#486783" stroke-width="1"/>`;
+        continue;
+      }
+      const x = s * Math.cos(l*rad), y = Math.sin(l*rad), d = Math.hypot(x,y);
+      const u = R*x/d, v = R*y/d, minor = R*c*Math.abs(Math.cos(l*rad));
+      grid += `<path d="M${point(u,v)}A${point(R,minor)} ${f(Math.atan2(y,x)/rad)} 0 ${l<90 ? 0 : 1} ${point(-u,-v)}"/>`;
+    }
+    for (let i = 0; i < 25; i++) {
+      const r = R - 1 - .95*i - .038*i*i;
+      hatching += `<path d="M${point(-r*.8,r*.6)}A${point(r,r)} 0 0 0 ${point(r*.8,-r*.6)}" opacity="${f(.44-.017*i)}"/>`;
+    }
+    return `<defs>
+      <radialGradient id="pairWash" cx=".31" cy=".23" r=".83">
+        <stop stop-color="#fff"/><stop offset=".54" stop-color="#f4f8fb"/>
+        <stop offset=".8" stop-color="#e4edf6"/><stop offset=".94" stop-color="#ceddec"/>
+        <stop offset="1" stop-color="#edf2f6"/>
+      </radialGradient>
+      <pattern id="pairEngraving" width="3.3" height="3.3" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+        <path d="M0 0V4" stroke="#34506a" stroke-width=".48" opacity=".23"/>
+      </pattern>
+    </defs>
+    <circle r="${R}" fill="url(#pairWash)"/><circle r="${R}" fill="url(#pairEngraving)"/>
+    <g fill="none">
+      <g stroke="#334b65" stroke-width=".5">${hatching}</g>
+      <g transform="rotate(17)" stroke="#6e879f" stroke-width=".67">${grid}</g>
+      <circle r="${R}" stroke="${ink}" stroke-width="1.5"/>
+    </g>`;
+  }
+  const plate = globe();
+
+  function diagram(theta) {
+    const half = theta/2, s = Math.sin(half*rad), c = Math.cos(half*rad);
+    const r = 48;
+    const arc = `M${point(-r*s,-r*c)}A${r} ${r} 0 0 1 ${point(r*s,-r*c)}`;
+    let drawing = theta ? `<path d="${arc}L0 0Z" fill="#d4a958" opacity=".24"/>
+      <path d="${arc}" fill="none" stroke="${ink}" stroke-width="1.8"/>` : '';
+
+    // Split the two arrowheads along their common axis at coincidence.
+    // As the directions separate the inner barbs can widen without crossing.
+    const inside = Math.min(5.9, 100*s), gap = Math.min(1.45, 20*s);
+    const arrow = (sign, colour) => `<g transform="rotate(${sign*half}) scale(${sign} 1)">
+      <path d="M0 0L${point(-gap,-20)}L${point(-Math.min(1.45,inside),-109)}
+        L${point(-inside,-106)}L0 -${R}L5.9 -106L${point(2.9-gap,-109)}
+        L${point(2.9-gap,-20)}Z" fill="${colour}"/>
+      </g>`;
+    drawing += arrow(-1, blue) + arrow(1, rust);
+    drawing += `<circle r="3.3" fill="${ink}" stroke="#fff" stroke-width="1"/>`;
+    const label = (x, y, text, colour) => `<text x="${f(x)}" y="${f(y)}" text-anchor="middle"
+      font-size="23" font-style="italic" fill="${colour}">${text}</text>`;
+    const p = i => `p<tspan font-size="15" dy="5" font-style="normal">${i}</tspan>`;
+    if (theta === 0) {
+      drawing += label(-25,-136,p(1),blue) + label(0,-135,'=',ink) + label(25,-136,p(2),rust);
+    } else {
+      const x = R*s + 20, y = -(R+18)*c + 5;
+      drawing += label(-x,y,p(1),blue) + label(x,y,p(2),rust);
+    }
+    if (theta >= 22) {
+      drawing += '<ellipse cy="-67" rx="9.5" ry="12" fill="#f7fafd" opacity=".94"/>';
+      drawing += label(0,-60,'θ',ink);
+    }
+    return drawing;
+  }
+
+  function svg(theta = 90) {
+    const value = Number(theta);
+    const angle = Number.isFinite(value) ? Math.max(0, Math.min(180, value)) : 90;
+    const relation = angle === 0 ? 'coincide' : angle === 180 ? 'are antipodal' :
+      `are separated by an angle of ${angle} ${angle === 1 ? 'degree' : 'degrees'}`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300" role="img"
+      aria-labelledby="pairTitle pairDesc" font-family="Georgia, 'Times New Roman', serif">
+      <title id="pairTitle">Two massless particles of equal energy</title>
+      <desc id="pairDesc">The blue and red arrows represent the spatial momenta. Their directions on the celestial sphere ${relation}.</desc>
+      <g transform="translate(${cx} ${cy})">${plate}${diagram(angle)}</g>
+    </svg>`;
+  }
+  return {svg};
+})();
+if (typeof module !== 'undefined') module.exports = Pair;
+
+(()=>{
+'use strict';
+const $=sel=>document.querySelector(sel), $$=sel=>Array.from(document.querySelectorAll(sel));
+const root=document.documentElement, mobile=matchMedia('(max-width:700px)'), drawer=matchMedia('(max-width:1020px)');
+const views=$$('[data-view]'),panes=$$('[data-pane]'),toc=$$('#chapters a'),rail=$('#chapters'),toggle=$('#toggle'),box=$('.margin'),reading=$('.reading');
+const files={};
+for(const script of $$('script[data-file]')){
+  try {
+    const src=atob(script.textContent.trim()), bytes=new Uint8Array(src.length);
+    for(let k=0;k<src.length;k++)bytes[k]=src.charCodeAt(k);
+    files[script.dataset.file]=URL.createObjectURL(new Blob([bytes],{type:script.dataset.type}));
+  }catch(_){}
+}
+for(const a of $$('a[data-path]')){
+  let [name,hash]=a.dataset.path.split('#');
+  if(files[name])a.href=files[name]+(hash?'#'+hash:'');
+}
+function contents(show){
+  rail.hidden=!show;
+  toggle.setAttribute('aria-expanded',show.toString());
+}
+contents(!drawer.matches);
+toggle.addEventListener('click',()=>contents(rail.hidden));
+drawer.addEventListener('change',()=>contents(!drawer.matches));
+let pane='article';
+function layout(){
+  if(mobile.matches){
+    if(pane==='article')$('#lead').after(box);
+    else box.remove();
+  }else reading.prepend(box);
+}
+mobile.addEventListener('change',layout);
+const anchored=toc.map(a=>$(a.hash));
+let scrollPending=false;
+function update(){
+  scrollPending=false;
+  let active=0;
+  if(pane==='article'){
+    for(let i=1;i<anchored.length;i++)if(anchored[i].getBoundingClientRect().top<=innerHeight*.25)active=i;
+    if(scrollY>100 && Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-3)active=toc.length-1;
+  }
+  toc.forEach((a,i)=>{if(pane==='article'&&i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+function scrollUpdate(){if(!scrollPending){scrollPending=true;requestAnimationFrame(update)}}
+addEventListener('scroll',scrollUpdate,{passive:true});
+addEventListener('resize',scrollUpdate);
+function showHash(first=false){
+  let id=location.hash.slice(1);
+  pane=['abstract','citation'].includes(id)?id:'article';
+  panes.forEach(s=>s.hidden=s.dataset.pane!==pane);
+  views.forEach(a=>{if(a.dataset.view===pane)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  layout();
+  if(drawer.matches)contents(false);
+  const target=document.getElementById(id);
+  if(!id||pane!=='article'||['overview','top','article'].includes(id)) {
+    if(!first||id)window.scrollTo(0,0);
+  }else if(target){
+    const detail=target.closest('details');if(detail)detail.open=true;
+    target.scrollIntoView({block:'start'});
+  }
+  update();
+}
+addEventListener('hashchange',()=>showHash());
+document.addEventListener('click',e=>{
+  let a=e.target.closest('a[href^="#"]');
+  if(a&&a.hash===location.hash&&!e.metaKey&&!e.ctrlKey){
+    e.preventDefault();showHash();
+  }
+});
+showHash(true);
+const angle=$('#angle');
+function opening(){
+  const theta=Number(angle.value), ratio=2*Math.sin(theta*Math.PI/360);
+  $('.drawing').innerHTML=Pair.svg(theta);
+  $('#degrees').innerHTML='<var>θ</var> = '+theta+'°';
+  $('#massValue').textContent=(theta===0||theta===60||theta===180)?String(Math.round(ratio)):ratio.toFixed(3);
+  angle.setAttribute('aria-valuetext',theta+' degrees, invariant mass '+$('#massValue').textContent+' times the energy of one particle');
+}
+angle.addEventListener('input',opening);
+$('#reset').onclick=()=>{angle.value=90;opening()};
+opening();
+const display=$('#display'),settings=$('#settings');
+function appearance(open){settings.hidden=!open;display.setAttribute('aria-expanded',String(open))}
+display.onclick=()=>appearance(settings.hidden);
+for(const el of $$('#settings input')){
+  try{if(localStorage.getItem('molxiv.locality.'+el.name)===el.value)el.checked=true}catch(_){}
+  if(el.checked)root.dataset[el.name]=el.value;
+  el.onchange=()=>{
+    root.dataset[el.name]=el.value;
+    try{localStorage.setItem('molxiv.locality.'+el.name,el.value)}catch(_){}
+    scrollUpdate();
+  }
+}
+$('#print').onclick=()=>window.print();
+let collapsed=[];
+addEventListener('beforeprint',()=>{collapsed=$$('details:not([open])');collapsed.forEach(el=>el.open=true)});
+addEventListener('afterprint',()=>{collapsed.forEach(el=>el.open=false);collapsed=[]});
+const copy=$('#copy');
+let timer;
+copy.onclick=async()=>{
+  const bib=$('#bib'),text=bib.textContent;
+  let success=false;
+  try{await navigator.clipboard.writeText(text);success=true}
+  catch(_){
+    const selection=getSelection(),range=document.createRange();
+    range.selectNodeContents(bib);selection.removeAllRanges();selection.addRange(range);
+    try{success=document.execCommand('copy')}catch(_){}
+    if(success)selection.removeAllRanges();
+  }
+  copy.querySelector('span').textContent=success?'Copied':'Selected for copying';
+  clearTimeout(timer);timer=setTimeout(()=>copy.querySelector('span').textContent='Copy BibTeX',2600);
+};
+const find=$('.find'),query=$('#search'),results=$('#results'),smallSearch=$('#mobile-search');
+const entries=$$('.text h2,.text p:not(.actions),.text li,.text summary, #bib').map((node)=>{
+  const sec=node.closest('section');
+  const title=sec.querySelector('h2')?.textContent||'Overview';
+  const txt=node.textContent.replace(/\s+/g,' ').replace(/\[\d+\]/g,'').trim();
+  const id=sec.id==='lead'?'overview':sec.id;
+  return {node,id,title,txt};
+});
+let matches=[],cursor=-1,flash;
+function showSearch(open){
+  find.classList.toggle('active',open);smallSearch.setAttribute('aria-expanded',String(open));
+  if(open)query.focus();else{closeSearch();query.blur()}
+}
+smallSearch.onclick=()=>showSearch(!find.classList.contains('active'));
+function closeSearch(){
+  results.hidden=true;cursor=-1;query.setAttribute('aria-expanded','false');query.removeAttribute('aria-activedescendant');
+}
+function go(i){
+  const item=matches[i];if(!item)return;
+  showSearch(false);
+  if(location.hash!=='#'+item.id)history.pushState(null,'','#'+item.id);
+  showHash();
+  if(item.node.closest('details'))item.node.closest('details').open=true;
+  item.node.scrollIntoView({block:'center'});
+  $$('.locate').forEach(t=>t.classList.remove('locate'));
+  item.node.classList.add('locate');
+  clearTimeout(flash);flash=setTimeout(()=>item.node.classList.remove('locate'),3000);
+}
+function search(){
+  const q=query.value.trim().toLocaleLowerCase();
+  results.replaceChildren();closeSearch();
+  matches=[];if(!q)return;
+  matches=entries.filter(x=>x.txt.toLocaleLowerCase().includes(q)).sort((a,b)=>Number(b.node.tagName==='H2')-Number(a.node.tagName==='H2'));
+  matches.forEach((m,i)=>{
+    const b=document.createElement('button'),t=document.createElement('b'),s=document.createElement('span');
+    const at=m.txt.toLocaleLowerCase().indexOf(q),start=Math.max(0,at-32),end=Math.min(m.txt.length,at+q.length+58);
+    b.type='button';b.id='match-'+i;b.setAttribute('role','option');b.setAttribute('aria-selected','false');
+    t.textContent=m.title;
+    s.textContent=(start?'…':'')+m.txt.slice(start,end)+(end<m.txt.length?'…':'');
+    b.append(t);if(m.txt!==m.title)b.append(s);b.onclick=()=>go(i);results.append(b);
+  });
+  if(!matches.length){const p=document.createElement('p');p.textContent='No matches in this article.';results.append(p)}
+  results.hidden=false;results.scrollTop=0;query.setAttribute('aria-expanded','true');
+}
+query.oninput=search;query.onfocus=search;query.onclick=search;
+query.onkeydown=e=>{
+  if(e.key==='Enter'&&matches.length){e.preventDefault();go(Math.max(0,cursor))}
+  if(['ArrowDown','ArrowUp'].includes(e.key)&&matches.length){
+    e.preventDefault();
+    if(cursor<0)cursor=e.key==='ArrowDown'?0:matches.length-1;
+    else cursor=(cursor+(e.key==='ArrowDown'?1:-1)+matches.length)%matches.length;
+    [...results.children].forEach((b,i)=>b.setAttribute('aria-selected',String(i===cursor)));
+    query.setAttribute('aria-activedescendant','match-'+cursor);
+    results.children[cursor].scrollIntoView({block:'nearest'});
+  }
+};
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,textarea,[contenteditable]')){
+    e.preventDefault();window.scrollTo(0,0);showSearch(true);query.select();
+  }
+  if(e.key==='Escape'){
+    if(!settings.hidden){appearance(false);display.focus()}
+    if(!results.hidden||document.activeElement===query||find.classList.contains('active'))showSearch(false)
+  }
+});
+function outside(e){
+  if(!find.contains(e.target)&&!smallSearch.contains(e.target))closeSearch();
+  if(!e.target.closest('.appear'))appearance(false)
+}
+document.addEventListener('click',outside);document.addEventListener('focusin',outside);
+})();
+
+</script>
+</body>
+</html>

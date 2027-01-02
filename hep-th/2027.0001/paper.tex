@@ -58,7 +58,13 @@
 \title{The Twistor Reconstruction of Kerr Spacetime}
 \author{Igor Mol}
 \date{}
-\dedicatory{\normalfont\small 31 December 2026}
+\dedicatory{Institute of Exact Sciences, Federal University of Juiz de Fora (UFJF)\\
+  Juiz de Fora, Minas Gerais, Brazil\\[4pt]
+  \normalfont\small 1 January 2027}
+\thanks{\hspace*{-\parindent}Instituto de Ciências Exatas, Universidade Federal de Juiz de Fora\newline
+  Rua José Lourenço Kelmer, s/n -- Campus Universitário\newline
+  São Pedro, 36036-900 Juiz de Fora, MG, Brazil\quad
+  \href{mailto:igormol@ime.unicamp.br}{\texttt{igormol@ime.unicamp.br}}}
 \begin{document}
 
 \begin{abstract}
@@ -70,10 +76,12 @@ Each curve supplies a quadratic form on the tangent space at the point represent
 \smallskip
 {\footnotesize\noindent\emph{Note.} The author's main geometrical insight was to recover Kim's superposition of two \mbox{Taub--NUT} fields of opposite chirality from pairs of marked rational curves in the twistor space of a single \mbox{self-dual} Taub--NUT instanton. OpenAI's ChatGPT (GPT-6, 1~January 2027) assisted in developing and checking the \mbox{arguments}, consulting the literature and drafting this manuscript.\par}
 \end{abstract}
-\AddToHookNext{cmd/@settitle/before}{\global\topskip=22pt\relax}
+\AddToHookNext{cmd/@settitle/before}{\global\topskip=13pt\relax}
+\AddToHookNext{cmd/@setauthors/before}{\vspace*{-10pt}}
+\AddToHookNext{cmd/@setabstract/before}{\kern-6pt}
 \maketitle
-\vspace*{-1.65\baselineskip}
-{\small\setlength{\baselineskip}{11.35pt}\tableofcontents}
+\vspace*{-1.9\baselineskip}
+{\small\setlength{\baselineskip}{10.5pt}\tableofcontents}
 \clearpage
 
 \section{Introduction}\label{sec:intro}
@@ -102,17 +110,18 @@ Penrose calls the resulting gravitational field anti-self-dual. He asks how to r
 For a given metric Adamo, Araneda, Seet and Sharma \cite[\S1]{AASS} proposed three requirements and applied them to Schwarzschild. The data should reside on one twistor space and satisfy only holomorphic constraints. Einstein's equations should follow from the construction without solving a field equation on twistor space. Identification with a known vacuum metric would suffice for the last test \cite[\S3.4]{AASS}. We prove Ricci flatness before making the identification, without using a space-time field equation to select a free function.
 
 \subsection{Two Taub--NUT fields from one twistor space}
-The Ernst equation for the complex gravitational potential of a stationary axisymmetric vacuum field arises by reduction of the self-dual Yang--Mills equations \cite{Ward,FW}. A different route to Kerr starts with the zero set of a homogeneous quadratic in flat twistor space. Araneda \cite{Araneda} deforms this quadric, choosing the radial polynomial appropriate to Kerr. Goodenbour and Mason \cite{GM} use the symmetry present when the quartic representing one Weyl spinor has two distinct double roots. The two corresponding principal spinors are repeated, and that Weyl spinor is said to be of type D.
+The Ernst equation for the complex gravitational potential of a stationary axisymmetric vacuum field arises by reduction of the self-dual Yang--Mills equations \cite{Ward,FW}. A different route to Kerr starts with the zero set of a homogeneous quadratic in flat twistor space. Araneda \cite{Araneda} deforms this quadric, choosing the radial polynomial appropriate to Kerr. Goodenbour and Mason \cite[\S\S2--3]{GM} relate Kerr--NUT to a two-centre Gibbons--Hawking metric by a complex Ehlers transformation. They obtain the Kerr--NUT minitwistor space by a symmetry reduction of flat twistor space. When the quartic representing a Weyl spinor has two distinct double roots, the corresponding principal spinors are repeated and the Weyl spinor is said to be of type D.
 
 Kim \cite{Kim} has already derived Kerr by the nonlinear superposition of a self-dual and an anti-self-dual Taub--NUT field with distinct complex centres. Each field supplies a family of null rays. Kim takes one principal spinor from each to obtain the direction of a Kerr ray. The sum of the divergences of the two original ray fields determines the coefficient of the square of the corresponding null one-form in the metric. Can the \emph{one} curved twistor space used for Schwarzschild in \cite{AASS} supply both inputs to this formula?
 
 In complexified Minkowski space reflection of all three spatial coordinates at fixed time preserves the metric and reverses the volume form. The Hodge operator on two-forms changes sign with the volume form. The reflection thus interchanges its two eigenspaces, the self-dual and anti-self-dual forms, without complex conjugation. We must still check the chiralities with respect to the gravitational metric.
 
+\enlargethispage{\baselineskip}
 How are we to separate the centres? In the usual incidence relation we evaluate the line corresponding to a space-time point at a point of the parameter sphere. To compare flat and curved incidence we fix the point at infinity, or pole, of an affine coordinate on the sphere.
 
-In the Schwarzschild construction of \cite{AASS} a surface in the curved twistor space marks a point on each line under consideration. At coincident centres the same parameter gives a zero of the Schwarzschild quadric restricted to the corresponding flat line. We use this local complex coincidence. A real metric requires a further argument. For instance, two complementary planes in the complexified tangent space can serve as the holomorphic and antiholomorphic tangent planes of a complex structure on a real manifold only if conjugation interchanges them. Complementarity alone does not imply this. We determine the real section and the normalisation of the metric independently.
+Adamo, Araneda, Seet and Sharma \cite[\S\S3.1--3.4, Theorem~1]{AASS} construct a coincidence surface and state that its Kähler metric is conformal to Schwarzschild. They suggest extending the construction to Kerr \cite[\S4]{AASS}. We use the local complex coincidence of~\cite[(3.5)--(3.9)]{AASS}. At coincident centres the parameter marked on a curved line also gives a zero of the Schwarzschild quadric on the corresponding flat line. A real metric requires a further argument. For instance, two complementary planes in the complexified tangent space can serve as the holomorphic and antiholomorphic tangent planes of a complex structure on a real manifold only if conjugation interchanges them. Complementarity alone does not imply this. We determine the real section and the normalisation of the metric independently.
 
-As Kim observed \cite[Appendix A.3.4]{Incidence}, translating the quadric spoils this identification. Could another root serve? If a root is to be recognised from the point of the curved twistor space alone, the test must give the same answer on every nearby line through that point. More precisely, the graph of the chosen root must be locally the inverse image of a surface under curved evaluation. For nonzero relative displacement and a fixed pole, Proposition~\ref{prop:obstruction} excludes every holomorphic choice of a simple root with this property on a nonempty open family of regular lines. Individual coincidences remain possible.
+As Kim observed \cite[Appendix A.3.4]{Incidence}, translating the flat quadric at fixed comparison pole in general spoils this identification. Could another root serve? If a root is to be recognised from the point of the curved twistor space alone, the test must give the same answer on every nearby line through that point. More precisely, the graph of the chosen root must be locally the inverse image of a surface under curved evaluation. For nonzero relative displacement and a fixed pole, Proposition~\ref{prop:obstruction} excludes every holomorphic choice of a simple root with this property on a nonempty open family of regular lines. Individual coincidences remain possible.
 
 We pair two curves of the same threefold. The projection of the marked point of either curve gives the pole for evaluating the metric on displacements of the other. The pole now varies with the pair. We obtain the common null direction without dividing by the spinor contraction required to be nonzero in Kim's normalisation (\S\ref{sec:scope}). Where Kim's normalisation is defined, the arithmetic mean of the evaluations gives his metric. Why should this mean satisfy the vacuum equations? The answer depends on how the two marked points vary from ray to ray.
 
@@ -121,6 +130,7 @@ We work holomorphically until the choice of real section. Products in a line ele
 
 Let $B=\PP^1$ be the projective line. Write $\OO(j)$ for the line bundle of degree $j$ on $B$. For $j\ge0$ its holomorphic sections are homogeneous polynomials of degree $j$. The holomorphic tangent bundle $TB$ is $\OO(2)$. Denote the three-dimensional space of its holomorphic vector fields by $V=H^0(B,TB)$.
 
+\enlargethispage{\baselineskip}
 Choose an affine coordinate $\lambda$. For a field $Y\in V$ use Cartesian components $Y^1,Y^2,Y^3$. With $\ii^2=-1$ put $W=Y^1+\ii Y^2$, $\wt=Y^1-\ii Y^2$ and $Z=Y^3$. The two combinations $W,\wt$ are independent over $\C$. Suppressing $\partial_\lambda$, we write the field and its quadratic form as
 \begin{equation}\label{eq:V}
  Y(\lambda)=W\lambda^2-2Z\lambda-\wt,\qquad
@@ -150,6 +160,7 @@ The moment section and the distinguished zero specify the time orbit of a line (
 \end{equation}
 Thus $v$ is a zero of $Q_1+2D$ on the first line. Require $u\ne v$. Set $b_1=u$, $b_2=v$ and, for $i=1,2$, put $2R_i=Q_i'(b_i)$ and $z_i=R_i+a$. We require $R_i z_i\ne0$. The first factor ensures a simple zero of the moment. The second enters the normal bundle calculation. These are the regularity conditions on each line in Proposition~\ref{prop:obstruction}.
 
+\enlargethispage{\baselineskip}
 How can the pair represent a space-time point? The choice of a simple zero is discrete. For fixed $D$, \eqref{eq:pair} leaves the three coefficients of $Q_1$ and two times along the orbits. Identifying pairs which differ by equal and opposite time translations leaves four complex parameters locally.
 
 Why not take the half-sum of the two times? Their origins depend upon the projective frame. Choose a common affine chart with both marks finite. On line $i$ let $C_i$ be the nonzero value of $\beta$ at the mark. The factorisation in Lemma~\ref{lem:normal} normalises the time parameter $t_{0i}$ along $T_0$ and thereby fixes the scale of a column $E_i$ of homogeneous coordinates,
@@ -203,7 +214,7 @@ Let $F_i$ send $(t,x,z_1,z_2)$ to $(t,Y_i,z_i)$, and let $\tau$ exchange the eva
 The second term uses $F_2$ and $P=u$. Subsequent differentiation of the evaluated tensors includes the variation of the partner points.
 \end{definition}
 
-Denote the flat comparison metric by $\eta=-\dd t^2+\dd x\cdot\dd x$ and the time translation by $T=\partial_t$. By Lemma~\ref{lem:affine} each evaluation adds to $\eta$ a multiple of the square of a null one-form normalised to unity on $T$. The spatial parts are $-n(u,v)\cdot\dd Y_1$ and $-n(v,u)\cdot\dd Y_2$. Since $n(v,u)=-n(u,v)$ and $\dd Y_2=-\dd Y_1$, the forms agree. We call this the \emph{alignment} of the two null directions.
+Denote the flat comparison metric by $\eta=-\dd t^2+\dd x\cdot\dd x$ and the time translation by $T=\partial_t$. By Lemma~\ref{lem:affine} each evaluation adds to $\eta$ a multiple of the square of a null one-form normalised to unity on $T$. The spatial parts are $-n(u,v)\cdot\dd Y_1$ and $-n(v,u)\cdot\dd Y_2$. Since $n(v,u)=-n(u,v)$ and $\dd Y_2=-\dd Y_1$, the forms agree. We call this the \emph{alignment} of the two null directions. At a constant pole each evaluation gives a Taub--NUT metric. For separated centres neither aligned form is itself Ricci-flat (\S\ref{sec:symmetry}).
 
 Can we still recover the two chiral contributions separately? The coefficients of $g$ are independent of $t$. The Killing vector $T$ has metric dual $g(T,\cdot)$ and Killing two-form $\F=\dd[g(T,\cdot)]$. The integral of the former round an oriented circuit is its circulation. By Stokes' theorem this is the flux of $\F$ through any compact oriented piecewise smooth real surface in $\U_D$ with that oriented boundary.
 
@@ -228,9 +239,9 @@ Thus $\F_i$ are twice the respective chiral projections of $\F$ and are independ
 Let $V_{\R}$ be the positive real form of \eqref{eq:V} given by real Cartesian components. For a positive real number $M$ and a vector $\boldsymbol A\in V_{\R}$ set $a=2M$, $D=\ii\boldsymbol A$ and take $t,x$ real. On the end at spatial infinity where both square roots have positive real part, $g$ is the outgoing Kerr metric of mass $M$ and angular momentum $\boldsymbol J=M\boldsymbol A$. Its Killing two-form is the real part of $\F_1$ there. For $|\boldsymbol A|\le M$ the metric so obtained continues analytically over the Kerr exterior. At $D=0$ the metric on this end is Schwarzschild.
 \end{theorem}
 
-The metric \eqref{eq:main} determines both Weyl spinors of Kerr. Equation \eqref{eq:mainchiral} decomposes the Killing two-form. Its divergence is minus twice the contraction of the Ricci tensor with $T$.
+The metric \eqref{eq:main} gives both Weyl spinors of Kerr. Equation \eqref{eq:mainchiral} splits the Killing two-form, whose divergence is minus twice the contraction of the Ricci tensor with $T$.
 
-Let $H$ denote the coefficient of $\kappa^2$ in \eqref{eq:main}. The flat dual of $-\kappa$ is the ray tangent $k=(1,n)$ in the coordinates $(t,x)$. The rays are straight with affine parameter $t$ (Lemma~\ref{lem:rays}). Their expansion, the fractional rate of change of transverse area, is the spatial divergence $\Div n$. The normal areas have given us $H$. Differentiating the equations for the two marked zeros gives us the expansion. In the chart of \eqref{eq:raw} we find
+Write $H$ for the coefficient of $\kappa^2$ in \eqref{eq:main}. The flat dual of $-\kappa$ is $k=(1,n)$, tangent to straight rays with affine parameter $t$ (Lemma~\ref{lem:rays}). Their expansion, the fractional rate of change of transverse area, is $\Div n$. The normal areas give $H$. Differentiating the equations for the marks gives the expansion. In the chart of \eqref{eq:raw} we find
 \begin{align}
  \tfrac12(\Theta_1+\Theta_2)-H\kappa&=a\,\dd\log(u-v),\label{eq:intmean}\\
  H&=\tfrac a2\Div n .\label{eq:intexp}
@@ -242,9 +253,9 @@ Since $g(T,\cdot)=-\dd t+H\kappa$, exterior differentiation of \eqref{eq:intmean
 \]
 As the flat dual of $\kappa$ is $-k$, the correction upon raising both indices of $\F_i$ is proportional to the exterior product of $k$ with itself. The volume forms also agree. Thus the two Hodge operators agree on these forms, and $*_g\F=\ii(\F_1-\F_2)/2$ is closed. By the divergence identity for the Killing form this gives the time components of the vacuum equations.
 
-For the remaining components we use the fact that $k$ is null and affinely geodesic for $\eta$. For the holomorphic metric \eqref{eq:main} the Ricci tensor with its first index raised by $g$ is then exactly its linearisation with that index raised by $\eta$ (Appendix~\ref{app:linear}). The rays have no shear, that is, no trace-free symmetric transverse distortion. In \S\ref{sec:vacuum} we show how \eqref{eq:intexp} then makes the term quadratic in the transverse derivatives of $n$ cancel the term from the divergence of $Hn$.
+Since $k$ is null and affinely geodesic for $\eta$, the mixed Ricci tensor of \eqref{eq:main} equals its linearisation with the first index raised by $\eta$ (Appendix~\ref{app:linear}). The rays have no shear, that is, no trace-free symmetric transverse distortion. In \S\ref{sec:vacuum} we show how \eqref{eq:intexp} then makes the term quadratic in the transverse derivatives of $n$ cancel the term from the divergence of $Hn$.
 
-The projection in \eqref{eq:rule} is part of the prescription. Exchange symmetry and agreement on equal inputs determine the arithmetic mean among linear combinations with constant coefficients. If the weights may vary holomorphically, a symmetric alternative preserves the rays, the mass and the angular momentum, yet fails the vacuum equations for every nonzero spin (Proposition~\ref{prop:control}).
+Why take the mean in \eqref{eq:rule}? Exchange symmetry and agreement on equal inputs suffice for constant weights. With holomorphic weights we can preserve both properties, the rays, mass and angular momentum, yet violate the vacuum equations for every nonzero spin (Proposition~\ref{prop:control}). For fixed $\eta$ and $\kappa$, however, vacuum determines the stationary holomorphic coefficient of $\kappa^2$ up to a constant factor, fixed on the real end by the mass (Corollary~\ref{cor:fixedrays}).
 
 \subsection{Circulation and the extension across the horizons}
 How far does the correspondence extend? We now restrict attention to rotating subextremal Kerr. Choose an orientation of the rotation axis and denote the signed component of $\boldsymbol A$ along it by $A$, so that $0<|A|<M$. On the real end $T$ is normalised by $g(T,T)\to-1$ at infinity. Where $T$ is timelike the rate of a stationary clock relative to infinity is $\sqrt{-g(T,T)}$.
@@ -254,6 +265,7 @@ Let $\Phi$ generate positive rotations of period $2\pi$ about this axis, commuti
  g(T+\varpi\Phi,\Phi)=0,\qquad
  \varpi=-\frac{g(T,\Phi)}{g(\Phi,\Phi)} .
 \end{equation}
+\enlargethispage{\baselineskip}
 Let $C$ be the axial orbit oriented by $\Phi$, $\ell$ its length and $\Gamma$ the circulation round it. By \eqref{eq:drag} the orbit is orthogonal to this timelike direction. Axial symmetry gives
 \begin{equation}\label{eq:opening}
  \ell=2\pi\sqrt{g(\Phi,\Phi)},\qquad
@@ -275,7 +287,7 @@ We follow a logarithm of the determinant and retain two transverse parameters wh
 
 In comparing normal sections we retain the derivative of the amount of flow required to bring back each pair. A reciprocal rescaling of two null directions recovers two independent variations with a finite, nonzero pairing. This modified comparison gives a regular interval on both branches and at their intersection (\S\ref{sec:regular}).
 
-Which copies of the domains are to be joined? The local calculation leaves this undecided. We use the ordered pairs with their lifted time, the two transverse parameters at each horizon and the comparisons in the outgoing, incoming and bifurcation charts. With the real sections, axial period $2\pi$, time orientation and unquotiented assembly prescribed in Theorem~\ref{thm:global}, the mean of the normal evaluations gives a real analytic vacuum metric globally isometric to the maximal analytic extension of rotating subextremal Kerr away from the ring singularity. It admits no proper nondegenerate $C^2$ Lorentzian extension. The chiral Killing forms agree on the overlaps. The marked representatives are related by the lifted changes of chart of \S\ref{sec:overlap}, and the separate quadratic forms need not agree. The periodic identifications described in \S\ref{sec:global} give inequivalent maximal space-times with the same original exterior.
+Which copies of the domains are to be joined? The local calculation leaves this undecided. We use the ordered pairs with their lifted time, the two transverse parameters at each horizon and the comparisons in the outgoing, incoming and bifurcation charts. With the real sections, axial period $2\pi$, time orientation and unquotiented assembly prescribed in Theorem~\ref{thm:global}, the mean of the normal evaluations gives a real analytic vacuum metric globally isometric to the maximal analytic extension of rotating subextremal Kerr away from the ring singularity. It admits no proper nondegenerate $C^2$ Lorentzian extension. The chiral Killing forms agree on the overlaps. The marked representatives are related by the lifted changes of chart of \S\ref{sec:overlap}, and the separate quadratic forms need not agree. The periodic identifications described in \S\ref{sec:global} give inequivalent maximal space-times with the same original exterior. For the underlying Carter extensions and their inextendibility see Gunara~\cite{Gunara}.
 
 On the outer bifurcation sphere the time translation satisfies $T=-\Omega\Phi$. There is no stationary timelike orbit there. Nevertheless the circulation and the length of any nontrivial axial circle determine the angular velocity of the horizon,
 \begin{equation}\label{eq:inth}
@@ -283,7 +295,7 @@ On the outer bifurcation sphere the time translation satisfies $T=-\Omega\Phi$. 
 \end{equation}
 Here the circulation is the real part of the flux of $\F_1$ through either cap of the sphere, each cap oriented to induce the chosen sense round the circle. The complex fluxes differ by a purely imaginary period (\S\ref{sec:circulation}).
 
-In Part~\ref{part:local} (\S\S\ref{sec:normal}--\ref{sec:scope}) we prove Theorem~\ref{thm:main} and relate our reconstruction of Kerr to Kim's superposition. In Part~\ref{part:global} (\S\S\ref{sec:outdomain}--\ref{sec:global}) we continue the reconstruction through both horizons and obtain inequivalent maximal extensions of the same exterior. Appendix~\ref{app:linear} justifies the exact linearisation of the mixed Ricci tensor in \S\ref{sec:vacuum}. Appendix~\ref{app:notation} collects the notation. Figure~\hyperlink{proofdiagram}{\ref*{fig:proofs}} traces the proofs of Theorems~\ref{thm:main} and~\ref{thm:global}.
+In Part~\ref{part:local} (\S\S\ref{sec:normal}--\ref{sec:scope}) we recover Kim's superposition and prove a converse for the prescribed rays. In Part~\ref{part:global} (\S\S\ref{sec:outdomain}--\ref{sec:global}) we continue the reconstruction through both horizons and obtain inequivalent maximal extensions of the same exterior. Appendix~\ref{app:linear} proves exact linearity of the mixed Ricci tensor and Appendix~\ref{app:notation} collects the notation. Figure~\hyperlink{proofdiagram}{\ref*{fig:proofs}} traces the proofs of Theorems~\ref{thm:main} and~\ref{thm:global}.
 
 \begin{figure}[!ht]
 \centering
@@ -308,42 +320,47 @@ In Part~\ref{part:local} (\S\S\ref{sec:normal}--\ref{sec:scope}) we prove Theore
  {Normal evaluation\\[1pt]\wherein{Lemmas~\ref{lem:normal}--\ref{lem:affine}}};
 \node[proofstep] (pair) at (53,15)
  {Two marked curves\\[1pt]\wherein{Lemmas~\ref{lem:pair}--\ref{lem:clock}}};
-\node[full,given,minimum height=17mm] (mean) at (34.5,35)
+\node[full,given,minimum height=17mm] (mean) at (34.5,33.5)
  {Common time and aligned evaluations\\[1pt]$g=\tfrac12(\mathcal B+\tau^*\mathcal B)=\eta+H\kappa^2$\\[1pt]
- \wherein{Definition~\ref{def:rule}\enspace$\cdot$\enspace Lemma~\ref{lem:alignment}}};
+ \wherein{Definition~\ref{def:rule}\enspace$\cdot$\enspace Lemmas~\ref{lem:timeweights}--\ref{lem:alignment}}};
 \draw[flow] (area.south)--(area.south |- mean.north);
 \draw[flow] (pair.south)--(pair.south |- mean.north);
-\node[proofstep] (pot) at (16,55)
+\node[proofstep] (pot) at (16,52)
  {Time potentials\\[1pt]\wherein{Lemma~\ref{lem:log}}};
-\node[proofstep] (rays) at (53,55)
+\node[proofstep] (rays) at (53,52)
  {Variation of a ray\\[1pt]\wherein{Lemma~\ref{lem:rays}}};
 \draw[flow] (mean.south -| pot.north)--(pot.north);
 \draw[flow] (mean.south -| rays.north)--(rays.north);
-\node[proofstep,minimum height=18mm,fill=tone!5] (chiral) at (16,78)
+\node[proofstep,minimum height=18mm,fill=tone!5] (chiral) at (16,71.5)
  {Chiral splitting\\[1pt]$\dd *_g\F=\dd *_\eta\F=0$\\[1pt]\wherein{Proposition~\ref{prop:chiral}}};
-\node[proofstep,minimum height=18mm,fill=tone!5] (optics) at (53,78)
+\node[proofstep,minimum height=18mm,fill=tone!5] (optics) at (53,71.5)
  {Shear-free rays\\[1pt]$H=\tfrac a2\Div n$\\[1pt]\wherein{Lemma~\ref{lem:optics}}};
 \draw[flow] (pot.south)--(chiral.north);
 \draw[flow] (rays.south)--(optics.north);
 \draw[flow] ([xshift=3mm]rays.south west)--([xshift=-3mm]chiral.north east);
-\node[proofstep,minimum height=16mm] (time) at (16,102)
+\node[proofstep,minimum height=16mm] (time) at (16,92.5)
  {Time equations\\[1pt]$R_{\nu 0}=0$\\[1pt]\wherein{Killing identity, \S\ref{sec:vacuum}}};
-\node[proofstep,minimum height=16mm] (space) at (53,102)
+\node[proofstep,minimum height=16mm] (space) at (53,92.5)
  {Spatial equations\\[1pt]$R_{ij}=0$\\[1pt]\wherein{Lemma~\ref{lem:remaining}, App.~\ref{app:linear}}};
 \draw[flow] (chiral.south)--(time.north);
 \draw[flow] (optics.south)--(space.north);
 \draw[flow] ([xshift=-3mm]chiral.south east)--([xshift=3mm]space.north west);
-\node[proofstep,minimum height=16mm,fill=tone!6] (vac) at (16,126)
+\node[proofstep,minimum height=16mm,fill=tone!6] (vac) at (16,112.5)
  {Holomorphic metric\\[1pt]$\Ric(g)=0$\\[1pt]\wherein{Proposition~\ref{prop:vacuum}}};
-\node[proofstep,minimum height=16mm,given] (real) at (53,126)
+\node[proofstep,minimum height=16mm,given] (real) at (53,112.5)
  {Real section\\[1pt]$D=\ii\boldsymbol A$\\[1pt]\wherein{Lemma~\ref{lem:real}\enspace$\cdot$\enspace\S\ref{sec:real}}};
 \draw[flow] (time.south)--(vac.north);
 \draw[flow] ([xshift=3mm]space.south west)--([xshift=-3mm]vac.north east);
 \hypersetup{linkcolor=white}
-\node[endresult] (local) at (34.5,149)
+\node[endresult] (local) at (34.5,132)
  {\hyperref[thm:main]{\textsc{Theorem~\ref*{thm:main}}}\\[2pt]\textbf{Local reconstruction of Kerr}};
 \draw[flow] (vac.south)--(vac.south |- local.north);
 \draw[flow] (real.south)--(real.south |- local.north);
+\hypersetup{linkcolor=tone}
+\node[result,minimum height=14mm] (converse) at (34.5,150)
+ {Converse for the prescribed rays\\[1pt]
+ \wherein{Lemma~\ref{lem:curvaturetest}\enspace$\cdot$\enspace Corollary~\ref{cor:fixedrays}}};
+\draw[flow] (local.south)--(converse.north);
 \end{scope}
 % The extra horizon data and the choice of identifications have distinct roles.
 \begin{scope}[xshift=78mm]
@@ -392,9 +409,9 @@ In Part~\ref{part:local} (\S\S\ref{sec:normal}--\ref{sec:scope}) we prove Theore
 \draw[flow] (max.south)--(max.south |- global.north);
 \end{scope}
 \draw[linkblue,line width=.7pt,rounded corners=1.5mm,->]
- (local.east)--(73.5,149)--(73.5,34)--(out.west);
+ (local.east)--(73.5,132)--(73.5,34)--(out.west);
 \end{tikzpicture}
-\caption{Arrows show the main dependencies. Dashed boxes mark choices in the construction. The spatial equations use Lemma~\ref{lem:linear} on exact linearity. For maximality we combine the curvature formula \eqref{eq:ring} with Lemma~\ref{lem:continuation} on the continuation of timelike geodesics.}
+\caption{Arrows show the main dependencies. Dashed boxes mark choices. The converse in Corollary~\ref{cor:fixedrays} uses Proposition~\ref{prop:vacuum} and Lemmas~\ref{lem:optics}, \ref{lem:curvaturetest} and~\ref{lem:linear}. Neither reconstruction requires the converse.}
 \label{fig:proofs}
 \end{figure}
 \clearpage
@@ -512,7 +529,7 @@ The radial term is locally exact, so the curvature is $2\ii a\,\dd\rho=*_3\dd V_
 \subsection{Normal evaluation at a fixed pole}
 The coefficient of $\dd b\,\dd w$ is $2R$ in $\dd Q^2$ and $2z$ in \eqref{eq:seed}. This suggests increasing the derivative at the mark by $2a$ whilst retaining the quadratic coefficient in this frame. The correction is linear, so its second zero as a section of $\OO(2)$ is the pole of the affine coordinate. The common mark moves with the line. The pole stays fixed.
 
-We shall obtain a flat metric plus a multiple of the square of a null one-form. For this Kerr--Schild form of Taub--NUT and its incidence relations see \cite{KimTN,AASS,Incidence}.
+We shall obtain a flat metric plus a multiple of the square of a null one-form. Kim~\cite{KimTN} gives this single Kerr--Schild form of Taub--NUT. For its twistor description see Adamo et al.~\cite[\S2.1]{AASS} and for the explicit incidence relation see Kim~\cite[\S5.3, (5.19)]{Incidence}. For anti-self-dual Taub--NUT, Adamo et al.~\cite[\S2.2]{AASS} use the quadric construction of Adamo, Araneda and Seet~\cite[\S\S3.4 and 4.2]{AAS} with the chiralities interchanged.
 
 \begin{lemma}[Evaluation at a fixed pole]\label{lem:affine}
 On $Rz\ne0$ fix $P\ne b$ and form $Y=Q+a n(b,P)$ with $Y'(b)=2z$ selecting the sheet of $Y^2=z^2$. In an affine coordinate with pole $P$ set $t_0=-t$, where $t$ is the comparison time. Use the inverse comparison of Definition~\ref{def:comparison} at fixed $P$ to pull \eqref{eq:seed} back to $(t,Y,z)$. Write $\SsP_P$ for this tensor. With the null one-form $L_P$ normalised to unity on $\partial_t$,
@@ -663,6 +680,7 @@ For the mean of the two intervals to have the same Kerr--Schild form, we seek po
 
 \subsection{The translated quadric at a fixed pole}\label{sec:obstruction}
 
+\enlargethispage{\baselineskip}
 At the mark, $Q$ and $Y$ vanish together. Thus the surface $\alpha=0$ in the curved twistor space singles out one zero of the flat comparison section. Can we recognise a second point in this way if we displace the centre of the quadric?
 
 Fix the pole at infinity. With $W,\wt,Z$ the components of $Y$ in \eqref{eq:cart}, take as flat incidence coordinates the two linear polynomials $m_1,m_2$ given by
@@ -681,7 +699,7 @@ Consider pairs consisting of a marked line and a point $\lambda$ of its paramete
 A holomorphic choice of simple zero of \eqref{eq:translated} on an open set of curves defines a branch. It \emph{descends through curved evaluation} if its graph is locally the inverse image by $\mathrm{ev}$ of a hypersurface in $\Z_a$.
 \end{definition}
 
-In the local complex Schwarzschild construction of Adamo, Araneda, Seet and Sharma \cite[(3.5)--(3.9)]{AASS} the coincident root gives such a branch. Kim \cite[(A.37)--(A.45)]{Incidence} identifies the coincidence and explains why the translation in his (A.52) spoils it. We ask whether \emph{any} simple branch survives.
+In the local complex Schwarzschild construction of Adamo, Araneda, Seet and Sharma \cite[(3.5)--(3.9)]{AASS} the coincident root gives such a branch. Kim \cite[(A.34)--(A.45), (A.52)]{Incidence} computes the Lax derivative of the flat quadric along the fibres of curved evaluation and observes that a relative translation in general destroys the coincidence. The translation adds a quadratic in the parameter alone, so the same derivative tests every translated root. We give the resulting criterion for a simple branch to descend through curved evaluation, including the behaviour at the comparison pole.
 
 \begin{proposition}[Obstruction at a fixed pole]\label{prop:obstruction}
 In the fixed comparison of Lemma~\ref{lem:affine}, with $a\ne0$ and $Rz\ne0$, a simple branch of \eqref{eq:translated} over a nonempty open set of curves descends through curved evaluation if and only if $E=0$ and the branch is $\lambda=b$.
@@ -710,7 +728,8 @@ The obstruction concerns the recognition of a root from a single point of the cu
 
 \subsection{The paired moments and the spatial correspondence}
 
-What if we translate the moment itself? Since $Q$ and the pullback of $2D$ are sections of $\pi^*\OO(2)$, the equation $Q+2D=0$ defines a surface in $\Z_a$.
+\enlargethispage{\baselineskip}
+Kim \cite[\S7.2, (7.5)--(7.10)]{Incidence} also considers a translated holomorphic quadric on the deformed twistor lines. He obtains massless fields on self-dual Taub--NUT and discusses the infinitesimal addition of a field of the opposite chirality. We use a zero of the translated moment to specify the time orbit of a second line. Since $Q$ and the pullback of $2D$ are sections of $\pi^*\OO(2)$, the equation $Q+2D=0$ defines a surface in $\Z_a$.
 
 Let the first line have moment $Q_1$ and mark $u$. Put $Q_2=-Q_1-2D$ as in \eqref{eq:pair} and choose a simple zero $v\ne u$ of $Q_2$, retaining $R_i z_i\ne0$. At $v$ the first line meets the surface transversely since the derivative of $-Q_2$ there is $-2R_2$. By Lemma~\ref{lem:normal}, $Q_2$ and $v$ specify the time orbit of a second line. The two points over $v$ are distinct (Figure~\ref{fig:paired}). On the second line $\alpha$ vanishes there, whilst on the first its only zero is at $u$.
 
@@ -1370,7 +1389,7 @@ How do two marked curves in a single twistor space supply the fields in Kim's su
 
 Kim \cite[(14)--(16) and Supplement, Lemma~3.2 and Theorem~3.3]{Kim} obtains the direction of a Kerr ray by taking one spinor from each of two Taub--NUT fields of opposite chirality. With all ray vectors normalised to have time component one, the mass $M=a/2$ times the sum of the two divergences before alignment gives the coefficient of the null square.
 
-At coincident centres curved incidence selects one principal spinor of the flat quadric \cite[(A.44)--(A.45)]{Incidence}. Kim \cite[(A.52)]{Incidence} considers translating the quadric whilst keeping curved incidence fixed. For the fixed translation $E$ of \eqref{eq:translated}, the marked zero $b$ of $Y$ remains a zero of $Y+E$ precisely when $E(b)=0$. On an open family this forces $E=0$ since $b$ ranges over an open set. With the comparison pole fixed, Proposition~\ref{prop:obstruction} excludes any other simple branch descending through curved evaluation.
+At coincident centres curved incidence selects one principal spinor of the flat quadric \cite[(A.44)--(A.45)]{Incidence}. Kim \cite[(A.52)]{Incidence} considers translating the flat quadric evaluated by undeformed incidence whilst keeping curved incidence fixed. For the fixed translation $E$ of \eqref{eq:translated}, the marked zero $b$ of $Y$ remains a zero of $Y+E$ precisely when $E(b)=0$. On an open family this forces $E=0$ since $b$ ranges over an open set. With the comparison pole fixed, Proposition~\ref{prop:obstruction} excludes any other simple branch descending through curved evaluation.
 
 Where, then, is the second spinor to come from? Take $E=2D$. On $\U_D$ the marks project to $u,v$. By \eqref{eq:pair}, $Q_1+2D=-Q_2$ has a simple zero at $v$. Take $v$ as pole of the first evaluation. Since $n(u,v)$ vanishes at $v$, so does $Y_1+2D=Q_1+2D+a n(u,v)$. This pole varies with the pair. The centres are $D,-D$ by \eqref{eq:Y12}. The spatial reflection in the second map gives the opposite chiralities in \eqref{eq:fields}.
 
@@ -1444,12 +1463,15 @@ This is the complex potential of Elor, Farnsworth, Graesser and Herczeg \cite[(4
 
 In \S\ref{sec:alignment} the time evaluations $\chi_1,\chi_2$ acquired opposite differentials under a change of representatives. Their coefficients had to be equal for the combination to descend. The aligned tensors $\mathcal B$ and $\tau^*\mathcal B$ are already defined on the quotient.
 
+Kim points out after (18) of~\cite{Kim} that his superposition leaves no freedom in the relative coefficients. Here we ask what freedom remains if we prescribe only the two aligned intervals and the rule for interchanging them.
+
 Suppose we combine two tensors at a point, keeping $T$ fixed. For a linear combination of arbitrary tensors with constant scalar weights, symmetry under interchange of the arguments makes the weights equal. Requiring the rule to return the common value of equal inputs makes their sum one.
 
 What if the weights still sum to one but depend holomorphically on the values of the tensors on $(T,T)$? Since $\tau$ preserves $T$ and interchanges the aligned tensors, the combination is invariant under $\tau$ whenever the weights are interchanged with the tensors.
 
 To test such a prescription we shall need a curvature calculation in which we are no longer entitled to assume the Maxwell equations.
 
+\newpage
 \begin{lemma}[Curvature for an arbitrary stationary coefficient]\label{lem:curvaturetest}
 On $\U_D$ keep the rays of Lemma~\ref{lem:optics}. Let $f$ be stationary and holomorphic, $g_f=\eta+f\kappa^2$ and $\mathcal N=\Sigma f$. Let $e$ be a spatial unit vector perpendicular to $n$. With $R[g_f]$ denoting the scalar curvature and $\partial_r$ taken at fixed $n$, we have
 \begin{equation}\label{eq:controls}
@@ -1476,8 +1498,24 @@ Contract with $e$ after differentiating. Since $e\cdot n=0$, only derivatives of
 This proves \eqref{eq:controls} even when $f$ depends on the direction of the ray.
 \end{proof}
 
-For example, choose the squared charge $b_{\rm e}=-D\cdot D$, equal to $A^2$ on the real section. Then $\mathcal N=ar-b_{\rm e}$ gives the Kerr--Newman correction $-b_{\rm e}\vartheta_1\vartheta_2$ in Kim's superposition \cite[Supplement, Theorem~4.2]{Kim}. The scalar curvature vanishes but $\Ric(g_f)(e,e)=b_{\rm e}/\Sigma^2$. For nonzero spin the correction persists on the equator, where the inputs agree. It therefore fails to return their common value.
+\begin{remark}
+Are the two quadratic forms in~\eqref{eq:alignedmetrics} themselves vacuum metrics? At a fixed pole each evaluation gives a Taub--NUT metric. When we substitute the mark of the other curve for the pole, we retain the coefficients~$H_i=a/z_i$ but give both forms the same null direction. Since~$\Sigma H_{1,2}=a(r\pm\delta)$, we obtain from~\eqref{eq:controls}
+\begin{equation}\label{eq:alignedricci}
+ R[\mathcal B_i]=0,\qquad
+ \Ric(\mathcal B_{1,2})(e,e)=\mp\frac{a\delta}{\Sigma^2}\,.
+\end{equation}
+What happens where~$\delta=0$? Both forms agree there with~$g$, yet their derivatives need not agree. Put~$h_i=H_i-H=\pm a\delta/\Sigma$. Since~$B[h_i]=0$, the expression for~$R^{\rm L}_{0j}$ preceding~\eqref{eq:Max} and the transverse contraction of~\eqref{eq:exactR} give, at such a point,
+\begin{equation*}
+ \Ric(\mathcal B_i)(e,T)=\tfrac12 e\cdot\Delta(h_i n)
+ = e\cdot\big((\nabla h_i\cdot\nabla)n\big)
+ =\pm\frac{a}{r^4}\, e\cdot D\,.
+\end{equation*}
+Here~$\nabla\delta=D/r$ by~\eqref{eq:jet} and~$\Sigma=r^2\ne0$. For~$D\ne0$ we can choose~$e$ with~$e\cdot D\ne0$, since the plane normal to~$n$ is nondegenerate and contains~$D$. Thus for separated centres neither aligned form has vanishing Ricci tensor at any point. The two chiral forms~$\F_i$ in~\eqref{eq:mainchiral} are obtained by differentiating the time potentials \emph{before} alignment.
+\end{remark}
 
+Choose next the squared charge $b_{\rm e}=-D\cdot D$, equal to $A^2$ on the real section. Then $\mathcal N=ar-b_{\rm e}$ gives the Kerr--Newman correction $-b_{\rm e}\vartheta_1\vartheta_2$ in Kim's superposition \cite[Supplement, Theorem~4.2]{Kim}. The scalar curvature vanishes but $\Ric(g_f)(e,e)=b_{\rm e}/\Sigma^2$. For nonzero spin the correction persists on the equator, where the inputs agree. It therefore fails to return their common value.
+
+\newpage
 Can we preserve agreement on equal inputs as well as the charges of Kerr, yet violate the vacuum equations?
 
 \begin{proposition}[A symmetric prescription which fails the vacuum equations]\label{prop:control}
@@ -1511,10 +1549,49 @@ Which part of the reconstruction have we lost? The two given curvatures are unch
 \]
 For nonzero spin this differential does not vanish identically. At a fixed position where $T$ is timelike for both metrics, the squared rate of stationary proper time relative to infinity changes by $H-f=4a^2A^2p^2/\Sigma^2$.
 
-The two curves supply the spinors and divergences in Kim's superposition. The projection in \eqref{eq:rule} gives his coefficient of the null square. Exchange symmetry and agreement on equal inputs leave this coefficient undetermined even if we retain the rays, the charges at infinity and the Schwarzschild limit. Proposition~\ref{prop:control} establishes the need for a further condition. It neither singles out our prescription as the only possible one nor gives a second vacuum solution.
+\newpage
+Could another choice of weights give a different vacuum metric of the same mass?
+
+\begin{samepage}
+Keep the rays of Lemma~\ref{lem:optics} and allow~$f$ to be any stationary holomorphic function. The vacuum profile below is a specialisation of the Kerr--Schild equations integrated by Debney, Kerr and Schild~\cite[\S5]{DKS}. See also Bini, Geralico and Kerr~\cite[(54)--(58), (71)--(73)]{BGK} and, for the complex equations, Easson et al.~\cite[(3.10), (3.12)--(3.14)]{EHMP}. With axial symmetry, Ayón-Beato, Hassaïne and Higuita-Borja obtain the Kerr profile from circularity and the vacuum equations~\cite[\S III, (28), (31)]{AHH}. Our direct proof assumes no axial symmetry of~$f$ and involves no division by the expansion.\par
+\end{samepage}
+
+\begin{corollary}[The vacuum metric for the prescribed rays]\label{cor:fixedrays}
+On a connected open subset of~$\U_D$ fix~$\eta$ and~$\kappa$ as in Theorem~\ref{thm:main}. For a stationary holomorphic function~$f$ the metric~$g_f=\eta+f\kappa^2$ is Ricci-flat if and only if
+\begin{equation}\label{eq:fixedrays}
+ f=C\,\frac r\Sigma\qquad\text{for some constant } C\in\C\,.
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Suppose~$\Ric(g_f)=0$. With~$\mathcal N=\Sigma f$, Lemma~\ref{lem:curvaturetest} gives~$\partial_r^2\mathcal N=0$ and~$\mathcal N=r\partial_r\mathcal N$. Thus~$m=\partial_r\mathcal N$ is constant along each ray and~$f=mb$, where~$b=r/\Sigma$. We have made no division by~$r$.
+
+Can~$m$ vary from ray to ray? The time components of the vacuum equations give~\eqref{eq:Max} for~$mb$. They hold also for~$b$ by Proposition~\ref{prop:vacuum} since~$H=ab$ and~$a\ne0$. As~$B[mb]=m/\Sigma$, subtraction gives
+\begin{equation*}
+ \frac1\Sigma\nabla m
+ =\Delta(mb n)-m\Delta(bn)
+ =2b(\nabla m\cdot\nabla)n\,.
+\end{equation*}
+The terms along~$n$ cancel since~$\Delta(mb)=\Delta b=0$.
+
+On the plane normal to~$n$ put~$L(v)=(v\cdot\nabla)n$. By~\eqref{eq:jet}, $L(v)=bv+\omega n\times v$. Its trace is~$2b$ and its determinant is~$b^2+\omega^2=1/\Sigma$. Since~$\nabla m$ lies in this plane, the characteristic equation of~$L$ gives
+\begin{equation*}
+ 0=(2bL-\Sigma^{-1}I)\nabla m=L^2\nabla m\,.
+\end{equation*}
+Since~$L$ is invertible, $\nabla m=0$ and stationarity makes~$m$ constant. Conversely, by~\eqref{eq:exactR} the mixed Ricci tensor is linear in~$f$ and vanishes for~$ab$, hence for~$Cb$.
+\end{proof}
+
+The proof also applies to the enlarged marking of~\S\ref{sec:outdomain} wherever~$\Sigma\ne0$. On the real section its only regularity requirement on~$f$ is that it be twice continuously differentiable. Near~$r=0$ we may evaluate~$m=\mathcal N/r$ at a neighbouring fixed nonzero radius on each ray. Thus~$m$ retains the regularity of~$f$.
+
+On the real end of Theorem~\ref{thm:main}, with~$C$ real, the ADM energy is~$C/2$ by~\S\ref{sec:charges}. Prescribing the mass~$M$ in this frame therefore gives~$C=a$. We can also fix the constant locally. If the domain contains a point where the two inputs agree, then~$\delta=0$ and~$r\ne0$ there. Returning their common value requires~$C/r=a/r$ at that one point.
+
+For weights~$w,1-w$, the corollary gives~$2a\delta(w-\tfrac12)=(C-a)r$. Away from~$\delta=0$ we can solve for~$w$ for any~$C$. Once~$C=a$, both weights must be~$1/2$ wherever the inputs differ. For~$D\ne0$ the equation~$n\cdot D=0$ cannot hold on an open set of directions. Continuity then fixes the weights everywhere. For~$D=0$ the inputs agree throughout and the metric cannot distinguish the weights.
+
+The order of the argument matters. We obtained the mean from the prescribed projection~\eqref{eq:rule} and proved the vacuum equations in~\S\ref{sec:vacuum}. Proposition~\ref{prop:control} shows why exchange symmetry alone would have left a choice. The converse tells us how much freedom remains in the metric once the rays, the vacuum equations and the mass are fixed. It leaves open how else one might obtain the same metric from twistor data.
 
 On the equator the two aligned tensors agree. How far inwards does their description by regular marked curves extend?
 
+\clearpage
 \part{The global reconstruction of Kerr}\label{part:global}
 \section{The domain of the outgoing reconstruction}\label{sec:outdomain}
 
@@ -2055,14 +2132,14 @@ In \S\ref{sec:regular} we chose $U=0$ as origin on each orbit of the horizon flo
 
 \subsection{A change of section of the horizon flow}
 
-Keep the hypotheses and notation of Theorem~\ref{thm:localB}, with $0<r<a$ near $r_h=r_+$ and $r\ne r_o$. Label each orbit by $r$ and the rotating direction $\widehat n$. In chart $\mu$ a section chooses one pair $\widehat m_\mu$ on each orbit. If $U_\mu$ is the flow time from this origin to $m$, write $m=F_{U_\mu}\widehat m_\mu$, $|X_\mu|=\e^{-\gamma U_\mu}$ and $X_\mu Y_\mu=r-r_h$. Keep the two signs of $X_\mu$ on separate copies.
+Keep the hypotheses and notation of Theorem~\ref{thm:localB}, with $0<r<a$ near $r_h=r_+$ and $r\ne r_o$. Label each orbit of the flow on outgoing pairs by $r$ and the rotating direction $\widehat n$. A section chooses an origin $\widehat m_\mu$ on each orbit. Let $s_\mu$ be the flow time from the section $U=0$ to this origin, so that $\widehat m_\mu=F_{s_\mu}\widehat m$. Wherever we compare sections across the horizon, we take each $s_\mu$ to be a single-valued real analytic function of $(r,\widehat n)$ on a neighbourhood including $r=r_h$, using regular coordinates on the sphere. The label $\widehat n$ is common to the sections.
 
-Let the origin in chart $\nu$ be a time $f=f_{\mu\nu}(r,\widehat n)$ from that in $\mu$. Take $f$ real analytic and single-valued on the overlap in the lifted time. Keeping the sign of $X$ and putting $\zeta=\e^{\gamma f}$ gives
+If $U_\mu$ is the flow time from this origin to $m$, write $m=F_{U_\mu}\widehat m_\mu$, $|X_\mu|=\e^{-\gamma U_\mu}$ and $X_\mu Y_\mu=r-r_h$. Keep the two signs of $X_\mu$ on separate copies. The change of origin from $\mu$ to $\nu$ is the lifted time $f=f_{\mu\nu}=s_\nu-s_\mu$. Keeping the sign of $X$ and putting $\zeta=\e^{\gamma f}$ gives
 \begin{equation}\label{eq:sections}
  \widehat m_\nu=F_f\widehat m_\mu,\qquad U_\nu=U_\mu-f,\qquad
  X_\nu=\zeta X_\mu,\qquad Y_\nu=\zeta^{-1}Y_\mu .
 \end{equation}
-The transverse change extends across $X_\mu=0$ with inverse given by $-f$. Here the return to a chosen pair continues across $X_\mu=0$, although the space-time generator vanishes at the sphere and $U_\mu$ has no finite value there. Times add on triple overlaps. Thus $X,Y$ transform as components in dual line bundles, both trivialised near the real sphere by the section $U=0$.
+Since $r=r_h+X_\mu Y_\mu$, the factor $\zeta$ is analytic and nowhere zero across both branches and at their intersection. The inverse uses $-f$. Analyticity only on the strips $r\ne r_h$ would not suffice. The logarithms arising from \eqref{eq:primitives} enter a different change of chart. Here the return to a chosen pair continues across $X_\mu=0$, although the space-time generator vanishes at the sphere and $U_\mu$ has no finite value there. Times add on triple overlaps. Thus $X,Y$ transform as components in dual line bundles, both trivialised near the real sphere by the section $U=0$.
 
 The differentials satisfy
 \[
@@ -2170,7 +2247,7 @@ Where $XY\ne0$ we can go by way of the outgoing pair. Addition of the lifted tim
 Both paths multiply the determinant by $\e^{-V/a}$. The right side remains regular at $X=0$, $Y\ne0$.
 
 \begin{proposition}[Comparison on overlapping charts]\label{prop:transitions}
-With compatible lifts, changing the origin by $f$ transports the comparison by the rotation and reciprocal rescaling in \eqref{eq:Jtransition}. For the section $U=0$, on the overlap $Y\ne0$ of the bifurcation and incoming charts,
+With compatible lifts and the real analytic sections specified before \eqref{eq:sections}, changing the origin by $f$ transports the comparison by the rotation and reciprocal rescaling in \eqref{eq:Jtransition}. For the section $U=0$, on the overlap $Y\ne0$ of the bifurcation and incoming charts,
 \begin{equation}\label{eq:triple}
  \mathcal J_{\rm in}=D_{\Omega_h V+2j_h}B_{d_hY}\mathcal J,\qquad
  \mathcal J_{\rm in}^*\kappa=d_hY K .
@@ -2404,6 +2481,8 @@ Index the bifurcation spheres by $j\in\mathbb Z$, outer for even $j$ and inner f
 
 Each block has $U\in\R$ and the full sphere of directions, subject to deletion of the ring $\Sigma=0$. In each inner block keep both radial sheets of \S\ref{sec:outdomain}. In particular the open discs $r=0$, $p>0$ and $r=0$, $p<0$ project onto the same spatial disc and are distinct \cite{MacCallum}.
 
+The assignment of blocks agrees with Gunara's line construction \cite[(A.1)--(A.3), Proposition~A.1]{Gunara} with the index reversed. His crossing $C_{-j}$ corresponds to our sphere $j$ and his block $W_{-j-1}$ to $\mathcal M_j$. We shall describe the continuation of the normal comparisons on this space-time.
+
 Choose $0<\epsilon<\min\{r_-/2,(r_+-r_-)/3\}$. This keeps $0<r<a$ near either root and separates the two end strips $0<|r-r_h|<\epsilon$ of every $\mathcal M_j$. At sphere $j$ of type $h=h(j)$ write $X_j,Y_j$ for the transverse coordinates and $\varphi_j$ for the rotating azimuth. Take the neighbourhood
 \begin{equation}\label{eq:collar}
  \mathcal H_j=\{(X_j,Y_j): |X_jY_j|<\epsilon\}\times S^2 .
@@ -2553,10 +2632,11 @@ With the incidences of Figure~\ref{fig:sectors} the block and horizon maps agree
 
 \subsection{Maximality away from the ring}\label{sec:maximality}
 
-By maximality we mean the absence of an isometric embedding as a proper open subset of a connected space-time of the same dimension with a nondegenerate $C^2$ Lorentzian metric. In particular this excludes a further analytic extension. Gunara \cite[Theorem~1.1]{Gunara} gives a stronger inextendibility result for continuous metrics. We give a direct argument at $C^2$ which also shows where a timelike geodesic reaches each of our horizon charts.
+By maximality we mean the absence of an isometric embedding as a proper open subset of a connected space-time of the same dimension with a nondegenerate $C^2$ Lorentzian metric. In particular this excludes a further analytic extension. Gunara proves $C^0$-inextendibility for this space-time and its cyclic identifications~\cite[Theorem~1.1 and Corollary~A.3]{Gunara}. His Corollary~10.18 gives a separate curvature proof at $C^{1,1}_{\mathrm{loc}}$. We include the $C^2$ argument to exhibit the continuation of geodesics in the comparison charts.
 
-An extension would allow a timelike geodesic to leave the space-time in finite proper time with bounded curvature invariants. We first establish the continuation result needed to exclude this possibility.
+An extension would allow a timelike geodesic to leave the space-time in finite proper time with bounded curvature invariants. The following lemma specialises~\cite[Lemma~7.8 and Proposition~7.9]{Gunara} to our unquotiented extension.
 
+\newpage
 \begin{lemma}[Continuation of timelike geodesics]\label{lem:continuation}
 Let a timelike geodesic in the unquotiented space-time approach a finite endpoint of its proper time interval. If $\Sigma$ is bounded away from zero on a final segment, the geodesic continues through that endpoint.
 \end{lemma}
@@ -2571,12 +2651,12 @@ Use Carter's separation \cite[\S3]{Carter}. Write $\tau$ for proper time, $\pi$ 
 \end{align}
 The radial and angular parts Poisson commute since they share only the conserved momenta and contain neither cyclic coordinate. On the shell the Hamiltonian vector field of $\Sigma(H_{\rm geo}+\tfrac12)$ is $\Sigma$ times that of $H_{\rm geo}$. Hence $\mathcal C_{\rm geo}$ is constant.
 
-For the restriction $\pi_{S^2}$ of the momentum to the angular sphere we have
+Restrict $\pi$ to the angular directions at fixed $(U,r)$ on a block and at fixed $(X_j,Y_j)$ in a horizon chart. On the overlap, \eqref{eq:glueblock} identifies these directions by a rotation of the round sphere. Denote the restriction by $\pi_{S^2}$. Off the axis and the horizons we have
 \[
  |\pi_{S^2}|_{\rm round}^2=\pi_\theta^2+L_z^2/s
  =\mathcal C_{\rm geo}+2AEL_z-A^2E^2s-A^2p^2\le\mathcal C_{\rm geo}+2|AEL_z| .
 \]
-The round norm is regular at the poles. In the atlas just constructed each change at fixed transverse coordinates rotates the sphere. Thus the second equality defines the same smooth $\mathcal C_{\rm geo}$ in the horizon charts. Its conservation and nonnegativity extend by continuity.
+The round norm is regular at the poles. Expressing $\mathcal C_{\rm geo}$ in terms of this norm gives a smooth function on the whole unit timelike cotangent bundle. Since the projection to space-time is a submersion, the covectors based away from the axis and the horizons form a dense open set. On this set $\mathcal C_{\rm geo}$ is nonnegative and its derivative along the geodesic flow vanishes. Both statements extend by continuity. This also proves conservation along a geodesic lying entirely on the axis.
 
 Use primes for derivatives with respect to a geodesic parameter $\lambda$ with $\dd\tau=\Sigma\,\dd\lambda$. Hamilton's equations for $\Sigma(H_{\rm geo}+\tfrac12)$ give
 \begin{align}
@@ -2591,7 +2671,7 @@ To check the acceleration also at a turning point start with $r'=\Delta_r\pi_r$.
  2r''=(\partial_r\Delta_r)\left(\Delta_r\pi_r^2-\frac{W_r^2}{\Delta_r}\right)
                   +2W_r\partial_r W_r-2r\Delta_r .
 \]
-The bracket equals $-r^2-\mathcal C_{\rm geo}$ by \eqref{eq:carter}. This proves the second radial equation without division by $r'$. Both radial equations extend by continuity through the horizons.
+The bracket equals $-r^2-\mathcal C_{\rm geo}$ by \eqref{eq:carter}. This proves the second radial equation without division by $r'$. On the unit mass shell, $r$, $r'$ and $r''$ are smooth since $r=r_h+X_jY_j$ in a horizon chart and differentiation in $\lambda$ is $\Sigma$ times differentiation along the geodesic flow. The same density argument therefore extends both equations in \eqref{eq:radialgeo} to the axis and the horizons.
 
 Finite proper time and the lower bound on $\Sigma$ give a finite interval of $\lambda$. Since $\mathcal R=O(r^4)$, $|\dd r/\dd\tau|=\sqrt{\mathcal R}/\Sigma$ is bounded at large $|r|$. Thus $r$ stays bounded, as do $r',r''$. The bounded derivatives give limits for $r,r'$ and hence an analytic continuation of $r$ by \eqref{eq:radialgeo}. Crossings cannot accumulate at the endpoint, for then $r$ would be identically $r_h$ and a null hypersurface contains no timelike tangent. A final open segment lies in one block.
 
@@ -2636,9 +2716,10 @@ We can now prove maximality. In a proper $C^2$ extension take a boundary point o
 
 Either way we have a first exit in finite proper time. Both curvature invariants in \eqref{eq:ring} remain bounded there. Since their sum of squares is $144a^4/\Sigma^6$, the final segment has $\Sigma$ bounded away from zero. Lemma~\ref{lem:continuation} continues the geodesic within our space-time. Its image would have the same endpoint in the Hausdorff extension, contradicting first exit.
 
+\newpage
 \subsection{Inequivalent maximal extensions}
 
-Do the exterior and the comparison rules select this extension uniquely? Boyer and Lindquist \cite{BL} already noted that identifications can reduce the number of asymptotic regions. We distinguish a family by counting independent cycles. For the more general graphs and fundamental groups see Gunara \cite[Theorem~A.2 and Corollary~A.5]{Gunara}.
+Do the exterior and the comparison rules select this extension uniquely? Boyer and Lindquist \cite{BL} already noted that identifications can reduce the number of asymptotic regions. The periodic identifications below are Gunara's cyclic realisations with trivial stationary-axial holonomy~\cite[Theorem~A.2 and Corollary~A.3]{Gunara}. The homology ranks follow by abelianising his fundamental groups~\cite[Corollary~A.5, (A.29)]{Gunara}. We give a direct count and check that the same exterior embeds and the comparison rules pass to the quotient.
 
 For an integer $N\ge1$ translate all indices by $2N$ keeping coordinates, primitive constants and superscripts fixed.
 
@@ -2741,7 +2822,7 @@ The common twistor space supplies both evaluations. Comparison through the fixed
 
 Why does the googly problem arise even for a stationary black hole? Kerr has nonzero vacuum curvature. In Lorentzian signature its two Weyl spinors are complex conjugates, so we need both. A Lorentzian real section of the vacuum metric given by Penrose's nonlinear graviton construction \cite{Penrose76} would be locally flat since one Weyl spinor already vanishes.
 
-We represent a point by two marked rational curves in the twistor space of self-dual Taub--NUT. Constraining the ordered pair and dividing out equal and opposite time translations leaves four complex dimensions. Our rule for comparing displacements of the curves gives a new holomorphic metric. We prove Ricci flatness before imposing reality, solving no field equation on twistor space and using none on space-time to select a free function. In this sense we solve the gravitational googly problem for Kerr in the formulation of Adamo, Araneda, Seet and Sharma \cite{AASS} for a given metric.
+We represent a point by two marked rational curves in the twistor space of self-dual Taub--NUT. Constraining the ordered pair and dividing out equal and opposite time translations leaves four complex dimensions. Our rule for comparing displacements of the curves gives a holomorphic metric on the quotient. We prove Ricci flatness before imposing reality, solving no field equation on twistor space and using none on space-time to select a free function. In this sense we solve the gravitational googly problem for Kerr in the formulation of Adamo, Araneda, Seet and Sharma \cite{AASS} for a given metric.
 
 Kim \cite{Kim} obtained Kerr by the nonlinear superposition of two Taub--NUT fields of opposite chirality. How can one threefold supply both when the centres are separated? In the local Schwarzschild construction \cite{AASS,Incidence} the marked parameter also gives a zero of the flat quadric. After a fixed nonzero spatial translation of the quadric at fixed comparison pole, no holomorphic choice of a simple zero on an open family of regular lines can be recognised from the point of the curved twistor space alone (Proposition~\ref{prop:obstruction}).
 
@@ -2757,9 +2838,9 @@ Reflection in the second comparison reverses orientation and interchanges the ch
 \]
 The metric is independent of $t$, so $T=\partial_t$ is Killing. The ray tangent $k=(1,n)$ takes one spinor from each field. The divergences before alignment are $1/z_1,1/z_2$, giving precisely Kim's superposition. The two totally null cotangent planes intersect in the line of $\kappa$, whose flat dual is $-k$. This determines the direction even at a common reference pole where Kim's spinor product cannot be normalised directly (\S\ref{sec:scope}).
 
-Why the mean? Opposite translations varying with the pair add opposite differentials to the time evaluations of \S\ref{sec:alignment}. Only equal weights eliminate them. The squared intervals already descend separately. Exchange symmetry and agreement on equal inputs select their mean among linear combinations of arbitrary tensors with constant scalar coefficients. Keep $T$ fixed and allow holomorphic weights depending on the values of the tensors on $(T,T)$. Proposition~\ref{prop:control} then gives another symmetric rule agreeing on equal inputs. It preserves the rays and, on the real end, the mass, angular momentum and Schwarzschild limit. It fails the vacuum equations for every nonzero spin. We need a further prescription.
+Why the mean? Opposite translations varying with the pair add opposite differentials to the time evaluations of \S\ref{sec:alignment}. Only equal weights eliminate them. The squared intervals already descend separately. For constant weights, exchange symmetry and agreement on equal inputs select their mean. For holomorphic weights, Proposition~\ref{prop:control} gives another symmetric rule agreeing on equal inputs. It preserves the rays and, on the real end, the mass, angular momentum and Schwarzschild limit. It fails the vacuum equations for every nonzero spin.
 
-Why does our prescription work? Before alignment contract each correction to $\eta$ with $T$ to obtain the time potential $\Theta_i$. Neither change on alignment is closed. In Kim's identity take the logarithmic derivative with the two poles fixed and distinct (\S\ref{sec:scope}). Multiplying by $a/2$ and then letting both poles tend to infinity with $u,v$ finite gives
+At a fixed pole each evaluation gives a Taub--NUT metric. For separated centres the two aligned forms have nonzero Ricci tensors even where their values agree (\S\ref{sec:symmetry}). Why then is their mean Ricci-flat? Before alignment contract each correction to $\eta$ with $T$ to obtain the time potential $\Theta_i$. Neither change on alignment is closed. In Kim's identity take the logarithmic derivative with the two poles fixed and distinct (\S\ref{sec:scope}). Multiplying by $a/2$ and then letting both poles tend to infinity with $u,v$ finite gives
 \[
  \tfrac12(\Theta_1+\Theta_2)-H\kappa=a\,\dd\log(u-v).
 \]
@@ -2770,6 +2851,8 @@ The spatial equations require a second observation. The normal areas give $H$, w
  b\Div(Hn)-H\Div(bn)
 \]
 vanishes because $H=ab$ and $a$ is constant. Thus the geometry of the marked curves supplies precisely the relation required by the spatial equations.
+
+We can now ask the converse question. Keep $\eta$ and $\kappa$ fixed. Which stationary holomorphic functions $f$ make $\eta+f\kappa^2$ Ricci-flat? By Corollary~\ref{cor:fixedrays}, $f=Cb$ on each connected open set of $\U_D$, with $C$ constant. No axial symmetry of $f$ is assumed. On the real end the prescribed mass fixes $C=a$. If the weights are continuous and sum to one, each must be $1/2$ for separated centres. At coincident centres the two forms agree and the weights cannot be recovered. Thus the vacuum equations single out the metric for these rays and this mass. They leave open how else one might obtain it from the curves.
 
 Choose a unit axis $\boldsymbol e_3$, $a=2M>0$ and $D=\ii A\boldsymbol e_3$ with $A$ real. Real $t,x$ and $\operatorname{Re}z_i>0$ near infinity give Kerr with mass $M$ and angular momentum $MA$. Write $r=(z_1+z_2)/2$, $p=n\cdot\boldsymbol e_3$. Normalise $T$ at infinity and let $\Phi$ generate positive rotations of period $2\pi$. Reversing $A$ at fixed $x$ on this end preserves $r,p$ and $g(T,T)=H-1$ with $H=2Mr/(r^2+A^2p^2)$, whilst reversing the circulation $2\pi g(T,\Phi)=-2\pi A(1-p^2)H$. On the complex data, exchanging the curves reflects $x$ at fixed $D$ and negates $d_{12}$, taking the pair out of the chosen component $d_{12}>0$.
 
@@ -2794,7 +2877,7 @@ What remains of Penrose's problem? The time translation identifies the projectiv
 \appendix
 \section{The mixed Ricci tensor}\label{app:linear}
 
-Why does the linearised calculation in \S\ref{sec:vacuum} suffice for the exact vacuum equations? In the Kerr--Schild form \cite{DKS} vary the coefficient of the null square whilst holding the flat metric and the affinely geodesic null field fixed. The field may vary from point to point. With its first index raised by the full inverse metric, the Ricci tensor is linear in this coefficient, as shown by G\"urses and G\"ursey \cite[\S II]{GG}. Compare \cite[(2.1)--(2.3)]{EFGH}, where the signature is $+---$ and the perturbation is subtracted. Kim \cite{Kim} uses this linearity to pass from a superposition in linearised gravity to an exact solution.
+Why does the linearised calculation in \S\ref{sec:vacuum} suffice for the exact vacuum equations? In the Kerr--Schild form \cite{DKS} vary the coefficient of the null square whilst holding the flat metric and the affinely geodesic null field fixed. The field may vary from point to point. With its first index raised by the full inverse metric, the Ricci tensor is linear in this coefficient, as shown by G\"urses and G\"ursey \cite[p.~2386, (2.11b)--(2.12)]{GG}. Compare \cite[(2.1)--(2.3)]{EFGH}, where the signature is $+---$ and the perturbation is subtracted. Kim \cite{Kim} uses this linearity to pass from a superposition in linearised gravity to an exact solution.
 
 \begin{lemma}[Exact linearity of the mixed Ricci tensor]\label{lem:linear}
 On a Cartesian chart with flat metric $\eta$ let $f$ be a scalar field and $k$ a vector field, both twice differentiable. Suppose $k$ is null and $k^\mu\partial_\mu k^\nu=0$ throughout the chart. With $k_\mu=\eta_{\mu\nu}k^\nu$ put $h_{\mu\nu}=f k_\mu k_\nu$ and $g=\eta+h$. Denote the first variation of the Ricci tensor at $\eta$ in the direction $h$ by $R^{\rm L}[h]$, as in \eqref{eq:linear}. Then
@@ -2926,6 +3009,9 @@ We use complex bilinear products until the choice of real section. The Lorentzia
 \noterow{T,\ \Phi}{Stationary translation and axial rotation of period $2\pi$.}{\eqref{eq:drag}}
 \noterow{\kappa,\ k}{Common null one-form and ray tangent, with $\eta(k,\cdot)=-\kappa$ and $\kappa(T)=1$.}{\eqref{eq:align}}
 \noterow{H,\ f}{Coefficient of $\kappa^2$ from the normal areas and an arbitrary stationary coefficient.}{\eqref{eq:main}, \S\ref{sec:vacuum}}
+\noterow{\mathcal N,\ m}{$\mathcal N=\Sigma f$ and $m=\partial_r\mathcal N$ at fixed $n$. In vacuum $m$ is constant.}{\eqref{eq:controls}, \eqref{eq:fixedrays}}
+\noterow{L}{Derivative $L(v)=(v\cdot\nabla)n$ on the plane perpendicular to $n$ in the proof of Corollary~\ref{cor:fixedrays}.}{\eqref{eq:jet}}
+\noterow{C}{Constant in the vacuum coefficient $f=Cr/\Sigma$ for the prescribed rays.}{\eqref{eq:fixedrays}}
 \noterow{\mathcal C,\ \mathcal C_{\rm geo}}{Trace of the spinor product in Kim's construction, and angular constant of the geodesic motion.}{\eqref{eq:ratio}, \eqref{eq:carter}}
 \noterow{\Theta_i,\ \F_i}{Time potentials at a constant reference pole and their exterior derivatives.}{\eqref{eq:raw}}
 \noterow{\F,\ \Gamma}{Killing form $\dd[g(T,\cdot)]$ and circulation of $g(T,\cdot)$ round an oriented orbit.}{\eqref{eq:mainchiral}, \eqref{eq:obs}}
@@ -2955,6 +3041,7 @@ We use complex bilinear products until the choice of real section. The Lorentzia
 \clearpage
 
 \begin{thebibliography}{99}
+\setlength{\baselineskip}{10.5pt}
 \bibitem{Penrose67}
 R.~Penrose, \emph{Twistor algebra}, \paperdoi{10.1063/1.1705200}{J. Math. Phys. \textbf{8} (1967), 345--366}.
 
@@ -2977,7 +3064,7 @@ T.~Adamo, B.~Araneda, S.~Seet and A.~Sharma, \emph{Schwarzschild black holes fro
 
 \bibitem{Ward}
 R.~S. Ward, \emph{Stationary axisymmetric space-times: A new approach},
-Gen. Relativity Gravitation \textbf{15} (1983), 105--109.
+\paperdoi{10.1007/BF00762470}{Gen. Relativity Gravitation \textbf{15} (1983), 105--109}.
 
 \bibitem{FW}
 J.~Fletcher and N.~M.~J. Woodhouse, \emph{Twistor characterization of stationary axisymmetric solutions of Einstein's equations}, in \emph{Twistors in Mathematics and Physics} (T.~N. Bailey and R.~J. Baston, eds.), \paperdoi{10.1017/CBO9781107325821.015}{Cambridge University Press, 1990, pp.~260--282}.
@@ -2998,10 +3085,10 @@ Equation and supplement references are to \arx{2412.19611v2}.
 J.-H. Kim, \emph{Incidence relations for self-dual black holes}, \arx{2608.07774v1}.
 
 \bibitem{Sparling}
-G.~A.~J. Sparling, \emph{The non-linear graviton representing the analogue of the Schwarzschild or Kerr black hole}, Twistor Newsletter \textbf{1} (1976), 14--17.
+G.~A.~J. Sparling, \emph{The non-linear graviton representing the analogue of Schwarzschild or Kerr black hole}, Twistor Newsletter \textbf{1} (1976), 14--17.
 
 \bibitem{Hitchin}
-N.~J. Hitchin, \emph{Polygons and gravitons}, Math. Proc. Cambridge Philos. Soc. \textbf{85} (1979), 465--476.
+N.~J. Hitchin, \emph{Polygons and gravitons}, \paperdoi{10.1017/S0305004100055924}{Math. Proc. Cambridge Philos. Soc. \textbf{85} (1979), 465--476}.
 
 \bibitem{ABMS}
 T.~Adamo, G.~Bogna, L.~Mason and A.~Sharma, \emph{Graviton scattering on self-dual black holes}, \paperdoi{10.1088/1361-6382/ae4a7a}{Class. Quantum Grav. \textbf{43} (2026), 055005}, \arx{2507.18605v2}.
@@ -3027,7 +3114,7 @@ R.~P. Kerr, \emph{Gravitational field of a spinning mass as an example of algebr
 
 \bibitem{BL}
 R.~H. Boyer and R.~W. Lindquist, \emph{Maximal analytic extension of the Kerr metric},
-J. Math. Phys. \textbf{8} (1967), 265--281.
+\paperdoi{10.1063/1.1705193}{J. Math. Phys. \textbf{8} (1967), 265--281}.
 
 \bibitem{EFGH}
 G.~Elor, K.~Farnsworth, M.~L. Graesser and G.~Herczeg, \emph{The Newman--Penrose map and the classical double copy},
@@ -3063,9 +3150,19 @@ M.~A.~H. MacCallum, \emph{Two discs and a missing triangle: the maximally extend
 \paperdoi{10.1007/s10714-026-03587-2}{Gen. Relativity Gravitation \textbf{58} (2026), 80}.
 
 \bibitem{Gunara}
-B.~E. Gunara, \emph{The $C^0$-inextendibility of Kerr spacetimes}, \arx{2610.35012}.
+B.~E. Gunara, \emph{The $C^0$-inextendibility of Kerr spacetimes}, \arx{2610.35012v1}.
 \bibitem{GG}
 M.~G\"urses and F.~G\"ursey, \emph{Lorentz covariant treatment of the Kerr--Schild geometry}, \paperdoi{10.1063/1.522480}{J. Math. Phys. \textbf{16} (1975), 2385--2390}.
+
+\bibitem{BGK}
+D.~Bini, A.~Geralico and R.~P. Kerr, \emph{The Kerr--Schild ansatz revised},
+\paperdoi{10.1142/S0219887810004518}{Int. J. Geom. Methods Mod. Phys. \textbf{7} (2010), 693--703}, \arx{1408.4601}.
+
+\bibitem{AAS}
+T.~Adamo, B.~Araneda and S.~Seet, \emph{The dual twistor theory of self-dual black holes},\newline\arx{2601.05037v1}.
+
+\bibitem{AHH}
+E.~Ayón-Beato, M.~Hassaïne and D.~Higuita-Borja, \emph{Role of symmetries in the Kerr--Schild derivation of the Kerr black hole}, \paperdoi{10.1103/PhysRevD.94.064073}{Phys. Rev. D \textbf{94} (2016), 064073}, \arx{1512.06870v3}.
 \end{thebibliography}
 \end{document}
 

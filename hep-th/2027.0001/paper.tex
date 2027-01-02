@@ -68,13 +68,11 @@
 \begin{document}
 
 \begin{abstract}
-\advance\leftskip by -1.5pc \advance\rightskip by -1.5pc
-Joon-Hwi Kim [\paperdoi{10.1103/g6nl-1fbn}{Phys. Rev. Lett. \textbf{136}, 231401 (2026)}] obtained the Kerr metric by the nonlinear superposition of a self-dual and an anti-self-dual Taub--NUT field. How can the twistor space of a single self-dual Taub--NUT instanton supply both fields? For a black hole of mass $M$ and angular momentum $\mathbf J$, the two Taub--NUT fields are centred at $\mathbf x=\pm\ii\mathbf J/M$ in complexified Euclidean three-space. Spatial reflection $\mathbf x\mapsto-\mathbf x$ at fixed time interchanges the centres of the two fields and reverses their chirality. In Penrose's nonlinear graviton construction each point of the complexified instanton corresponds to a rational curve in twistor space. We use these curves to construct a four-dimensional complex space-time. Locally, each point is represented by an ordered pair of curves, with a distinguished point on each. We give a holomorphic prescription for pairing the curves and identify pairs related by equal and opposite time translations.
+\advance\leftskip by -2.5pc \advance\rightskip by -2.5pc
+\setlength{\baselineskip}{10.5pt}
+Joon-Hwi Kim [\paperdoi{10.1103/g6nl-1fbn}{Phys. Rev. Lett. \textbf{136}, 231401 (2026)}] obtained the Kerr metric by the nonlinear superposition of a self-dual and an anti-self-dual Taub--NUT field. Both fields are expressed in Kerr--Schild form on the same complexified Minkowski background. For a black hole of mass $M$ and angular momentum $\mathbf J$, their centres in the spatial coordinates of this background are $\mathbf x=\pm\ii\mathbf J/M$. Spatial reflection $\mathbf x\mapsto-\mathbf x$ at fixed time interchanges the centres and reverses the chirality of the fields. How can the twistor space of a single self-dual Taub--NUT instanton supply both fields and the common flat geometry in which to compare them? In Penrose's nonlinear graviton construction each point of the complexified instanton corresponds to a rational curve in twistor space. We use these curves to construct a four-dimensional complex space-time. Locally, each point is represented by an ordered pair of curves, with a distinguished point on each. We give a holomorphic prescription for pairing the curves and identify pairs related by equal and opposite time translations.
 
-Each curve supplies a quadratic form on the tangent space at the point represented by the pair. Both forms are of Kerr--Schild type, with a common null direction determined by the two distinguished points. We take their arithmetic mean as our metric and thereby recover Kim's nonlinear superposition. We prove that this metric satisfies the vacuum Einstein equations before identifying a Lorentzian real section with Kerr. No field equation need be solved on twistor space. We thus solve the gravitational googly problem for Kerr in the sense of Adamo, Araneda, Seet and Sharma. For a rotating subextremal black hole we continue the reconstruction across the outer and inner horizons. With a further prescription at the bifurcation spheres and a choice of how to join successive Kerr regions, we recover the standard maximal analytic extension. The same local twistor data admit inequivalent maximal extensions of the same exterior.
-
-\smallskip
-{\footnotesize\noindent\emph{Note.} The author's main geometrical insight was to recover Kim's superposition of two \mbox{Taub--NUT} fields of opposite chirality from pairs of marked rational curves in the twistor space of a single \mbox{self-dual} Taub--NUT instanton. OpenAI's ChatGPT (GPT-6, 1~January 2027) assisted in developing and checking the \mbox{arguments}, consulting the literature and drafting this manuscript.\par}
+The two distinguished points determine how to compare the intervals supplied by the two curves. We obtain two quadratic forms of Kerr--Schild type on the same tangent space, with a common flat metric and a common null direction. We take their arithmetic mean as our metric and thereby recover Kim's nonlinear superposition. We prove that this metric satisfies the vacuum Einstein equations before identifying a Lorentzian real section with Kerr. No field equation need be solved on twistor space. We thus solve the gravitational googly problem for Kerr in the sense of Adamo, Araneda, Seet and Sharma. For a rotating subextremal black hole we continue the reconstruction across the outer and inner horizons. With a further prescription at the bifurcation spheres and a choice of how to join successive Kerr regions, we recover the standard maximal analytic extension. The same local twistor data admit inequivalent maximal extensions of the same exterior.
 \end{abstract}
 \AddToHookNext{cmd/@settitle/before}{\global\topskip=13pt\relax}
 \AddToHookNext{cmd/@setauthors/before}{\vspace*{-10pt}}
@@ -112,11 +110,14 @@ For a given metric Adamo, Araneda, Seet and Sharma \cite[\S1]{AASS} proposed thr
 \subsection{Two Taub--NUT fields from one twistor space}
 The Ernst equation for the complex gravitational potential of a stationary axisymmetric vacuum field arises by reduction of the self-dual Yang--Mills equations \cite{Ward,FW}. A different route to Kerr starts with the zero set of a homogeneous quadratic in flat twistor space. Araneda \cite{Araneda} deforms this quadric, choosing the radial polynomial appropriate to Kerr. Goodenbour and Mason \cite[\S\S2--3]{GM} relate Kerr--NUT to a two-centre Gibbons--Hawking metric by a complex Ehlers transformation. They obtain the Kerr--NUT minitwistor space by a symmetry reduction of flat twistor space. When the quartic representing a Weyl spinor has two distinct double roots, the corresponding principal spinors are repeated and the Weyl spinor is said to be of type D.
 
-Kim \cite{Kim} has already derived Kerr by the nonlinear superposition of a self-dual and an anti-self-dual Taub--NUT field with distinct complex centres. Each field supplies a family of null rays. Kim takes one principal spinor from each to obtain the direction of a Kerr ray. The sum of the divergences of the two original ray fields determines the coefficient of the square of the corresponding null one-form in the metric. Can the \emph{one} curved twistor space used for Schwarzschild in \cite{AASS} supply both inputs to this formula?
+Kim \cite{Kim} has already derived Kerr by the nonlinear superposition of a self-dual and an anti-self-dual Taub--NUT field. He writes both fields in Kerr--Schild form on the same complexified Minkowski background. Each supplies a family of null rays. Kim takes one principal spinor from each to obtain the direction of a Kerr ray. The sum of the divergences of the two original ray fields determines the coefficient of the square of the corresponding null one-form in the metric.
+
+In what space are the two fields centred? A Taub--NUT instanton is a four-dimensional manifold. Its circle action has a fixed point, whose image under the three moment maps gives the centre in the Euclidean base of the Gibbons--Hawking construction \cite{GH}. In Kim's formula the centres occur in the spatial coordinates of the common Kerr--Schild background. The relation between these two sets of coordinates is nontrivial \cite{KimTN,AAS}.
+
+If we were given two Taub--NUT instantons independently, we should still have to specify how to compare their points. Can the \emph{one} curved twistor space used for Schwarzschild in \cite{AASS} supply both fields and the flat geometry in which Kim compares them?
 
 In complexified Minkowski space reflection of all three spatial coordinates at fixed time preserves the metric and reverses the volume form. The Hodge operator on two-forms changes sign with the volume form. The reflection thus interchanges its two eigenspaces, the self-dual and anti-self-dual forms, without complex conjugation. We must still check the chiralities with respect to the gravitational metric.
 
-\enlargethispage{\baselineskip}
 How are we to separate the centres? In the usual incidence relation we evaluate the line corresponding to a space-time point at a point of the parameter sphere. To compare flat and curved incidence we fix the point at infinity, or pole, of an affine coordinate on the sphere.
 
 Adamo, Araneda, Seet and Sharma \cite[\S\S3.1--3.4, Theorem~1]{AASS} construct a coincidence surface and state that its Kähler metric is conformal to Schwarzschild. They suggest extending the construction to Kerr \cite[\S4]{AASS}. We use the local complex coincidence of~\cite[(3.5)--(3.9)]{AASS}. At coincident centres the parameter marked on a curved line also gives a zero of the Schwarzschild quadric on the corresponding flat line. A real metric requires a further argument. For instance, two complementary planes in the complexified tangent space can serve as the holomorphic and antiholomorphic tangent planes of a complex structure on a real manifold only if conjugation interchanges them. Complementarity alone does not imply this. We determine the real section and the normalisation of the metric independently.
@@ -130,13 +131,14 @@ We work holomorphically until the choice of real section. Products in a line ele
 
 Let $B=\PP^1$ be the projective line. Write $\OO(j)$ for the line bundle of degree $j$ on $B$. For $j\ge0$ its holomorphic sections are homogeneous polynomials of degree $j$. The holomorphic tangent bundle $TB$ is $\OO(2)$. Denote the three-dimensional space of its holomorphic vector fields by $V=H^0(B,TB)$.
 
-\enlargethispage{\baselineskip}
 Choose an affine coordinate $\lambda$. For a field $Y\in V$ use Cartesian components $Y^1,Y^2,Y^3$. With $\ii^2=-1$ put $W=Y^1+\ii Y^2$, $\wt=Y^1-\ii Y^2$ and $Z=Y^3$. The two combinations $W,\wt$ are independent over $\C$. Suppressing $\partial_\lambda$, we write the field and its quadratic form as
 \begin{equation}\label{eq:V}
  Y(\lambda)=W\lambda^2-2Z\lambda-\wt,\qquad
  Y\cdot Y=Z^2+W\wt .
 \end{equation}
 The quadratic form is one quarter of the discriminant. At a zero $b$ the derivative $Y'(b)$ acts on the tangent line at $b$ and so is a scalar independent of the coordinate. Its square is the discriminant $4Y\cdot Y$. For distinct $b,P\in B$ the unique field $n(b,P)$ vanishing at both points with derivative $2$ at $b$ is therefore a unit vector, and $n(P,b)=-n(b,P)$.
+
+This is the familiar description of complexified Euclidean three-space by sections of the tangent bundle of the projective line. Its relevance here is that all our curves are sections over the same projective line. We shall consequently be able to associate with each curve a vector in the same three-dimensional space and to prescribe a relative displacement there.
 
 \begin{definition}[Marked twistor data]\label{def:data}
 Fix a nonzero complex Taub--NUT scale $a$. Over each of the two standard affine charts of $B$ take the product with $\C^2$, with fibre coordinates $\alpha,\beta$. Put $Q=\alpha\beta$. Denote the coordinates in the reciprocal chart by $\lambda'=1/\lambda,\alpha',\beta'$. Define the threefold $\pi\colon\Z_a\to B$ by gluing on the overlap according to
@@ -154,13 +156,14 @@ By the product rule for $Q$, the extra term from the exponentials in the area fo
 Consider the sections of $\pi$ on which $\alpha,\beta$ each have one simple zero, the two zeros being distinct. We call these sections twistor lines. The zero of $\alpha$ marks a distinguished point of the line. The restriction of $Q$ to a line is its \emph{moment section}. We supply a single additional field $D\in V$, pulled back to $\Z_a$ by $\pi$, to place the centres at $D$ and $-D$.
 \end{definition}
 
+On the Euclidean section the three components of the moment give the Gibbons--Hawking coordinates of the instanton. The fourth coordinate parametrises the circle orbit. We shall work with their holomorphic continuations. To obtain the spatial coordinates in Kim's superposition we shall have to modify the moment section of each curve.
+
 The moment section and the distinguished zero specify the time orbit of a line (Lemma~\ref{lem:normal}). We can translate the moment on the curved space itself. Let $Q_1,Q_2$ be the moments of two lines and $u,v$ their respective marked parameters. Since we reverse the second spatial argument, we put the displacement in the sum of the moments and pair the orbits by
 \begin{equation}\label{eq:pair}
                        Q_1+Q_2=-2D .
 \end{equation}
 Thus $v$ is a zero of $Q_1+2D$ on the first line. Require $u\ne v$. Set $b_1=u$, $b_2=v$ and, for $i=1,2$, put $2R_i=Q_i'(b_i)$ and $z_i=R_i+a$. We require $R_i z_i\ne0$. The first factor ensures a simple zero of the moment. The second enters the normal bundle calculation. These are the regularity conditions on each line in Proposition~\ref{prop:obstruction}.
 
-\enlargethispage{\baselineskip}
 How can the pair represent a space-time point? The choice of a simple zero is discrete. For fixed $D$, \eqref{eq:pair} leaves the three coefficients of $Q_1$ and two times along the orbits. Identifying pairs which differ by equal and opposite time translations leaves four complex parameters locally.
 
 Why not take the half-sum of the two times? Their origins depend upon the projective frame. Choose a common affine chart with both marks finite. On line $i$ let $C_i$ be the nonzero value of $\beta$ at the mark. The factorisation in Lemma~\ref{lem:normal} normalises the time parameter $t_{0i}$ along $T_0$ and thereby fixes the scale of a column $E_i$ of homogeneous coordinates,
@@ -193,6 +196,8 @@ Let $Q$ be the moment section, $b$ its distinguished zero and $P\in B$ a fixed p
 the \emph{comparison section} of the line at $P$.
 \end{definition}
 
+The change from Gibbons--Hawking to Kerr--Schild coordinates for a single Taub--NUT field appears in Kim \cite[(4)--(6)]{KimTN}. In a frame with $P=\infty$, \eqref{eq:flat-intro} also follows from the coordinate transformation of Adamo, Araneda and Seet \cite[(4.20)--(4.23)]{AAS}, after translating their Gibbons--Hawking centre to the origin. We shall obtain the transformation from the normal metric and use its dependence upon the pole to compare two curves.
+
 Put $z=a+Q'(b)/2$ and require $z\ne0$. Since $Y(b)=0$ and $Y'(b)=2z$, we have $Y\cdot Y=z^2$. Conversely the square root $z$ selects the zero $b$ with derivative $2z$. Provided $b\ne P$ and $z\ne a$, \eqref{eq:flat-intro} recovers $Q$ with $Q'(b)=2(z-a)\ne0$. Changing $P$ at fixed $Y,z$ thus changes the moment.
 
 On this domain the normal bundle splits as $\OO(1)\oplus\OO(1)$ (Lemma~\ref{lem:normal}). The two linear polynomials representing a \emph{single} displacement have a column of linear coefficients and a column of constants. Applying the relative area to these columns in this order gives the squared interval.
@@ -213,6 +218,8 @@ Let $F_i$ send $(t,x,z_1,z_2)$ to $(t,Y_i,z_i)$, and let $\tau$ exchange the eva
 \end{equation}
 The second term uses $F_2$ and $P=u$. Subsequent differentiation of the evaluated tensors includes the variation of the partner points.
 \end{definition}
+
+What determines the common spatial coordinate? Put $q=(Q_1-Q_2)/2$. If a vector $x$ is to give comparison sections $x-D$ and $-x-D$ with the prescribed zeros $u,v$, then $x-q$ must vanish at both points. It is therefore a multiple of $n(u,v)$. The derivative required at $u$ by the normal metric fixes this multiple to be $a$. The derivative at $v$ then has the required value as well. Since the displacement $D$ is fixed, the differentials of the comparison sections are $\dd x$ and $-\dd x$. With the common time of \eqref{eq:intclock}, the two flat intervals consequently agree.
 
 Denote the flat comparison metric by $\eta=-\dd t^2+\dd x\cdot\dd x$ and the time translation by $T=\partial_t$. By Lemma~\ref{lem:affine} each evaluation adds to $\eta$ a multiple of the square of a null one-form normalised to unity on $T$. The spatial parts are $-n(u,v)\cdot\dd Y_1$ and $-n(v,u)\cdot\dd Y_2$. Since $n(v,u)=-n(u,v)$ and $\dd Y_2=-\dd Y_1$, the forms agree. We call this the \emph{alignment} of the two null directions. At a constant pole each evaluation gives a Taub--NUT metric. For separated centres neither aligned form is itself Ricci-flat (\S\ref{sec:symmetry}).
 
@@ -265,7 +272,6 @@ Let $\Phi$ generate positive rotations of period $2\pi$ about this axis, commuti
  g(T+\varpi\Phi,\Phi)=0,\qquad
  \varpi=-\frac{g(T,\Phi)}{g(\Phi,\Phi)} .
 \end{equation}
-\enlargethispage{\baselineskip}
 Let $C$ be the axial orbit oriented by $\Phi$, $\ell$ its length and $\Gamma$ the circulation round it. By \eqref{eq:drag} the orbit is orthogonal to this timelike direction. Axial symmetry gives
 \begin{equation}\label{eq:opening}
  \ell=2\pi\sqrt{g(\Phi,\Phi)},\qquad
@@ -2873,6 +2879,9 @@ The separate evaluations depend on the section of the flow. Their mean and each 
 With the orientation of \S\ref{sec:circulation} the periods of $\F_1,\F_2$ on a bifurcation sphere are $4\pi\ii a,-4\pi\ii a$. Orient both caps bounded by a nontrivial axial orbit to induce the same positive boundary. The real part of either flux through either cap gives the circulation $\Gamma_p$ of $g(T,\cdot)$. With $\ell_p$ the orbit length, $T=-\Omega_h\Phi$ gives $\Omega_h=-2\pi\Gamma_p/\ell_p^2$. On the outer equator $\ell_0=4\pi M$ for every spin considered. Put $q_0=-\Gamma_0/\ell_0=A/r_+$, with $r_+$ the outer radius. Since $r_+^2+A^2=2Mr_+$, the circumference and circulation determine $M$ and $A/M=2q_0/(1+q_0^2)$, including the sense of rotation.\par\nopagebreak[4]
 What remains of Penrose's problem? The time translation identifies the projective spinor spheres in the flat comparison and supplies the Killing two-form. The paired marks give the shear-free rays whose expansion enters the vacuum equations. How to describe the nonlinear interaction of freely specified radiative data of both helicities on one twistor space remains open.\par
 \end{samepage}
+
+\section*{Acknowledgements}
+The author's main geometrical insight was to recover Kim's superposition of two \mbox{Taub--NUT} fields of opposite chirality from pairs of marked rational curves in the twistor space of a single \mbox{self-dual} Taub--NUT instanton. OpenAI's ChatGPT (GPT-6, 1~January 2027) assisted in developing and checking the \mbox{arguments}, consulting the literature and drafting this manuscript.
 
 \appendix
 \section{The mixed Ricci tensor}\label{app:linear}
